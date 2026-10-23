@@ -1,0 +1,66 @@
+# Genera cada día una guía XMLTV (GatoTV + mi.tv) y la publica en GitHub Pages.
+# Usa el extractor abierto de iptv-org/epg: si GatoTV o mi.tv cambian su página, ellos lo actualizan.
+name: Actualizar guía
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # todos los días a las 3:17 a. m. hora de El Salvador (09:17 UTC)
+  workflow_dispatch:         # botón "Run workflow" para generarla a mano
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: guia
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Descargar el extractor de iptv-org/epg
+        run: git clone --depth 1 https://github.com/iptv-org/epg.git epg
+
+      - name: Instalar dependencias
+        working-directory: epg
+        run: npm ci --no-audit --no-fund
+
+      - name: Extraer programación (2 días)
+        working-directory: epg
+        run: |
+          npm run grab --- \
+            --channels=../channels.xml \
+            --output=../tmp/guia.xml \
+            --gzip=../public/guia.xml.gz \
+            --days=2 \
+            --maxConnections=5 \
+            --timeout=20000
+
+      - name: Página de inicio
+        run: |
+          cp index.html public/index.html
+          date -u +"%Y-%m-%d %H:%M UTC" > public/actualizado.txt
+          ls -lh public
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  publicar:
+    needs: generar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
