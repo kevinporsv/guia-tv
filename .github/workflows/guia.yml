@@ -105,7 +105,7 @@ jobs:
               curl -fsSL "$PAGES_URL/$p.xml.gz" -o "public/$p.xml.gz" || rm -f "public/$p.xml.gz"
             fi
           done
-          cp index.html public/index.html
+          cp index.html privacidad.html public/
           date -u +"%Y-%m-%d %H:%M UTC" > public/actualizado.txt
           ls -lh public
 
