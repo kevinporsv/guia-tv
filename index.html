@@ -12,7 +12,8 @@ a partir de mi.tv, GatoTV, DirecTV, Movistar, Reportv, SIBA, Antel, Cable Plus, 
 const base = location.href.replace(/index\.html$/, '').replace(/\/?$/, '/');
 const g = [['sv','El Salvador'],['gt','Guatemala'],['hn','Honduras'],['mx','México'],['ar','Argentina'],
   ['co','Colombia'],['cl','Chile'],['pe','Perú'],['py','Paraguay'],['uy','Uruguay'],
-  ['cable','Cable Latinoamérica (GatoTV)'],['pluto','Pluto TV Latinoamérica']];
+  ['cable','Cable Latinoamérica (GatoTV)'],['pluto','Pluto TV Latinoamérica'],
+  ['uk','Reino Unido e Irlanda'],['pt','Portugal'],['de','Alemania'],['fr','Francia'],['it','Italia']];
 document.getElementById('l').innerHTML = g.map(([c, n]) => `<li>${n}: <code>${base}${c}.xml.gz</code></li>`).join('');
 fetch('actualizado.txt').then(r => r.text()).then(t => document.getElementById('t').textContent = t.trim()).catch(() => {});
 </script></body></html>

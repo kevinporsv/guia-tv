@@ -18,6 +18,11 @@ Un archivo por país, para que la app descargue solo lo que el usuario elige:
 | `uy.xml.gz` Uruguay | Antel TV, Cable Plus, Nuevo Siglo, TCC, DirecTV Uruguay | 921 |
 | `cable.xml.gz` Cable LatAm | GatoTV | 1 925 |
 | `pluto.xml.gz` Pluto TV LatAm | Pluto TV | 205 |
+| `uk.xml.gz` Reino Unido e Irlanda | Freeview, MyTelly, TV Ireland | 1 174 |
+| `pt.xml.gz` Portugal | MEO, NOS | 364 |
+| `de.xml.gz` Alemania | MagentaTV | 337 |
+| `fr.xml.gz` Francia | Programme TV | 299 |
+| `it.xml.gz` Italia | SuperGuidaTV, Sky Guida TV | 358 |
 
 URL: `https://kevinporsv.github.io/guia-tv/<archivo>` (por ejemplo `.../sv.xml.gz`).
 Si un país falla un día, se mantiene la guía del día anterior.

@@ -23,9 +23,9 @@ jobs:
     timeout-minutes: 240
     strategy:
       fail-fast: false
-      max-parallel: 3          # pocas a la vez, para no saturar a GatoTV / mi.tv
+      max-parallel: 4          # pocas a la vez, para no saturar a GatoTV / mi.tv
       matrix:
-        pais: [sv, gt, hn, mx, ar, co, cl, pe, py, uy, cable, pluto]
+        pais: [sv, gt, hn, mx, ar, co, cl, pe, py, uy, cable, pluto, uk, pt, de, fr, it]
     steps:
       - uses: actions/checkout@v4
 
@@ -99,7 +99,7 @@ jobs:
       - name: Completar los países que fallaron con la versión de ayer
         run: |
           PAGES_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
-          for p in sv gt hn mx ar co cl pe py uy cable pluto; do
+          for p in sv gt hn mx ar co cl pe py uy cable pluto uk pt de fr it; do
             if [ ! -s "public/$p.xml.gz" ]; then
               echo "::warning::$p falló hoy; se mantiene la guía anterior"
               curl -fsSL "$PAGES_URL/$p.xml.gz" -o "public/$p.xml.gz" || rm -f "public/$p.xml.gz"
