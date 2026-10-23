@@ -53,6 +53,27 @@ jobs:
             --timeout=20000
           ls -lh ../out
 
+      - name: Resumen (canales con programación)
+        if: always()
+        run: |
+          python3 - "out/${{ matrix.pais }}.xml.gz" "canales/${{ matrix.pais }}.xml" <<'PY'
+          import collections, gzip, sys, xml.etree.ElementTree as ET
+          gz, src = sys.argv[1], sys.argv[2]
+          pedidos = open(src, encoding="utf-8").read().count("<channel ")
+          ch, per, mn, mx = 0, collections.Counter(), None, None
+          for _, el in ET.iterparse(gzip.open(gz)):
+              if el.tag == "channel":
+                  ch += 1
+              elif el.tag == "programme":
+                  per[el.get("channel")] += 1
+                  s = el.get("start", "")
+                  mn = s if mn is None or s < mn else mn
+                  mx = s if mx is None or s > mx else mx
+              el.clear()
+          sitios = collections.Counter(c.split(":")[0] for c in per)
+          print(f"::notice title=${{ matrix.pais }}::pedidos {pedidos} · en guía {ch} · con programas {len(per)} · programas {sum(per.values())} · {mn} → {mx} · por sitio {dict(sitios)}")
+          PY
+
       - uses: actions/upload-artifact@v4
         with:
           name: guia-${{ matrix.pais }}
