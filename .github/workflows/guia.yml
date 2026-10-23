@@ -1,4 +1,5 @@
-# Genera cada día una guía XMLTV (GatoTV + mi.tv) y la publica en GitHub Pages.
+# Genera cada día la guía XMLTV (GatoTV + mi.tv), un archivo por país, y la publica en GitHub Pages.
+# La app IPTV Box ya trae estas URLs: al elegir un país en Ajustes descarga solo el suyo.
 # Usa el extractor abierto de iptv-org/epg: si GatoTV o mi.tv cambian su página, ellos lo actualizan.
 name: Actualizar guía
 
@@ -19,7 +20,12 @@ concurrency:
 jobs:
   generar:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 3          # pocas a la vez, para no saturar a GatoTV / mi.tv
+      matrix:
+        pais: [sv, gt, hn, mx, ar, co, cl, pe, cable]
     steps:
       - uses: actions/checkout@v4
 
@@ -34,19 +40,50 @@ jobs:
         working-directory: epg
         run: npm ci --no-audit --no-fund
 
-      - name: Extraer programación (2 días)
+      - name: Extraer programación de ${{ matrix.pais }} (2 días)
         working-directory: epg
         run: |
+          mkdir -p ../out
           npm run grab --- \
-            --channels=../channels.xml \
-            --output=../tmp/guia.xml \
-            --gzip=../public/guia.xml.gz \
+            --channels=../canales/${{ matrix.pais }}.xml \
+            --output=../tmp/${{ matrix.pais }}.xml \
+            --gzip=../out/${{ matrix.pais }}.xml.gz \
             --days=2 \
-            --maxConnections=5 \
+            --maxConnections=3 \
             --timeout=20000
+          ls -lh ../out
 
-      - name: Página de inicio
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guia-${{ matrix.pais }}
+          path: out/${{ matrix.pais }}.xml.gz
+          retention-days: 2
+
+  publicar:
+    needs: generar
+    if: always()               # publica aunque falle algún país
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: guia-*
+          path: public
+          merge-multiple: true
+
+      - name: Completar los países que fallaron con la versión de ayer
         run: |
+          PAGES_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+          for p in sv gt hn mx ar co cl pe cable; do
+            if [ ! -s "public/$p.xml.gz" ]; then
+              echo "::warning::$p falló hoy; se mantiene la guía anterior"
+              curl -fsSL "$PAGES_URL/$p.xml.gz" -o "public/$p.xml.gz" || rm -f "public/$p.xml.gz"
+            fi
+          done
           cp index.html public/index.html
           date -u +"%Y-%m-%d %H:%M UTC" > public/actualizado.txt
           ls -lh public
@@ -55,12 +92,5 @@ jobs:
         with:
           path: public
 
-  publicar:
-    needs: generar
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
       - id: deploy
         uses: actions/deploy-pages@v4

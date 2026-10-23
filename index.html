@@ -2,14 +2,16 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guía TV Latinoamérica</title>
 <style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;background:#0E1116;color:#E6EDF3;line-height:1.5}
-a{color:#2DD4BF}code{background:#171B22;padding:2px 6px;border-radius:4px}</style></head>
+a{color:#2DD4BF}code{background:#171B22;padding:2px 6px;border-radius:4px;word-break:break-all}li{margin:4px 0}</style></head>
 <body><h1>Guía TV Latinoamérica</h1>
-<p>Guía XMLTV generada a diario con el extractor abierto de <a href="https://github.com/iptv-org/epg">iptv-org/epg</a>
-a partir de GatoTV y mi.tv (Centroamérica, México y Sudamérica).</p>
-<p>URL para tu reproductor: <code id="u"></code></p>
+<p>Guías XMLTV generadas a diario con el extractor abierto de <a href="https://github.com/iptv-org/epg">iptv-org/epg</a>
+a partir de mi.tv y GatoTV. IPTV Box ya las trae: se eligen por país en Ajustes → Guía de programación.</p>
+<ul id="l"></ul>
 <p>Última actualización: <span id="t">…</span></p>
 <script>
-const u = location.href.replace(/index\.html$/, '').replace(/\/?$/, '/') + 'guia.xml.gz';
-document.getElementById('u').textContent = u;
+const base = location.href.replace(/index\.html$/, '').replace(/\/?$/, '/');
+const g = [['sv','El Salvador'],['gt','Guatemala'],['hn','Honduras'],['mx','México'],['ar','Argentina'],
+  ['co','Colombia'],['cl','Chile'],['pe','Perú'],['cable','Cable Latinoamérica (GatoTV)']];
+document.getElementById('l').innerHTML = g.map(([c, n]) => `<li>${n}: <code>${base}${c}.xml.gz</code></li>`).join('');
 fetch('actualizado.txt').then(r => r.text()).then(t => document.getElementById('t').textContent = t.trim()).catch(() => {});
 </script></body></html>
