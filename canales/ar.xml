@@ -11,15 +11,15 @@
   <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
   <channel site="mi.tv" site_id="ar#argentinisima-satelital" lang="es" xmltv_id="ArgentinisimaSatelital.ar@SD">Argentinísima Satelital</channel>
   <channel site="mi.tv" site_id="ar#atreseries" lang="es" xmltv_id="Atreseries.es@SD">Atreseries</channel>
-  <channel site="mi.tv" site_id="ar#axn" lang="es" xmltv_id="">AXN</channel>
+  <channel site="mi.tv" site_id="ar#axn" lang="es" xmltv_id="mi.tv:ar#axn">AXN</channel>
   <channel site="mi.tv" site_id="ar#az-corazon" lang="es" xmltv_id="AzCorazon.mx@SD">Az Corazón</channel>
   <channel site="mi.tv" site_id="ar#babytv" lang="es" xmltv_id="BabyTV.uk@UK">BabyTV</channel>
   <channel site="mi.tv" site_id="ar#bloomberg" lang="es" xmltv_id="BloombergTV.us@US">Bloomberg</channel>
-  <channel site="mi.tv" site_id="ar#boomerang-cartoon" lang="es" xmltv_id="">Cartoonito</channel>
+  <channel site="mi.tv" site_id="ar#boomerang-cartoon" lang="es" xmltv_id="mi.tv:ar#boomerang-cartoon">Cartoonito</channel>
   <channel site="mi.tv" site_id="ar#c5n" lang="es" xmltv_id="C5N.ar@SD">C5N</channel>
   <channel site="mi.tv" site_id="ar#canal-4-montecarlo" lang="es" xmltv_id="Canal4.uy@SD">Canal 4 Montecarlo</channel>
   <channel site="mi.tv" site_id="ar#canal-7-capital" lang="es" xmltv_id="TVPublica.ar@SD">TV Pública</channel>
-  <channel site="mi.tv" site_id="ar#canal-7-hd" lang="es" xmltv_id="">Televisión Pública</channel>
+  <channel site="mi.tv" site_id="ar#canal-7-hd" lang="es" xmltv_id="mi.tv:ar#canal-7-hd">Televisión Pública</channel>
   <channel site="mi.tv" site_id="ar#canal-9" lang="es" xmltv_id="ElNueve.ar@SD">Canal 9</channel>
   <channel site="mi.tv" site_id="ar#canal-10-de-cordoba" lang="es" xmltv_id="Canal10Cordoba.ar@SD">Canal 10</channel>
   <channel site="mi.tv" site_id="ar#canal-a" lang="es" xmltv_id="CanalA.ar@SD">Canal á</channel>
@@ -34,7 +34,7 @@
   <channel site="mi.tv" site_id="ar#cine-latino" lang="es" xmltv_id="CineLatino.mx@SD">Cinelatino</channel>
   <channel site="mi.tv" site_id="ar#cinecanal" lang="es" xmltv_id="Cinecanal.us@Panregional">Cinecanal</channel>
   <channel site="mi.tv" site_id="ar#cinemax" lang="es" xmltv_id="CinemaxLatinAmerica.us@SD">Cinemax</channel>
-  <channel site="mi.tv" site_id="ar#cinemax-sur" lang="es" xmltv_id="">Cinemax (Sur)</channel>
+  <channel site="mi.tv" site_id="ar#cinemax-sur" lang="es" xmltv_id="mi.tv:ar#cinemax-sur">Cinemax (Sur)</channel>
   <channel site="mi.tv" site_id="ar#ciudad-abierta" lang="es" xmltv_id="CanaldelaCiudad.ar@SD">Canal de la Ciudad</channel>
   <channel site="mi.tv" site_id="ar#cn-23" lang="es" xmltv_id="CN23.ar@SD">CN23</channel>
   <channel site="mi.tv" site_id="ar#cnn" lang="es" xmltv_id="CNNInternational.us@LatinAmerica">CNN</channel>
@@ -47,8 +47,8 @@
   <channel site="mi.tv" site_id="ar#de-pelicula" lang="es" xmltv_id="DePeliculaLatinAmerica.mx@SD">De Película</channel>
   <channel site="mi.tv" site_id="ar#dhe" lang="es" xmltv_id="DHE.us@SD">DHE</channel>
   <channel site="mi.tv" site_id="ar#discovery" lang="es" xmltv_id="DiscoveryChannelLatinAmerica.us@South">Discovery Channel</channel>
-  <channel site="mi.tv" site_id="ar#discovery-civilization" lang="es" xmltv_id="">Discovery Civilization</channel>
-  <channel site="mi.tv" site_id="ar#discovery-hd-charvz" lang="es" xmltv_id="">Discovery HD</channel>
+  <channel site="mi.tv" site_id="ar#discovery-civilization" lang="es" xmltv_id="mi.tv:ar#discovery-civilization">Discovery Civilization</channel>
+  <channel site="mi.tv" site_id="ar#discovery-hd-charvz" lang="es" xmltv_id="mi.tv:ar#discovery-hd-charvz">Discovery HD</channel>
   <channel site="mi.tv" site_id="ar#discovery-hd-theater" lang="es" xmltv_id="DiscoveryTheaterLatinAmerica.us@SD">Discovery Theater</channel>
   <channel site="mi.tv" site_id="ar#discovery-home-and-health" lang="es" xmltv_id="DiscoveryHomeHealthLatinAmerica.mx@South">Discovery Home &amp; Health</channel>
   <channel site="mi.tv" site_id="ar#discovery-kids" lang="es" xmltv_id="DiscoveryKidsLatinAmerica.us@Panregional">Discovery Kids</channel>
@@ -57,44 +57,44 @@
   <channel site="mi.tv" site_id="ar#discovery-turbo" lang="es" xmltv_id="DiscoveryTurboLatinAmerica.us@Panregional">Discovery Turbo</channel>
   <channel site="mi.tv" site_id="ar#discovery-world-hd" lang="es" xmltv_id="DiscoveryWorld.us@LatinAmerica">Discovery World</channel>
   <channel site="mi.tv" site_id="ar#disney" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar@South">Disney Channel</channel>
-  <channel site="mi.tv" site_id="ar#disney-jr" lang="es" xmltv_id="">Disney Junior</channel>
-  <channel site="mi.tv" site_id="ar#disney-xd" lang="es" xmltv_id="">Disney XD</channel>
+  <channel site="mi.tv" site_id="ar#disney-jr" lang="es" xmltv_id="mi.tv:ar#disney-jr">Disney Junior</channel>
+  <channel site="mi.tv" site_id="ar#disney-xd" lang="es" xmltv_id="mi.tv:ar#disney-xd">Disney XD</channel>
   <channel site="mi.tv" site_id="ar#dxtv" lang="es" xmltv_id="DeporTV.ar@SD">DeporTV</channel>
-  <channel site="mi.tv" site_id="ar#el-doce" lang="es" xmltv_id="">Canal 12</channel>
+  <channel site="mi.tv" site_id="ar#el-doce" lang="es" xmltv_id="mi.tv:ar#el-doce">Canal 12</channel>
   <channel site="mi.tv" site_id="ar#el-garage" lang="es" xmltv_id="GarageTVLatinAmerica.ar@SD">El Garage Tv</channel>
   <channel site="mi.tv" site_id="ar#el-gourmet" lang="es" xmltv_id="ElGourmet.ar@South">El Gourmet</channel>
   <channel site="mi.tv" site_id="ar#el-trece" lang="es" xmltv_id="ElTrece.ar@SD">Canal 13</channel>
   <channel site="mi.tv" site_id="ar#el-trece-satelital" lang="es" xmltv_id="ElTreceInternacionalLatinAmerica.ar@SD">Canal 13 (Satelital)</channel>
   <channel site="mi.tv" site_id="ar#encuentro" lang="es" xmltv_id="Encuentro.ar@SD">Encuentro</channel>
   <channel site="mi.tv" site_id="ar#entertainment" lang="es" xmltv_id="ELatinAmerica.us@Andes">E!</channel>
-  <channel site="mi.tv" site_id="ar#espn" lang="es" xmltv_id="">ESPN</channel>
-  <channel site="mi.tv" site_id="ar#espn-1" lang="es" xmltv_id="">ESPN Extra</channel>
-  <channel site="mi.tv" site_id="ar#espn-2" lang="es" xmltv_id="">ESPN 2</channel>
-  <channel site="mi.tv" site_id="ar#espn-3" lang="es" xmltv_id="">ESPN 3</channel>
+  <channel site="mi.tv" site_id="ar#espn" lang="es" xmltv_id="mi.tv:ar#espn">ESPN</channel>
+  <channel site="mi.tv" site_id="ar#espn-1" lang="es" xmltv_id="mi.tv:ar#espn-1">ESPN Extra</channel>
+  <channel site="mi.tv" site_id="ar#espn-2" lang="es" xmltv_id="mi.tv:ar#espn-2">ESPN 2</channel>
+  <channel site="mi.tv" site_id="ar#espn-3" lang="es" xmltv_id="mi.tv:ar#espn-3">ESPN 3</channel>
   <channel site="mi.tv" site_id="ar#europa-europa" lang="es" xmltv_id="EuropaEuropa.ar@SD">Europa Europa</channel>
-  <channel site="mi.tv" site_id="ar#ewtn" lang="es" xmltv_id="">EWTN</channel>
+  <channel site="mi.tv" site_id="ar#ewtn" lang="es" xmltv_id="mi.tv:ar#ewtn">EWTN</channel>
   <channel site="mi.tv" site_id="ar#film-arts" lang="es" xmltv_id="FilmArts.ar@Panregional">film&amp;arts</channel>
   <channel site="mi.tv" site_id="ar#food-network" lang="es" xmltv_id="FoodNetworkLatinAmerica.us@Panregional">Food Network</channel>
   <channel site="mi.tv" site_id="ar#fox" lang="es" xmltv_id="StarChannelLatinAmerica.us@South">Star Channel</channel>
-  <channel site="mi.tv" site_id="ar#fox-1-este" lang="es" xmltv_id="">Star Series</channel>
-  <channel site="mi.tv" site_id="ar#fox-1-hd" lang="es" xmltv_id="">Star Series HD</channel>
-  <channel site="mi.tv" site_id="ar#fox-1-oeste" lang="es" xmltv_id="">Star Series (Oeste)</channel>
-  <channel site="mi.tv" site_id="ar#fox-action" lang="es" xmltv_id="">Star Action</channel>
-  <channel site="mi.tv" site_id="ar#fox-action-hd" lang="es" xmltv_id="">Star Action HD</channel>
-  <channel site="mi.tv" site_id="ar#fox-action-oeste" lang="es" xmltv_id="">Star Action (Oeste)</channel>
-  <channel site="mi.tv" site_id="ar#fox-cinema" lang="es" xmltv_id="">Star Cinema</channel>
-  <channel site="mi.tv" site_id="ar#fox-classics" lang="es" xmltv_id="">Star Classics</channel>
-  <channel site="mi.tv" site_id="ar#fox-comedy-hd" lang="es" xmltv_id="">Star Comedy HD</channel>
-  <channel site="mi.tv" site_id="ar#fox-family" lang="es" xmltv_id="">Star Fun</channel>
-  <channel site="mi.tv" site_id="ar#fox-family-hd" lang="es" xmltv_id="">Star Fun HD</channel>
-  <channel site="mi.tv" site_id="ar#fox-family-oeste" lang="es" xmltv_id="">Star Fun (Oeste)</channel>
-  <channel site="mi.tv" site_id="ar#fox-hd" lang="es" xmltv_id="">Star Channel HD</channel>
-  <channel site="mi.tv" site_id="ar#fox-life" lang="es" xmltv_id="">Star Life</channel>
-  <channel site="mi.tv" site_id="ar#fox-movies" lang="es" xmltv_id="">Star Hits</channel>
-  <channel site="mi.tv" site_id="ar#fox-movies-hd" lang="es" xmltv_id="">Star Hits HD</channel>
+  <channel site="mi.tv" site_id="ar#fox-1-este" lang="es" xmltv_id="mi.tv:ar#fox-1-este">Star Series</channel>
+  <channel site="mi.tv" site_id="ar#fox-1-hd" lang="es" xmltv_id="mi.tv:ar#fox-1-hd">Star Series HD</channel>
+  <channel site="mi.tv" site_id="ar#fox-1-oeste" lang="es" xmltv_id="mi.tv:ar#fox-1-oeste">Star Series (Oeste)</channel>
+  <channel site="mi.tv" site_id="ar#fox-action" lang="es" xmltv_id="mi.tv:ar#fox-action">Star Action</channel>
+  <channel site="mi.tv" site_id="ar#fox-action-hd" lang="es" xmltv_id="mi.tv:ar#fox-action-hd">Star Action HD</channel>
+  <channel site="mi.tv" site_id="ar#fox-action-oeste" lang="es" xmltv_id="mi.tv:ar#fox-action-oeste">Star Action (Oeste)</channel>
+  <channel site="mi.tv" site_id="ar#fox-cinema" lang="es" xmltv_id="mi.tv:ar#fox-cinema">Star Cinema</channel>
+  <channel site="mi.tv" site_id="ar#fox-classics" lang="es" xmltv_id="mi.tv:ar#fox-classics">Star Classics</channel>
+  <channel site="mi.tv" site_id="ar#fox-comedy-hd" lang="es" xmltv_id="mi.tv:ar#fox-comedy-hd">Star Comedy HD</channel>
+  <channel site="mi.tv" site_id="ar#fox-family" lang="es" xmltv_id="mi.tv:ar#fox-family">Star Fun</channel>
+  <channel site="mi.tv" site_id="ar#fox-family-hd" lang="es" xmltv_id="mi.tv:ar#fox-family-hd">Star Fun HD</channel>
+  <channel site="mi.tv" site_id="ar#fox-family-oeste" lang="es" xmltv_id="mi.tv:ar#fox-family-oeste">Star Fun (Oeste)</channel>
+  <channel site="mi.tv" site_id="ar#fox-hd" lang="es" xmltv_id="mi.tv:ar#fox-hd">Star Channel HD</channel>
+  <channel site="mi.tv" site_id="ar#fox-life" lang="es" xmltv_id="mi.tv:ar#fox-life">Star Life</channel>
+  <channel site="mi.tv" site_id="ar#fox-movies" lang="es" xmltv_id="mi.tv:ar#fox-movies">Star Hits</channel>
+  <channel site="mi.tv" site_id="ar#fox-movies-hd" lang="es" xmltv_id="mi.tv:ar#fox-movies-hd">Star Hits HD</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-2" lang="es" xmltv_id="FoxSports2.ar@SD">FOX Sports 2</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-3" lang="es" xmltv_id="FoxSports3LatinAmerica.us@Panregional">FOX Sports 3</channel>
-  <channel site="mi.tv" site_id="ar#fox-sports-cono-sur-capital" lang="es" xmltv_id="">FOX Sports Cono Sur</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-cono-sur-capital" lang="es" xmltv_id="mi.tv:ar#fox-sports-cono-sur-capital">FOX Sports Cono Sur</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-hd" lang="es" xmltv_id="FoxSports.ar@SD">FOX Sports HD</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-premium" lang="es" xmltv_id="ESPNPremium.ar@SD">FOX Sports Premium</channel>
   <channel site="mi.tv" site_id="ar#france-24-espanol" lang="es" xmltv_id="France24.fr@Spanish">France 24 en Español</channel>
@@ -108,20 +108,20 @@
   <channel site="mi.tv" site_id="ar#golf-channel" lang="es" xmltv_id="GolfChannelLatinAmerica.us@SD">Golf Channel</channel>
   <channel site="mi.tv" site_id="ar#h2" lang="es" xmltv_id="History2LatinAmerica.us@Panregional">History 2</channel>
   <channel site="mi.tv" site_id="ar#hapsa" lang="es" xmltv_id="HAPSATV.ar@SD">HAPSATV</channel>
-  <channel site="mi.tv" site_id="ar#hbo" lang="es" xmltv_id="">HBO</channel>
+  <channel site="mi.tv" site_id="ar#hbo" lang="es" xmltv_id="mi.tv:ar#hbo">HBO</channel>
   <channel site="mi.tv" site_id="ar#hbo-2" lang="es" xmltv_id="HBO2LatinAmerica.us@SD">HBO 2</channel>
-  <channel site="mi.tv" site_id="ar#hbo-2-hd" lang="es" xmltv_id="">HBO 2 HD</channel>
+  <channel site="mi.tv" site_id="ar#hbo-2-hd" lang="es" xmltv_id="mi.tv:ar#hbo-2-hd">HBO 2 HD</channel>
   <channel site="mi.tv" site_id="ar#hbo-family" lang="es" xmltv_id="HBOFamilyLatinAmerica.us@SD">HBO Family</channel>
-  <channel site="mi.tv" site_id="ar#hbo-family-hd" lang="es" xmltv_id="">HBO Family HD</channel>
-  <channel site="mi.tv" site_id="ar#hbo-hd-este" lang="es" xmltv_id="">HBO HD</channel>
-  <channel site="mi.tv" site_id="ar#hbo-oeste" lang="es" xmltv_id="">HBO Oeste</channel>
-  <channel site="mi.tv" site_id="ar#hbo-oeste-hd" lang="es" xmltv_id="">HBO Oeste HD</channel>
-  <channel site="mi.tv" site_id="ar#hbo-plus-este" lang="es" xmltv_id="">HBO Plus Este</channel>
-  <channel site="mi.tv" site_id="ar#hbo-plus-pan-regional" lang="es" xmltv_id="">HBO Plus Panregional</channel>
-  <channel site="mi.tv" site_id="ar#hbo-plus-pan-regional-hd" lang="es" xmltv_id="">HBO Plus Panregional HD</channel>
+  <channel site="mi.tv" site_id="ar#hbo-family-hd" lang="es" xmltv_id="mi.tv:ar#hbo-family-hd">HBO Family HD</channel>
+  <channel site="mi.tv" site_id="ar#hbo-hd-este" lang="es" xmltv_id="mi.tv:ar#hbo-hd-este">HBO HD</channel>
+  <channel site="mi.tv" site_id="ar#hbo-oeste" lang="es" xmltv_id="mi.tv:ar#hbo-oeste">HBO Oeste</channel>
+  <channel site="mi.tv" site_id="ar#hbo-oeste-hd" lang="es" xmltv_id="mi.tv:ar#hbo-oeste-hd">HBO Oeste HD</channel>
+  <channel site="mi.tv" site_id="ar#hbo-plus-este" lang="es" xmltv_id="mi.tv:ar#hbo-plus-este">HBO Plus Este</channel>
+  <channel site="mi.tv" site_id="ar#hbo-plus-pan-regional" lang="es" xmltv_id="mi.tv:ar#hbo-plus-pan-regional">HBO Plus Panregional</channel>
+  <channel site="mi.tv" site_id="ar#hbo-plus-pan-regional-hd" lang="es" xmltv_id="mi.tv:ar#hbo-plus-pan-regional-hd">HBO Plus Panregional HD</channel>
   <channel site="mi.tv" site_id="ar#hbo-plus-panamericano-hd" lang="es" xmltv_id="HBOPlusLatinAmerica.us@SD">HBO Plus (Panamericano HD)</channel>
   <channel site="mi.tv" site_id="ar#hbo-signature" lang="es" xmltv_id="HBOSignatureLatinAmerica.us@SD">HBO Signature</channel>
-  <channel site="mi.tv" site_id="ar#hbo-signature-hd" lang="es" xmltv_id="">HBO Signature HD</channel>
+  <channel site="mi.tv" site_id="ar#hbo-signature-hd" lang="es" xmltv_id="mi.tv:ar#hbo-signature-hd">HBO Signature HD</channel>
   <channel site="mi.tv" site_id="ar#hgtv" lang="es" xmltv_id="HGTVLatinAmerica.us@Panregional">HGTV</channel>
   <channel site="mi.tv" site_id="ar#hispan-tv" lang="es" xmltv_id="HispanTV.ir@SD">HispanTV</channel>
   <channel site="mi.tv" site_id="ar#history" lang="es" xmltv_id="HistoryLatinAmerica.us@South">History</channel>
@@ -137,9 +137,9 @@
   <channel site="mi.tv" site_id="ar#mas-chic" lang="es" xmltv_id="MasChic.ar@Panregional">Más Chic</channel>
   <channel site="mi.tv" site_id="ar#max" lang="es" xmltv_id="HBOMundiLatinAmerica.us@SD">HBO Mundi</channel>
   <channel site="mi.tv" site_id="ar#max-prime" lang="es" xmltv_id="HBOXtremeLatinAmerica.us@SD">HBO Xtreme</channel>
-  <channel site="mi.tv" site_id="ar#max-prime-o" lang="es" xmltv_id="">HBO Xtreme (Oeste)</channel>
-  <channel site="mi.tv" site_id="ar#max-prime-panamericano-hd" lang="es" xmltv_id="">HBO Xtreme (Panamericano HD)</channel>
-  <channel site="mi.tv" site_id="ar#max-prime-panregional-hd" lang="es" xmltv_id="">HBO Xtreme (Panregional HD)</channel>
+  <channel site="mi.tv" site_id="ar#max-prime-o" lang="es" xmltv_id="mi.tv:ar#max-prime-o">HBO Xtreme (Oeste)</channel>
+  <channel site="mi.tv" site_id="ar#max-prime-panamericano-hd" lang="es" xmltv_id="mi.tv:ar#max-prime-panamericano-hd">HBO Xtreme (Panamericano HD)</channel>
+  <channel site="mi.tv" site_id="ar#max-prime-panregional-hd" lang="es" xmltv_id="mi.tv:ar#max-prime-panregional-hd">HBO Xtreme (Panregional HD)</channel>
   <channel site="mi.tv" site_id="ar#max-up" lang="es" xmltv_id="HBOPopLatinAmerica.us@SD">HBO Pop</channel>
   <channel site="mi.tv" site_id="ar#metro" lang="es" xmltv_id="Metro.ar@SD">Metro</channel>
   <channel site="mi.tv" site_id="ar#mtv" lang="es" xmltv_id="MTVLatinAmerica.us@Panregional">MTV</channel>
@@ -153,7 +153,7 @@
   <channel site="mi.tv" site_id="ar#net-tv" lang="es" xmltv_id="NETTV.ar@SD">Net TV</channel>
   <channel site="mi.tv" site_id="ar#nick-jr" lang="es" xmltv_id="NickJrLatinAmerica.us@South">Nick Jr.</channel>
   <channel site="mi.tv" site_id="ar#nickelodeon" lang="es" xmltv_id="NickelodeonLatinAmerica.us@Panregional">Nick</channel>
-  <channel site="mi.tv" site_id="ar#nickelodeon-hd" lang="es" xmltv_id="">Nick 2</channel>
+  <channel site="mi.tv" site_id="ar#nickelodeon-hd" lang="es" xmltv_id="mi.tv:ar#nickelodeon-hd">Nick 2</channel>
   <channel site="mi.tv" site_id="ar#nicktoons" lang="es" xmltv_id="NicktoonsLatinAmerica.us@SD">NickToons</channel>
   <channel site="mi.tv" site_id="ar#pakapaka" lang="es" xmltv_id="Pakapaka.ar@SD">Pakapaka</channel>
   <channel site="mi.tv" site_id="ar#paramount-channel" lang="es" xmltv_id="ParamountNetworkLatinAmerica.us@Panregional">Paramount Network</channel>
@@ -161,15 +161,15 @@
   <channel site="mi.tv" site_id="ar#penthouse" lang="es" xmltv_id="PenthouseGold.us@SD">Penthouse Gold</channel>
   <channel site="mi.tv" site_id="ar#playboy" lang="es" xmltv_id="PlayboyTVLatinAmerica.us@SD">Playboy</channel>
   <channel site="mi.tv" site_id="ar#quiero" lang="es" xmltv_id="QuieroMusicaenmiIdioma.ar@SD">Quiero</channel>
-  <channel site="mi.tv" site_id="ar#rai" lang="es" xmltv_id="">Rai Italia</channel>
+  <channel site="mi.tv" site_id="ar#rai" lang="es" xmltv_id="mi.tv:ar#rai">Rai Italia</channel>
   <channel site="mi.tv" site_id="ar#russia-today-hd" lang="es" xmltv_id="RTenEspanol.ru@SD">Russia Today HD</channel>
   <channel site="mi.tv" site_id="ar#smithsonian-channel" lang="es" xmltv_id="SmithsonianChannelLatinAmerica.us@SD">Smithsonian Channel</channel>
   <channel site="mi.tv" site_id="ar#sony" lang="es" xmltv_id="SonyChannelAndes.us@SD">Sony</channel>
-  <channel site="mi.tv" site_id="ar#sony-hd" lang="es" xmltv_id="">Sony HD</channel>
+  <channel site="mi.tv" site_id="ar#sony-hd" lang="es" xmltv_id="mi.tv:ar#sony-hd">Sony HD</channel>
   <channel site="mi.tv" site_id="ar#space" lang="es" xmltv_id="Space.ar@Panregional">Space</channel>
   <channel site="mi.tv" site_id="ar#studio-universal" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@South">Studio Universal</channel>
-  <channel site="mi.tv" site_id="ar#syfy" lang="es" xmltv_id="">Syfy</channel>
-  <channel site="mi.tv" site_id="ar#tateti" lang="es" xmltv_id="">TaTeTi</channel>
+  <channel site="mi.tv" site_id="ar#syfy" lang="es" xmltv_id="mi.tv:ar#syfy">Syfy</channel>
+  <channel site="mi.tv" site_id="ar#tateti" lang="es" xmltv_id="mi.tv:ar#tateti">TaTeTi</channel>
   <channel site="mi.tv" site_id="ar#tbs" lang="es" xmltv_id="TBSLatinAmerica.us@South">TBS</channel>
   <channel site="mi.tv" site_id="ar#tcm" lang="es" xmltv_id="TCMLatinAmerica.us@South">TCM</channel>
   <channel site="mi.tv" site_id="ar#tecnopolis" lang="es" xmltv_id="TECTV.ar@SD">TECtv</channel>
@@ -183,7 +183,7 @@
   <channel site="mi.tv" site_id="ar#teleocho" lang="es" xmltv_id="TelefeCordoba.ar@SD">Telefe Córdoba</channel>
   <channel site="mi.tv" site_id="ar#telesur" lang="es" xmltv_id="Telesur.ve@SD">teleSUR</channel>
   <channel site="mi.tv" site_id="ar#teveciudad" lang="es" xmltv_id="TVCiudad.uy@SD">TV Ciudad</channel>
-  <channel site="mi.tv" site_id="ar#tierra-mia-tv" lang="es" xmltv_id="">Tierra Mía TV</channel>
+  <channel site="mi.tv" site_id="ar#tierra-mia-tv" lang="es" xmltv_id="mi.tv:ar#tierra-mia-tv">Tierra Mía TV</channel>
   <channel site="mi.tv" site_id="ar#tlnovelas" lang="es" xmltv_id="TlnovelasLatinAmerica.mx@SD">TLNovelas</channel>
   <channel site="mi.tv" site_id="ar#tn" lang="es" xmltv_id="TN.ar@SD">TN</channel>
   <channel site="mi.tv" site_id="ar#tnt" lang="es" xmltv_id="TNTLatinAmerica.us@South">TNT</channel>
@@ -197,17 +197,551 @@
   <channel site="mi.tv" site_id="ar#tv-globo" lang="es" xmltv_id="TVGloboInternacionalAmericas.br@SD">TV Globo</channel>
   <channel site="mi.tv" site_id="ar#tv-nacional-uruguay" lang="es" xmltv_id="Canal5.uy@SD">TV Nacional Uruguay</channel>
   <channel site="mi.tv" site_id="ar#tve" lang="es" xmltv_id="TVEInternacionalAmerica.es@SD">TVE</channel>
-  <channel site="mi.tv" site_id="ar#tvn-chile" lang="es" xmltv_id="">TVN CHILE</channel>
+  <channel site="mi.tv" site_id="ar#tvn-chile" lang="es" xmltv_id="mi.tv:ar#tvn-chile">TVN CHILE</channel>
   <channel site="mi.tv" site_id="ar#tyc-alternativa" lang="es" xmltv_id="TyCSports2.ar@SD">TyC Sports 2</channel>
   <channel site="mi.tv" site_id="ar#tyc-sports" lang="es" xmltv_id="TyCSports.ar@SD">TyC Sports</channel>
   <channel site="mi.tv" site_id="ar#universal-channel" lang="es" xmltv_id="UniversalTVLatinAmerica.us@South">Universal TV</channel>
   <channel site="mi.tv" site_id="ar#uruguay-natural-uruguay" lang="es" xmltv_id="UruguayNaturalTV.uy@SD">Uruguay Natural TV</channel>
   <channel site="mi.tv" site_id="ar#venus" lang="es" xmltv_id="Venus.ar@SD">Venus</channel>
-  <channel site="mi.tv" site_id="ar#vh1" lang="es" xmltv_id="">VH1</channel>
-  <channel site="mi.tv" site_id="ar#vh1-mega-hits" lang="es" xmltv_id="">VH1 Mega Hits</channel>
+  <channel site="mi.tv" site_id="ar#vh1" lang="es" xmltv_id="mi.tv:ar#vh1">VH1</channel>
+  <channel site="mi.tv" site_id="ar#vh1-mega-hits" lang="es" xmltv_id="mi.tv:ar#vh1-mega-hits">VH1 Mega Hits</channel>
   <channel site="mi.tv" site_id="ar#viajar" lang="es" xmltv_id="Viajar.es@SD">Viajar</channel>
   <channel site="mi.tv" site_id="ar#volver" lang="es" xmltv_id="Volver.ar@SD">Volver</channel>
   <channel site="mi.tv" site_id="ar#vtv" lang="es" xmltv_id="VTV.uy@SD">VTV</channel>
   <channel site="mi.tv" site_id="ar#warner-channel" lang="es" xmltv_id="WarnerChannel.us@South">Warner Channel</channel>
   <channel site="mi.tv" site_id="ar#zoomoo" lang="pt" xmltv_id="ZooMoo.sg@SD">ZooMoo</channel>
+  <channel site="directv.com.ar" site_id="120#AME2" lang="es" xmltv_id="directv.com.ar:120#AME2">América TV (ARG)</channel>
+  <channel site="directv.com.ar" site_id="121#CAN7" lang="es" xmltv_id="directv.com.ar:121#CAN7">La TV Pública (ARG)</channel>
+  <channel site="directv.com.ar" site_id="122#CAN9" lang="es" xmltv_id="directv.com.ar:122#CAN9">Canal 9 (ARG)</channel>
+  <channel site="directv.com.ar" site_id="123#TF11" lang="es" xmltv_id="directv.com.ar:123#TF11">Telefe (ARG)</channel>
+  <channel site="directv.com.ar" site_id="124#AR13" lang="es" xmltv_id="directv.com.ar:124#AR13">El Trece (ARG)</channel>
+  <channel site="directv.com.ar" site_id="125#CRUR" lang="es" xmltv_id="directv.com.ar:125#CRUR">Canal Rural</channel>
+  <channel site="directv.com.ar" site_id="126#ENCU" lang="es" xmltv_id="directv.com.ar:126#ENCU">Encuentro (ARG)</channel>
+  <channel site="directv.com.ar" site_id="179#DTS+" lang="es" xmltv_id="directv.com.ar:179#DTS+">DSPORTS +</channel>
+  <channel site="directv.com.ar" site_id="204#STAR" lang="es" xmltv_id="directv.com.ar:204#STAR">STAR Channel</channel>
+  <channel site="directv.com.ar" site_id="207#A&amp;E" lang="es" xmltv_id="directv.com.ar:207#A&amp;amp;E">A&amp;E</channel>
+  <channel site="directv.com.ar" site_id="210#SONY" lang="es" xmltv_id="directv.com.ar:210#SONY">Sony Entertainment</channel>
+  <channel site="directv.com.ar" site_id="215#CMDY" lang="es" xmltv_id="directv.com.ar:215#CMDY">Comedy Central</channel>
+  <channel site="directv.com.ar" site_id="216#TNTN" lang="es" xmltv_id="directv.com.ar:216#TNTN">TNT Novelas</channel>
+  <channel site="directv.com.ar" site_id="217#FX" lang="es" xmltv_id="directv.com.ar:217#FX">FX</channel>
+  <channel site="directv.com.ar" site_id="220#ADSW" lang="es" xmltv_id="directv.com.ar:220#ADSW">Adult Swim</channel>
+  <channel site="directv.com.ar" site_id="221#USA" lang="es" xmltv_id="directv.com.ar:221#USA">Usa Network</channel>
+  <channel site="directv.com.ar" site_id="222#E!" lang="es" xmltv_id="directv.com.ar:222#E!">E! Entertainment</channel>
+  <channel site="directv.com.ar" site_id="223#ID" lang="es" xmltv_id="directv.com.ar:223#ID">Investigation Discovery</channel>
+  <channel site="directv.com.ar" site_id="225#PASN" lang="es" xmltv_id="directv.com.ar:225#PASN">Pasiones</channel>
+  <channel site="directv.com.ar" site_id="226#CEST" lang="es" xmltv_id="directv.com.ar:226#CEST">Canal de las Estrellas</channel>
+  <channel site="directv.com.ar" site_id="227#NVLA" lang="es" xmltv_id="directv.com.ar:227#NVLA">TLNovelas</channel>
+  <channel site="directv.com.ar" site_id="229#DH&amp;H" lang="es" xmltv_id="directv.com.ar:229#DH&amp;amp;H">Discovery Home &amp; Health</channel>
+  <channel site="directv.com.ar" site_id="230#CHIC" lang="es" xmltv_id="directv.com.ar:230#CHIC">MÁS CHIC</channel>
+  <channel site="directv.com.ar" site_id="232#GOUR" lang="es" xmltv_id="directv.com.ar:232#GOUR">El Gourmet</channel>
+  <channel site="directv.com.ar" site_id="236#MAGA" lang="es" xmltv_id="directv.com.ar:236#MAGA">Magazine</channel>
+  <channel site="directv.com.ar" site_id="238#VLVR" lang="es" xmltv_id="directv.com.ar:238#VLVR">Volver</channel>
+  <channel site="directv.com.ar" site_id="264#MTV" lang="es" xmltv_id="directv.com.ar:264#MTV">MTV Latino</channel>
+  <channel site="directv.com.ar" site_id="269#QMMI" lang="es" xmltv_id="directv.com.ar:269#QMMI">Quiero Música en mi Idioma</channel>
+  <channel site="directv.com.ar" site_id="276#HOLATV" lang="es" xmltv_id="directv.com.ar:276#HOLATV">Hola TV</channel>
+  <channel site="directv.com.ar" site_id="291#ORBE21" lang="es" xmltv_id="directv.com.ar:291#ORBE21">Canal 21 (ARG)</channel>
+  <channel site="directv.com.ar" site_id="303#PAKA" lang="es" xmltv_id="directv.com.ar:303#PAKA">PAKA PAKA (ARG)</channel>
+  <channel site="directv.com.ar" site_id="308#NICK" lang="es" xmltv_id="directv.com.ar:308#NICK">Nickelodeon</channel>
+  <channel site="directv.com.ar" site_id="312#DSNY" lang="es" xmltv_id="directv.com.ar:312#DSNY">Disney Channel (Sur)</channel>
+  <channel site="directv.com.ar" site_id="315#DSJR" lang="es" xmltv_id="directv.com.ar:315#DSJR">Disney Junior Sur</channel>
+  <channel site="directv.com.ar" site_id="334#CNTO" lang="es" xmltv_id="directv.com.ar:334#CNTO">Cartoonito</channel>
+  <channel site="directv.com.ar" site_id="350#EWTN" lang="es" xmltv_id="directv.com.ar:350#EWTN">Eternal Word TV Network</channel>
+  <channel site="directv.com.ar" site_id="351#ODTV" lang="es" xmltv_id="directv.com.ar:351#ODTV">OnDIRECTV (Sur)</channel>
+  <channel site="directv.com.ar" site_id="352#ENLC" lang="es" xmltv_id="directv.com.ar:352#ENLC">Enlace</channel>
+  <channel site="directv.com.ar" site_id="360#ODTV" lang="es" xmltv_id="directv.com.ar:360#ODTV">OnDIRECTV (Sur)</channel>
+  <channel site="directv.com.ar" site_id="362#ODTV" lang="es" xmltv_id="directv.com.ar:362#ODTV">OnDIRECTV (Sur)</channel>
+  <channel site="directv.com.ar" site_id="366#ODTV" lang="es" xmltv_id="directv.com.ar:366#ODTV">OnDIRECTV (Sur)</channel>
+  <channel site="directv.com.ar" site_id="368#ODTV" lang="es" xmltv_id="directv.com.ar:368#ODTV">OnDIRECTV (Sur)</channel>
+  <channel site="directv.com.ar" site_id="389#TRBO" lang="es" xmltv_id="directv.com.ar:389#TRBO">Discovery Turbo</channel>
+  <channel site="directv.com.ar" site_id="402#PPV" lang="es" xmltv_id="directv.com.ar:402#PPV">PPV</channel>
+  <channel site="directv.com.ar" site_id="404#PPV" lang="es" xmltv_id="directv.com.ar:404#PPV">PPV</channel>
+  <channel site="directv.com.ar" site_id="406#PPV" lang="es" xmltv_id="directv.com.ar:406#PPV">PPV</channel>
+  <channel site="directv.com.ar" site_id="408#PPV" lang="es" xmltv_id="directv.com.ar:408#PPV">PPV</channel>
+  <channel site="directv.com.ar" site_id="410#PPV" lang="es" xmltv_id="directv.com.ar:410#PPV">PPV</channel>
+  <channel site="directv.com.ar" site_id="464#PBTV" lang="es" xmltv_id="directv.com.ar:464#PBTV">Playboy TV</channel>
+  <channel site="directv.com.ar" site_id="468#VNUS" lang="es" xmltv_id="directv.com.ar:468#VNUS">Venus</channel>
+  <channel site="directv.com.ar" site_id="469#XTSY" lang="es" xmltv_id="directv.com.ar:469#XTSY">XTSY</channel>
+  <channel site="directv.com.ar" site_id="470#HUST" lang="es" xmltv_id="directv.com.ar:470#HUST">HustlerTV</channel>
+  <channel site="directv.com.ar" site_id="471#H2" lang="es" xmltv_id="directv.com.ar:471#H2">History 2</channel>
+  <channel site="directv.com.ar" site_id="472#LIFE" lang="es" xmltv_id="directv.com.ar:472#LIFE">Lifetime</channel>
+  <channel site="directv.com.ar" site_id="503#GLDN" lang="es" xmltv_id="directv.com.ar:503#GLDN">Golden TV</channel>
+  <channel site="directv.com.ar" site_id="507#CC" lang="es" xmltv_id="directv.com.ar:507#CC">Cinecanal (COL)</channel>
+  <channel site="directv.com.ar" site_id="508#STUN" lang="es" xmltv_id="directv.com.ar:508#STUN">Studio Universal</channel>
+  <channel site="directv.com.ar" site_id="512#CNAR" lang="es" xmltv_id="directv.com.ar:512#CNAR">CINE.AR (ARG)</channel>
+  <channel site="directv.com.ar" site_id="514#CL" lang="es" xmltv_id="directv.com.ar:514#CL">Cinelatino</channel>
+  <channel site="directv.com.ar" site_id="516#DPEL" lang="es" xmltv_id="directv.com.ar:516#DPEL">De Película</channel>
+  <channel site="directv.com.ar" site_id="517#EDGE" lang="es" xmltv_id="directv.com.ar:517#EDGE">Golden Edge</channel>
+  <channel site="directv.com.ar" site_id="524#HBOE" lang="es" xmltv_id="directv.com.ar:524#HBOE">HBO (Este)</channel>
+  <channel site="directv.com.ar" site_id="525#HBO2" lang="es" xmltv_id="directv.com.ar:525#HBO2">HBO2</channel>
+  <channel site="directv.com.ar" site_id="526#HBOP" lang="es" xmltv_id="directv.com.ar:526#HBOP">HBO Plus (Este)</channel>
+  <channel site="directv.com.ar" site_id="528#HBOS" lang="es" xmltv_id="directv.com.ar:528#HBOS">HBO Signature</channel>
+  <channel site="directv.com.ar" site_id="534#HBOF" lang="es" xmltv_id="directv.com.ar:534#HBOF">HBO Family (Este)</channel>
+  <channel site="directv.com.ar" site_id="540#HBOMUN" lang="es" xmltv_id="directv.com.ar:540#HBOMUN">HBO Mundi</channel>
+  <channel site="directv.com.ar" site_id="542#HBOXTM" lang="es" xmltv_id="directv.com.ar:542#HBOXTM">HBO Xtreme</channel>
+  <channel site="directv.com.ar" site_id="605#FOXA" lang="es" xmltv_id="directv.com.ar:605#FOXA">FOX Sports (ARG)</channel>
+  <channel site="directv.com.ar" site_id="612#DTS2" lang="es" xmltv_id="directv.com.ar:612#DTS2">DSPORTS 2</channel>
+  <channel site="directv.com.ar" site_id="614#DTS3" lang="es" xmltv_id="directv.com.ar:614#DTS3">DIRECTV Sports 3</channel>
+  <channel site="directv.com.ar" site_id="616#DTS6" lang="es" xmltv_id="directv.com.ar:616#DTS6">DIRECTV Sports 5</channel>
+  <channel site="directv.com.ar" site_id="617#DTS6" lang="es" xmltv_id="directv.com.ar:617#DTS6">Directv Sports</channel>
+  <channel site="directv.com.ar" site_id="620#ESP2" lang="es" xmltv_id="directv.com.ar:620#ESP2">ESPN 2 Latin Sur</channel>
+  <channel site="directv.com.ar" site_id="623#ESPN" lang="es" xmltv_id="directv.com.ar:623#ESPN">ESPN Argentina SD</channel>
+  <channel site="directv.com.ar" site_id="628#GOLF" lang="es" xmltv_id="directv.com.ar:628#GOLF">Golf Channel</channel>
+  <channel site="directv.com.ar" site_id="629#TYCS" lang="es" xmltv_id="directv.com.ar:629#TYCS">TyC Sports</channel>
+  <channel site="directv.com.ar" site_id="704#CNNE" lang="es" xmltv_id="directv.com.ar:704#CNNE">CNN en español</channel>
+  <channel site="directv.com.ar" site_id="706#CNNI" lang="es" xmltv_id="directv.com.ar:706#CNNI">CNN International</channel>
+  <channel site="directv.com.ar" site_id="707#CNNC" lang="es" xmltv_id="directv.com.ar:707#CNNC">CNN Chile</channel>
+  <channel site="directv.com.ar" site_id="708#24HR" lang="es" xmltv_id="directv.com.ar:708#24HR">24 Horas</channel>
+  <channel site="directv.com.ar" site_id="710#BTV" lang="es" xmltv_id="directv.com.ar:710#BTV">Bloomberg Television</channel>
+  <channel site="directv.com.ar" site_id="716#TNOT" lang="es" xmltv_id="directv.com.ar:716#TNOT">TN Todo Noticias</channel>
+  <channel site="directv.com.ar" site_id="717#C5N" lang="es" xmltv_id="directv.com.ar:717#C5N">C5N Canal 5 Noticias (ARG)</channel>
+  <channel site="directv.com.ar" site_id="718#CRON" lang="es" xmltv_id="directv.com.ar:718#CRON">Crónica TV (ARG)</channel>
+  <channel site="directv.com.ar" site_id="719#A24" lang="es" xmltv_id="directv.com.ar:719#A24">A24</channel>
+  <channel site="directv.com.ar" site_id="720#CA26" lang="es" xmltv_id="directv.com.ar:720#CA26">Canal 26 (ARG).</channel>
+  <channel site="directv.com.ar" site_id="725#NT24" lang="es" xmltv_id="directv.com.ar:725#NT24">NTN 24 - Nuestra Tele noticias 24HS</channel>
+  <channel site="directv.com.ar" site_id="727#CNOT" lang="es" xmltv_id="directv.com.ar:727#CNOT">Cable Noticias de Colombia</channel>
+  <channel site="directv.com.ar" site_id="729#TMPO" lang="es" xmltv_id="directv.com.ar:729#TMPO">El Tiempo</channel>
+  <channel site="directv.com.ar" site_id="730#NGEO" lang="es" xmltv_id="directv.com.ar:730#NGEO">National Geographic</channel>
+  <channel site="directv.com.ar" site_id="734#ANML" lang="es" xmltv_id="directv.com.ar:734#ANML">Animal Planet</channel>
+  <channel site="directv.com.ar" site_id="740#TLC" lang="es" xmltv_id="directv.com.ar:740#TLC">TLC - Travel &amp; Living Channel</channel>
+  <channel site="directv.com.ar" site_id="762#ANT3" lang="es" xmltv_id="directv.com.ar:762#ANT3">Antena 3 Internacional</channel>
+  <channel site="directv.com.ar" site_id="766#RAI" lang="es" xmltv_id="directv.com.ar:766#RAI">RAI International</channel>
+  <channel site="directv.com.ar" site_id="768#BBC" lang="es" xmltv_id="directv.com.ar:768#BBC">BBC World News</channel>
+  <channel site="directv.com.ar" site_id="770#DW" lang="es" xmltv_id="directv.com.ar:770#DW">Deutsche Welle</channel>
+  <channel site="directv.com.ar" site_id="772#CRCL" lang="es" xmltv_id="directv.com.ar:772#CRCL">Caracol Internacional</channel>
+  <channel site="directv.com.ar" site_id="774#TVCL" lang="es" xmltv_id="directv.com.ar:774#TVCL">TV Chile</channel>
+  <channel site="directv.com.ar" site_id="775#NTEL" lang="es" xmltv_id="directv.com.ar:775#NTEL">RCN Nuestra Tele</channel>
+  <channel site="directv.com.ar" site_id="776#GLBO" lang="es" xmltv_id="directv.com.ar:776#GLBO">Globo Internacional</channel>
+  <channel site="directv.com.ar" site_id="778#RTPI" lang="es" xmltv_id="directv.com.ar:778#RTPI">RTP Internacional</channel>
+  <channel site="directv.com.ar" site_id="782#NHK" lang="es" xmltv_id="directv.com.ar:782#NHK">NHK World TV</channel>
+  <channel site="directv.com.ar" site_id="788#VTV" lang="es" xmltv_id="directv.com.ar:788#VTV">VTV (URU)</channel>
+  <channel site="directv.com.ar" site_id="814#ZEE" lang="es" xmltv_id="directv.com.ar:814#ZEE">ZEE TV</channel>
+  <channel site="directv.com.ar" site_id="824#PRMT" lang="es" xmltv_id="directv.com.ar:824#PRMT">Paramount Network</channel>
+  <channel site="directv.com.ar" site_id="829#A3SE" lang="es" xmltv_id="directv.com.ar:829#A3SE">Atres Series</channel>
+  <channel site="directv.com.ar" site_id="856#DXTV" lang="es" xmltv_id="directv.com.ar:856#DXTV">DeporTV</channel>
+  <channel site="directv.com.ar" site_id="858#AMC" lang="es" xmltv_id="directv.com.ar:858#AMC">AMC</channel>
+  <channel site="directv.com.ar" site_id="883#FOOD" lang="es" xmltv_id="directv.com.ar:883#FOOD">Food Network</channel>
+  <channel site="directv.com.ar" site_id="911#SPAC" lang="es" xmltv_id="directv.com.ar:911#SPAC">Space (Sur)</channel>
+  <channel site="directv.com.ar" site_id="913#TOON" lang="es" xmltv_id="directv.com.ar:913#TOON">Cartoon Network (Sur)</channel>
+  <channel site="directv.com.ar" site_id="915#TNT" lang="es" xmltv_id="directv.com.ar:915#TNT">TNT (SUR)</channel>
+  <channel site="directv.com.ar" site_id="921#TNTS" lang="es" xmltv_id="directv.com.ar:921#TNTS">TNT Series</channel>
+  <channel site="directv.com.ar" site_id="971#HBOPOP" lang="es" xmltv_id="directv.com.ar:971#HBOPOP">HBO Pop</channel>
+  <channel site="directv.com.ar" site_id="973#TMAX" lang="es" xmltv_id="directv.com.ar:973#TMAX">Telemax</channel>
+  <channel site="directv.com.ar" site_id="976#AMDP" lang="es" xmltv_id="directv.com.ar:976#AMDP">Radio del Plata (ARG)</channel>
+  <channel site="directv.com.ar" site_id="977#RADS" lang="es" xmltv_id="directv.com.ar:977#RADS">Radio Disney (ARG)</channel>
+  <channel site="directv.com.ar" site_id="980#CNUR" lang="es" xmltv_id="directv.com.ar:980#CNUR">Unión Radio Noticias</channel>
+  <channel site="directv.com.ar" site_id="981#1011" lang="es" xmltv_id="directv.com.ar:981#1011">FM Latina 101.1 (ARG)</channel>
+  <channel site="directv.com.ar" site_id="982#CARA" lang="es" xmltv_id="directv.com.ar:982#CARA">Radio Caracol</channel>
+  <channel site="directv.com.ar" site_id="984#RFI" lang="es" xmltv_id="directv.com.ar:984#RFI">Radio France Internationale</channel>
+  <channel site="directv.com.ar" site_id="1017#CAN7HD" lang="es" xmltv_id="directv.com.ar:1017#CAN7HD">La TV Pública HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1032#DTS+HD" lang="es" xmltv_id="directv.com.ar:1032#DTS+HD">DSPORTS + HD</channel>
+  <channel site="directv.com.ar" site_id="1035#DTSHD9" lang="es" xmltv_id="directv.com.ar:1035#DTSHD9">DIRECTV SPORTS HD</channel>
+  <channel site="directv.com.ar" site_id="1041#SONYHD" lang="es" xmltv_id="directv.com.ar:1041#SONYHD">Sony Entertainment HD</channel>
+  <channel site="directv.com.ar" site_id="1080#GOLFHD" lang="es" xmltv_id="directv.com.ar:1080#GOLFHD">Golf Channel HD</channel>
+  <channel site="directv.com.ar" site_id="1081#TF11HD" lang="es" xmltv_id="directv.com.ar:1081#TF11HD">Telefe HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1082#DXTVHD" lang="es" xmltv_id="directv.com.ar:1082#DXTVHD">DeporTV HD</channel>
+  <channel site="directv.com.ar" site_id="1083#STAR" lang="es" xmltv_id="directv.com.ar:1083#STAR">STAR Channel HD</channel>
+  <channel site="directv.com.ar" site_id="1084#DTV2HD" lang="es" xmltv_id="directv.com.ar:1084#DTV2HD">DSPORTS 2 HD</channel>
+  <channel site="directv.com.ar" site_id="1086#A3SEHD" lang="es" xmltv_id="directv.com.ar:1086#A3SEHD">Atres Series HD</channel>
+  <channel site="directv.com.ar" site_id="1087#PRMTHD" lang="es" xmltv_id="directv.com.ar:1087#PRMTHD">Paramount HD</channel>
+  <channel site="directv.com.ar" site_id="1090#HOLAHD" lang="es" xmltv_id="directv.com.ar:1090#HOLAHD">Hola TV HD</channel>
+  <channel site="directv.com.ar" site_id="1092#DSCHD" lang="es" xmltv_id="directv.com.ar:1092#DSCHD">Discovery Channel HD</channel>
+  <channel site="directv.com.ar" site_id="1099#DTSAHD" lang="es" xmltv_id="directv.com.ar:1099#DTSAHD">DSPORTS (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1103#HBOSHD" lang="es" xmltv_id="directv.com.ar:1103#HBOSHD">HBO Signature HD</channel>
+  <channel site="directv.com.ar" site_id="1106#ODTVHD" lang="es" xmltv_id="directv.com.ar:1106#ODTVHD">OnDIRECTV HD (Sur)</channel>
+  <channel site="directv.com.ar" site_id="1107#ODTVHD" lang="es" xmltv_id="directv.com.ar:1107#ODTVHD">OnDIRECTV HD (Sur)</channel>
+  <channel site="directv.com.ar" site_id="1122#CAN9HD" lang="es" xmltv_id="directv.com.ar:1122#CAN9HD">Canal 9 HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1124#AR13HD" lang="es" xmltv_id="directv.com.ar:1124#AR13HD">El Trece HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1126#GLDNHD" lang="es" xmltv_id="directv.com.ar:1126#GLDNHD">Golden HD</channel>
+  <channel site="directv.com.ar" site_id="1135#AME2HD" lang="es" xmltv_id="directv.com.ar:1135#AME2HD">América TV HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1143#HBOPHD" lang="es" xmltv_id="directv.com.ar:1143#HBOPHD">HBO Plus HD</channel>
+  <channel site="directv.com.ar" site_id="1145#KIDSHD" lang="es" xmltv_id="directv.com.ar:1145#KIDSHD">Discovery Kids HD</channel>
+  <channel site="directv.com.ar" site_id="1146#IDHD" lang="es" xmltv_id="directv.com.ar:1146#IDHD">Discovery ID HD</channel>
+  <channel site="directv.com.ar" site_id="1159#LIFEHD" lang="es" xmltv_id="directv.com.ar:1159#LIFEHD">Lifetime HD</channel>
+  <channel site="directv.com.ar" site_id="1177#ESP2HD" lang="es" xmltv_id="directv.com.ar:1177#ESP2HD">ESPN 2 Latin Sur HD</channel>
+  <channel site="directv.com.ar" site_id="1180#ANMLHD" lang="es" xmltv_id="directv.com.ar:1180#ANMLHD">Animal Planet HD</channel>
+  <channel site="directv.com.ar" site_id="1182#LIFEHD" lang="es" xmltv_id="directv.com.ar:1182#LIFEHD">Lifetime HD</channel>
+  <channel site="directv.com.ar" site_id="1185#H2HD" lang="es" xmltv_id="directv.com.ar:1185#H2HD">H2 HD</channel>
+  <channel site="directv.com.ar" site_id="1187#TLCHD" lang="es" xmltv_id="directv.com.ar:1187#TLCHD">TLC HD</channel>
+  <channel site="directv.com.ar" site_id="1188#STAR" lang="es" xmltv_id="directv.com.ar:1188#STAR">STAR Channel HD</channel>
+  <channel site="directv.com.ar" site_id="1190#HBOFHD" lang="es" xmltv_id="directv.com.ar:1190#HBOFHD">HBO Family HD</channel>
+  <channel site="directv.com.ar" site_id="1197#HBO2HD" lang="es" xmltv_id="directv.com.ar:1197#HBO2HD">HBO2HD</channel>
+  <channel site="directv.com.ar" site_id="1206#WTVHD" lang="es" xmltv_id="directv.com.ar:1206#WTVHD">Warner Channel HD</channel>
+  <channel site="directv.com.ar" site_id="1207#A&amp;EHD" lang="es" xmltv_id="directv.com.ar:1207#A&amp;amp;EHD">A&amp;E HD</channel>
+  <channel site="directv.com.ar" site_id="1210#SONYHD" lang="es" xmltv_id="directv.com.ar:1210#SONYHD">Sony Entertainment HD</channel>
+  <channel site="directv.com.ar" site_id="1213#TNTSHD" lang="es" xmltv_id="directv.com.ar:1213#TNTSHD">TNT Series HD</channel>
+  <channel site="directv.com.ar" site_id="1215#CMDYHD" lang="es" xmltv_id="directv.com.ar:1215#CMDYHD">Comedy Central HD</channel>
+  <channel site="directv.com.ar" site_id="1219#USAN" lang="es" xmltv_id="directv.com.ar:1219#USAN">Usa Network HD</channel>
+  <channel site="directv.com.ar" site_id="1221#HOLAHD" lang="es" xmltv_id="directv.com.ar:1221#HOLAHD">Hola TV HD</channel>
+  <channel site="directv.com.ar" site_id="1229#DH&amp;HHD" lang="es" xmltv_id="directv.com.ar:1229#DH&amp;amp;HHD">Discovery Home &amp; Health HD</channel>
+  <channel site="directv.com.ar" site_id="1233#FOODHD" lang="es" xmltv_id="directv.com.ar:1233#FOODHD">Food Network HD</channel>
+  <channel site="directv.com.ar" site_id="1264#MTVHD" lang="es" xmltv_id="directv.com.ar:1264#MTVHD">MTV HD</channel>
+  <channel site="directv.com.ar" site_id="1294#ESPHD" lang="es" xmltv_id="directv.com.ar:1294#ESPHD">ESPN Premium (HD)</channel>
+  <channel site="directv.com.ar" site_id="1295#TNTSHD" lang="es" xmltv_id="directv.com.ar:1295#TNTSHD">TNT SPORTS HD</channel>
+  <channel site="directv.com.ar" site_id="1297#AMCHD" lang="es" xmltv_id="directv.com.ar:1297#AMCHD">AMC HD</channel>
+  <channel site="directv.com.ar" site_id="1304#TOONHD" lang="es" xmltv_id="directv.com.ar:1304#TOONHD">Cartoon Network HD</channel>
+  <channel site="directv.com.ar" site_id="1308#NICKHD" lang="es" xmltv_id="directv.com.ar:1308#NICKHD">Nickelodeon HD</channel>
+  <channel site="directv.com.ar" site_id="1312#DISNHD" lang="es" xmltv_id="directv.com.ar:1312#DISNHD">Disney HD</channel>
+  <channel site="directv.com.ar" site_id="1337#DTV4K" lang="es" xmltv_id="directv.com.ar:1337#DTV4K">DIRECTV 4K: Ultra HD</channel>
+  <channel site="directv.com.ar" site_id="1377#A&amp;EHD" lang="es" xmltv_id="directv.com.ar:1377#A&amp;amp;EHD">A&amp;E HD</channel>
+  <channel site="directv.com.ar" site_id="1381#USAN" lang="es" xmltv_id="directv.com.ar:1381#USAN">Usa Network HD</channel>
+  <channel site="directv.com.ar" site_id="1382#GOLFHD" lang="es" xmltv_id="directv.com.ar:1382#GOLFHD">Golf Channel HD</channel>
+  <channel site="directv.com.ar" site_id="1383#MTVHD" lang="es" xmltv_id="directv.com.ar:1383#MTVHD">MTV HD</channel>
+  <channel site="directv.com.ar" site_id="1402#PPVHD" lang="es" xmltv_id="directv.com.ar:1402#PPVHD">PPV HD</channel>
+  <channel site="directv.com.ar" site_id="1404#PPVHD" lang="es" xmltv_id="directv.com.ar:1404#PPVHD">PPV HD</channel>
+  <channel site="directv.com.ar" site_id="1406#PPVHD" lang="es" xmltv_id="directv.com.ar:1406#PPVHD">PPVHD</channel>
+  <channel site="directv.com.ar" site_id="1422#MTOPHD" lang="es" xmltv_id="directv.com.ar:1422#MTOPHD">Music Top HD</channel>
+  <channel site="directv.com.ar" site_id="1423#NETVHD" lang="es" xmltv_id="directv.com.ar:1423#NETVHD">NET TV HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1438#NIKHD" lang="es" xmltv_id="directv.com.ar:1438#NIKHD">Nick JR. HD</channel>
+  <channel site="directv.com.ar" site_id="1439#UNIHD" lang="es" xmltv_id="directv.com.ar:1439#UNIHD">Universal TV HD (Sur)</channel>
+  <channel site="directv.com.ar" site_id="1442#HBOHD" lang="es" xmltv_id="directv.com.ar:1442#HBOHD">HBO HD</channel>
+  <channel site="directv.com.ar" site_id="1471#PPVHD" lang="es" xmltv_id="directv.com.ar:1471#PPVHD">PPV HD</channel>
+  <channel site="directv.com.ar" site_id="1472#PPVHD" lang="es" xmltv_id="directv.com.ar:1472#PPVHD">PPV HD</channel>
+  <channel site="directv.com.ar" site_id="1477#DSNYJR" lang="es" xmltv_id="directv.com.ar:1477#DSNYJR">Disney Jr. HD</channel>
+  <channel site="directv.com.ar" site_id="1491#CMAXHD" lang="es" xmltv_id="directv.com.ar:1491#CMAXHD">Cinemax HD (Sur)</channel>
+  <channel site="directv.com.ar" site_id="1493#HGTVHD" lang="es" xmltv_id="directv.com.ar:1493#HGTVHD">Home &amp; Garden TV HD</channel>
+  <channel site="directv.com.ar" site_id="1497#PASHD" lang="es" xmltv_id="directv.com.ar:1497#PASHD">Pasiones HD</channel>
+  <channel site="directv.com.ar" site_id="1502#TNTHD" lang="es" xmltv_id="directv.com.ar:1502#TNTHD">TNT HD</channel>
+  <channel site="directv.com.ar" site_id="1507#CCHD" lang="es" xmltv_id="directv.com.ar:1507#CCHD">Cinecanal HD</channel>
+  <channel site="directv.com.ar" site_id="1508#STUNHD" lang="es" xmltv_id="directv.com.ar:1508#STUNHD">Studio Universal HD</channel>
+  <channel site="directv.com.ar" site_id="1510#PRMTHD" lang="es" xmltv_id="directv.com.ar:1510#PRMTHD">Paramount Network HD</channel>
+  <channel site="directv.com.ar" site_id="1518#SPCHD" lang="es" xmltv_id="directv.com.ar:1518#SPCHD">Space HD</channel>
+  <channel site="directv.com.ar" site_id="1523#E!HD" lang="es" xmltv_id="directv.com.ar:1523#E!HD">E! Entertainment HD</channel>
+  <channel site="directv.com.ar" site_id="1524#HBOHD" lang="es" xmltv_id="directv.com.ar:1524#HBOHD">HBO HD</channel>
+  <channel site="directv.com.ar" site_id="1528#HBOSHD" lang="es" xmltv_id="directv.com.ar:1528#HBOSHD">HBO Signature HD</channel>
+  <channel site="directv.com.ar" site_id="1534#HBOFHD" lang="es" xmltv_id="directv.com.ar:1534#HBOFHD">HBO Family HD</channel>
+  <channel site="directv.com.ar" site_id="1535#TMIAHD" lang="es" xmltv_id="directv.com.ar:1535#TMIAHD">Tierra Mia HD</channel>
+  <channel site="directv.com.ar" site_id="1536#UNIHD" lang="es" xmltv_id="directv.com.ar:1536#UNIHD">Universal TV HD (Sur)</channel>
+  <channel site="directv.com.ar" site_id="1539#QMMIHD" lang="es" xmltv_id="directv.com.ar:1539#QMMIHD">Quiero Mi Musica en Mi Idioma HD</channel>
+  <channel site="directv.com.ar" site_id="1541#MAGAHD" lang="es" xmltv_id="directv.com.ar:1541#MAGAHD">Magazine HD</channel>
+  <channel site="directv.com.ar" site_id="1542#HBOXTM" lang="es" xmltv_id="directv.com.ar:1542#HBOXTM">HBO Xtreme</channel>
+  <channel site="directv.com.ar" site_id="1544#Ve+HD" lang="es" xmltv_id="directv.com.ar:1544#Ve+HD">VePLUS HD</channel>
+  <channel site="directv.com.ar" site_id="1573#AMCHD" lang="es" xmltv_id="directv.com.ar:1573#AMCHD">AMC HD</channel>
+  <channel site="directv.com.ar" site_id="1574#A24HD" lang="es" xmltv_id="directv.com.ar:1574#A24HD">A24 HD</channel>
+  <channel site="directv.com.ar" site_id="1580#CA26HD" lang="es" xmltv_id="directv.com.ar:1580#CA26HD">Canal 26 HD</channel>
+  <channel site="directv.com.ar" site_id="1582#CMAXHD" lang="es" xmltv_id="directv.com.ar:1582#CMAXHD">Cinemax HD (Sur)</channel>
+  <channel site="directv.com.ar" site_id="1584#DXTVHD" lang="es" xmltv_id="directv.com.ar:1584#DXTVHD">DeporTV HD</channel>
+  <channel site="directv.com.ar" site_id="1586#IDHD" lang="es" xmltv_id="directv.com.ar:1586#IDHD">Discovery ID HD</channel>
+  <channel site="directv.com.ar" site_id="1587#DSNYJR" lang="es" xmltv_id="directv.com.ar:1587#DSNYJR">Disney Jr. HD</channel>
+  <channel site="directv.com.ar" site_id="1589#AR13HD" lang="es" xmltv_id="directv.com.ar:1589#AR13HD">El Trece HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1590#FOODHD" lang="es" xmltv_id="directv.com.ar:1590#FOODHD">Food Network HD</channel>
+  <channel site="directv.com.ar" site_id="1597#HBO2HD" lang="es" xmltv_id="directv.com.ar:1597#HBO2HD">HBO2HD</channel>
+  <channel site="directv.com.ar" site_id="1598#LN+HD" lang="es" xmltv_id="directv.com.ar:1598#LN+HD">La Nacion + HD</channel>
+  <channel site="directv.com.ar" site_id="1605#FOXAHD" lang="es" xmltv_id="directv.com.ar:1605#FOXAHD">FOX Sports Argentina HD</channel>
+  <channel site="directv.com.ar" site_id="1614#DTVSHD" lang="es" xmltv_id="directv.com.ar:1614#DTVSHD">DIRECTV SPORTS HD</channel>
+  <channel site="directv.com.ar" site_id="1616#DTVSHD" lang="es" xmltv_id="directv.com.ar:1616#DTVSHD">DIRECTV SPORTS HD</channel>
+  <channel site="directv.com.ar" site_id="1617#DTVSHD" lang="es" xmltv_id="directv.com.ar:1617#DTVSHD">DIRECTV SPORTS HD.</channel>
+  <channel site="directv.com.ar" site_id="1620#ESP4HD" lang="es" xmltv_id="directv.com.ar:1620#ESP4HD">ESPN 4 HD</channel>
+  <channel site="directv.com.ar" site_id="1623#ESPNHD" lang="es" xmltv_id="directv.com.ar:1623#ESPNHD">ESPN Argentina HD</channel>
+  <channel site="directv.com.ar" site_id="1629#TYCHD" lang="es" xmltv_id="directv.com.ar:1629#TYCHD">TyC Sports HD</channel>
+  <channel site="directv.com.ar" site_id="1647#NETVHD" lang="es" xmltv_id="directv.com.ar:1647#NETVHD">NET TV HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1649#NIKHD" lang="es" xmltv_id="directv.com.ar:1649#NIKHD">Nick JR. HD</channel>
+  <channel site="directv.com.ar" site_id="1656#NICKHD" lang="es" xmltv_id="directv.com.ar:1656#NICKHD">Nickelodeon HD</channel>
+  <channel site="directv.com.ar" site_id="1665#PASHD" lang="es" xmltv_id="directv.com.ar:1665#PASHD">Pasiones HD</channel>
+  <channel site="directv.com.ar" site_id="1666#STUNHD" lang="es" xmltv_id="directv.com.ar:1666#STUNHD">Studio Universal HD</channel>
+  <channel site="directv.com.ar" site_id="1669#TF11HD" lang="es" xmltv_id="directv.com.ar:1669#TF11HD">Telefe HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1672#TNOTHD" lang="es" xmltv_id="directv.com.ar:1672#TNOTHD">TN Noticias HD</channel>
+  <channel site="directv.com.ar" site_id="1674#TNTSHD" lang="es" xmltv_id="directv.com.ar:1674#TNTSHD">TNT SPORTS HD</channel>
+  <channel site="directv.com.ar" site_id="1689#E!HD" lang="es" xmltv_id="directv.com.ar:1689#E!HD">E! Entertainment HD</channel>
+  <channel site="directv.com.ar" site_id="1715#LN+HD" lang="es" xmltv_id="directv.com.ar:1715#LN+HD">La Nación + HD</channel>
+  <channel site="directv.com.ar" site_id="1716#TNOTHD" lang="es" xmltv_id="directv.com.ar:1716#TNOTHD">TN Noticias HD</channel>
+  <channel site="directv.com.ar" site_id="1717#C5NHD" lang="es" xmltv_id="directv.com.ar:1717#C5NHD">C5N HD</channel>
+  <channel site="directv.com.ar" site_id="1719#A24HD" lang="es" xmltv_id="directv.com.ar:1719#A24HD">A24 HD</channel>
+  <channel site="directv.com.ar" site_id="1720#CA26HD" lang="es" xmltv_id="directv.com.ar:1720#CA26HD">Canal 26 HD</channel>
+  <channel site="directv.com.ar" site_id="1721#ENCINT" lang="es" xmltv_id="directv.com.ar:1721#ENCINT">Encuentro Internacional</channel>
+  <channel site="directv.com.ar" site_id="1730#NGEOHD" lang="es" xmltv_id="directv.com.ar:1730#NGEOHD">National Geographic HD</channel>
+  <channel site="directv.com.ar" site_id="1732#DISTHD" lang="es" xmltv_id="directv.com.ar:1732#DISTHD">Discovery Theater HD</channel>
+  <channel site="directv.com.ar" site_id="1734#ANMLHD" lang="es" xmltv_id="directv.com.ar:1734#ANMLHD">Animal Planet HD</channel>
+  <channel site="directv.com.ar" site_id="1738#DISWHD" lang="es" xmltv_id="directv.com.ar:1738#DISWHD">Discovery World HD</channel>
+  <channel site="directv.com.ar" site_id="1740#TLCHD" lang="es" xmltv_id="directv.com.ar:1740#TLCHD">TLC HD</channel>
+  <channel site="directv.com.ar" site_id="1741#DHEHD" lang="es" xmltv_id="directv.com.ar:1741#DHEHD">DHE HD</channel>
+  <channel site="directv.com.ar" site_id="1742#THCHD" lang="es" xmltv_id="directv.com.ar:1742#THCHD">History Andes HD</channel>
+  <channel site="directv.com.ar" site_id="1743#DHEHD" lang="es" xmltv_id="directv.com.ar:1743#DHEHD">DHE HD</channel>
+  <channel site="directv.com.ar" site_id="1744#H2HD" lang="es" xmltv_id="directv.com.ar:1744#H2HD">H2 HD</channel>
+  <channel site="directv.com.ar" site_id="1748#CANAHD" lang="es" xmltv_id="directv.com.ar:1748#CANAHD">Canal A HD</channel>
+  <channel site="directv.com.ar" site_id="1751#GOURHD" lang="es" xmltv_id="directv.com.ar:1751#GOURHD">El Gourmet HD</channel>
+  <channel site="directv.com.ar" site_id="1752#GOURHD" lang="es" xmltv_id="directv.com.ar:1752#GOURHD">El Gourmet HD</channel>
+  <channel site="directv.com.ar" site_id="1754#TVNOT" lang="es" xmltv_id="directv.com.ar:1754#TVNOT">TV Perú Noticias HD</channel>
+  <channel site="directv.com.ar" site_id="1755#TV7HD" lang="es" xmltv_id="directv.com.ar:1755#TV7HD">TV Perú HD</channel>
+  <channel site="directv.com.ar" site_id="1762#ANT3HD" lang="es" xmltv_id="directv.com.ar:1762#ANT3HD">Antena 3 HD</channel>
+  <channel site="directv.com.ar" site_id="1773#AXNHD" lang="es" xmltv_id="directv.com.ar:1773#AXNHD">AXN HD</channel>
+  <channel site="directv.com.ar" site_id="1774#AXNHD" lang="es" xmltv_id="directv.com.ar:1774#AXNHD">AXN HD</channel>
+  <channel site="directv.com.ar" site_id="1775#PXSHD" lang="es" xmltv_id="directv.com.ar:1775#PXSHD">PX Sports HD</channel>
+  <channel site="directv.com.ar" site_id="1789#TvCIUD" lang="es" xmltv_id="directv.com.ar:1789#TvCIUD">Tv Ciudad</channel>
+  <channel site="directv.com.ar" site_id="1793#IPHD" lang="es" xmltv_id="directv.com.ar:1793#IPHD">IP Noticias HD</channel>
+  <channel site="directv.com.ar" site_id="1794#IPHD" lang="es" xmltv_id="directv.com.ar:1794#IPHD">IP Noticias HD</channel>
+  <channel site="directv.com.ar" site_id="1804#ESC+HD" lang="es" xmltv_id="directv.com.ar:1804#ESC+HD">Escuela + HD</channel>
+  <channel site="directv.com.ar" site_id="1829#ESP3HD" lang="es" xmltv_id="directv.com.ar:1829#ESP3HD">ESPN 3 Sur HD</channel>
+  <channel site="directv.com.ar" site_id="1851#UNREHD" lang="es" xmltv_id="directv.com.ar:1851#UNREHD">Universal Reality HD</channel>
+  <channel site="directv.com.ar" site_id="1852#UNREHD" lang="es" xmltv_id="directv.com.ar:1852#UNREHD">Universal Reality HD</channel>
+  <channel site="directv.com.ar" site_id="1853#UPROHD" lang="es" xmltv_id="directv.com.ar:1853#UPROHD">Universal Premiere Oeste HD</channel>
+  <channel site="directv.com.ar" site_id="1854#UPROHD" lang="es" xmltv_id="directv.com.ar:1854#UPROHD">Universal Premiere Oeste HD</channel>
+  <channel site="directv.com.ar" site_id="1855#UNCOHD" lang="es" xmltv_id="directv.com.ar:1855#UNCOHD">Universal Crime Oeste HD</channel>
+  <channel site="directv.com.ar" site_id="1856#UNCOHD" lang="es" xmltv_id="directv.com.ar:1856#UNCOHD">UNIVERSAL Cinema West.</channel>
+  <channel site="directv.com.ar" site_id="1857#UPREHD" lang="es" xmltv_id="directv.com.ar:1857#UPREHD">Universal Premiere Este HD</channel>
+  <channel site="directv.com.ar" site_id="1858#UPREHD" lang="es" xmltv_id="directv.com.ar:1858#UPREHD">Universal Premiere Este HD</channel>
+  <channel site="directv.com.ar" site_id="1859#UNCIHD" lang="es" xmltv_id="directv.com.ar:1859#UNCIHD">Universal Cinema HD</channel>
+  <channel site="directv.com.ar" site_id="1860#UNCIHD" lang="es" xmltv_id="directv.com.ar:1860#UNCIHD">Universal Cinema HD</channel>
+  <channel site="directv.com.ar" site_id="1861#UNCYHD" lang="es" xmltv_id="directv.com.ar:1861#UNCYHD">Universal Comedy HD</channel>
+  <channel site="directv.com.ar" site_id="1862#UNCYHD" lang="es" xmltv_id="directv.com.ar:1862#UNCYHD">Universal Comedy HD</channel>
+  <channel site="directv.com.ar" site_id="1863#UNCEHD" lang="es" xmltv_id="directv.com.ar:1863#UNCEHD">Universal Crime Este HD.</channel>
+  <channel site="directv.com.ar" site_id="1873#UNCEHD" lang="es" xmltv_id="directv.com.ar:1873#UNCEHD">Universal Crime Este HD</channel>
+  <channel site="directv.com.ar" site_id="1876#DTSFHD" lang="es" xmltv_id="directv.com.ar:1876#DTSFHD">DSPORTS Fight</channel>
+  <channel site="directv.com.ar" site_id="1877#DTSFHD" lang="es" xmltv_id="directv.com.ar:1877#DTSFHD">DSPORTS Fight</channel>
+  <channel site="directv.com.ar" site_id="1882#TYC2HD" lang="es" xmltv_id="directv.com.ar:1882#TYC2HD">TyC Sports2</channel>
+  <channel site="directv.com.ar" site_id="1885#SOMVHD" lang="es" xmltv_id="directv.com.ar:1885#SOMVHD">Sony Movies HD</channel>
+  <channel site="directv.com.ar" site_id="1886#SOMVHD" lang="es" xmltv_id="directv.com.ar:1886#SOMVHD">Sony Movies</channel>
+  <channel site="directv.com.ar" site_id="1901#DNEWHD" lang="es" xmltv_id="directv.com.ar:1901#DNEWHD">DNews HD</channel>
+  <channel site="directv.com.ar" site_id="1902#DTVHD" lang="es" xmltv_id="directv.com.ar:1902#DTVHD">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="1904#DTVHD" lang="es" xmltv_id="directv.com.ar:1904#DTVHD">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="1905#DTVHD" lang="es" xmltv_id="directv.com.ar:1905#DTVHD">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="1906#DTVHD" lang="es" xmltv_id="directv.com.ar:1906#DTVHD">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="1907#DTVHD" lang="es" xmltv_id="directv.com.ar:1907#DTVHD">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="1908#DTVHD" lang="es" xmltv_id="directv.com.ar:1908#DTVHD">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="1910#DTVHD" lang="es" xmltv_id="directv.com.ar:1910#DTVHD">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="1941#DSHOW" lang="es" xmltv_id="directv.com.ar:1941#DSHOW">DShow HD</channel>
+  <channel site="directv.com.ar" site_id="1942#DSHOW" lang="es" xmltv_id="directv.com.ar:1942#DSHOW">DShow HD</channel>
+  <channel site="directv.com.ar" site_id="1943#DSHOW" lang="es" xmltv_id="directv.com.ar:1943#DSHOW">DShow HD</channel>
+  <channel site="directv.com.ar" site_id="1962#CNLE" lang="es" xmltv_id="directv.com.ar:1962#CNLE">CNLE</channel>
+  <channel site="directv.com.ar" site_id="1963#FXS2HD" lang="es" xmltv_id="directv.com.ar:1963#FXS2HD">FOX Sports 2 HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="1964#FXS3HD" lang="es" xmltv_id="directv.com.ar:1964#FXS3HD">FOX Sports 3 HD (ARG)</channel>
+  <channel site="directv.com.ar" site_id="2130#INFOHD" lang="es" xmltv_id="directv.com.ar:2130#INFOHD">Cómo Contratar Premium HD</channel>
+  <channel site="directv.com.ar" site_id="2156#KZOHD" lang="es" xmltv_id="directv.com.ar:2156#KZOHD">KZO HD</channel>
+  <channel site="directv.com.ar" site_id="2157#KZOHD" lang="es" xmltv_id="directv.com.ar:2157#KZOHD">KZOHD</channel>
+  <channel site="directv.com.ar" site_id="2161#ALCHD" lang="es" xmltv_id="directv.com.ar:2161#ALCHD">Alacocina TV HD</channel>
+  <channel site="directv.com.ar" site_id="2182#DGOHD" lang="es" xmltv_id="directv.com.ar:2182#DGOHD">DGO Promo HD</channel>
+  <channel site="directv.com.ar" site_id="2199#ESC+HD" lang="es" xmltv_id="directv.com.ar:2199#ESC+HD">Escuela + HD</channel>
+  <channel site="directv.com.ar" site_id="2216#LATV" lang="es" xmltv_id="directv.com.ar:2216#LATV">Latina TV HD</channel>
+  <channel site="directv.com.ar" site_id="3084#FXHD" lang="es" xmltv_id="directv.com.ar:3084#FXHD">FX HD</channel>
+  <channel site="directv.com.ar" site_id="3125#DTSA" lang="es" xmltv_id="directv.com.ar:3125#DTSA">DSPORTS (ARG)</channel>
+  <channel site="directv.com.ar" site_id="3213#TNTSHD" lang="es" xmltv_id="directv.com.ar:3213#TNTSHD">TNT Series HD</channel>
+  <channel site="directv.com.ar" site_id="3214#A3SEHD" lang="es" xmltv_id="directv.com.ar:3214#A3SEHD">Atres Series HD.</channel>
+  <channel site="directv.com.ar" site_id="3312#DISNHD" lang="es" xmltv_id="directv.com.ar:3312#DISNHD">Disney HD</channel>
+  <channel site="directv.com.ar" site_id="3542#HBOXTM" lang="es" xmltv_id="directv.com.ar:3542#HBOXTM">HBO Xtreme.</channel>
+  <channel site="directv.com.ar" site_id="4032#THC" lang="es" xmltv_id="directv.com.ar:4032#THC">History (Sur)</channel>
+  <channel site="directv.com.ar" site_id="4034#WTV" lang="es" xmltv_id="directv.com.ar:4034#WTV">Warner Channel</channel>
+  <channel site="directv.com.ar" site_id="4036#AXN" lang="es" xmltv_id="directv.com.ar:4036#AXN">AXN</channel>
+  <channel site="directv.com.ar" site_id="4055#DISC" lang="es" xmltv_id="directv.com.ar:4055#DISC">Discovery Channel (Sur)</channel>
+  <channel site="directv.com.ar" site_id="4061#DTVS" lang="es" xmltv_id="directv.com.ar:4061#DTVS">Portal DIRECTV Sports</channel>
+  <channel site="directv.com.ar" site_id="4070#KIDS" lang="es" xmltv_id="directv.com.ar:4070#KIDS">Discovery Kids (Sur)</channel>
+  <channel site="directv.com.ar" site_id="4139#CLUZ" lang="es" xmltv_id="directv.com.ar:4139#CLUZ">Canal LUZ (ARG)</channel>
+  <channel site="directv.com.ar" site_id="4145#LN+" lang="es" xmltv_id="directv.com.ar:4145#LN+">La Nacion +</channel>
+  <channel site="directv.com.ar" site_id="4154#TLMD" lang="es" xmltv_id="directv.com.ar:4154#TLMD">Telemundo Internacional</channel>
+  <channel site="directv.com.ar" site_id="4197#TIGO" lang="es" xmltv_id="directv.com.ar:4197#TIGO">TIGO Sports</channel>
+  <channel site="directv.com.ar" site_id="4214#RN" lang="es" xmltv_id="directv.com.ar:4214#RN">Radio Nacional</channel>
+  <channel site="directv.com.ar" site_id="4219#CMAX" lang="es" xmltv_id="directv.com.ar:4219#CMAX">Cinemax Sur</channel>
+  <channel site="directv.com.ar" site_id="4221#ESPP" lang="es" xmltv_id="directv.com.ar:4221#ESPP">ESPN Premium Arg (SD)</channel>
+  <channel site="directv.com.ar" site_id="4222#TNTS" lang="es" xmltv_id="directv.com.ar:4222#TNTS">TNT Sports</channel>
+  <channel site="directv.com.ar" site_id="4246#FMAS" lang="es" xmltv_id="directv.com.ar:4246#FMAS">FM ASPEN</channel>
+  <channel site="directv.com.ar" site_id="4306#NETTV" lang="es" xmltv_id="directv.com.ar:4306#NETTV">NET TV (ARG)</channel>
+  <channel site="directv.com.ar" site_id="4309#CDLC" lang="es" xmltv_id="directv.com.ar:4309#CDLC">Canal de la ciudad</channel>
+  <channel site="directv.com.ar" site_id="4338#NIKJR" lang="es" xmltv_id="directv.com.ar:4338#NIKJR">NICK JR</channel>
+  <channel site="directv.com.ar" site_id="4339#UNI" lang="es" xmltv_id="directv.com.ar:4339#UNI">Universal</channel>
+  <channel site="directv.com.ar" site_id="4341#SIETE" lang="es" xmltv_id="directv.com.ar:4341#SIETE">EL SIETE</channel>
+  <channel site="directv.com.ar" site_id="4342#C9" lang="es" xmltv_id="directv.com.ar:4342#C9">CANAL 9</channel>
+  <channel site="directv.com.ar" site_id="4343#TLD" lang="es" xmltv_id="directv.com.ar:4343#TLD">Telediario Television</channel>
+  <channel site="directv.com.ar" site_id="4344#C7" lang="es" xmltv_id="directv.com.ar:4344#C7">Canal 7 de Jujuy</channel>
+  <channel site="directv.com.ar" site_id="4388#CGTN" lang="es" xmltv_id="directv.com.ar:4388#CGTN">CGTN-Español</channel>
+  <channel site="directv.com.ar" site_id="4459#DHE" lang="es" xmltv_id="directv.com.ar:4459#DHE">DHE</channel>
+  <channel site="directv.com.ar" site_id="4473#TV7" lang="es" xmltv_id="directv.com.ar:4473#TV7">TV Perú</channel>
+  <channel site="directv.com.ar" site_id="4500#DOCE" lang="es" xmltv_id="directv.com.ar:4500#DOCE">El Doce CANAL 12 DE CORDOBA</channel>
+  <channel site="directv.com.ar" site_id="4506#VTV PLUS" lang="es" xmltv_id="directv.com.ar:4506#VTV PLUS">VTV PLUS</channel>
+  <channel site="directv.com.ar" site_id="4510#CAN5" lang="es" xmltv_id="directv.com.ar:4510#CAN5">Canal 5 de Rosario</channel>
+  <channel site="directv.com.ar" site_id="4534#UNI" lang="es" xmltv_id="directv.com.ar:4534#UNI">Univision</channel>
+  <channel site="directv.com.ar" site_id="4543#ESPN3S" lang="es" xmltv_id="directv.com.ar:4543#ESPN3S">ESPN 3 Sur</channel>
+  <channel site="directv.com.ar" site_id="4556#UNRE" lang="es" xmltv_id="directv.com.ar:4556#UNRE">Universal Reality</channel>
+  <channel site="directv.com.ar" site_id="4557#UPRO" lang="es" xmltv_id="directv.com.ar:4557#UPRO">Universal Premiere Oeste</channel>
+  <channel site="directv.com.ar" site_id="4558#UNCO" lang="es" xmltv_id="directv.com.ar:4558#UNCO">UNIVERSAL Cinema West</channel>
+  <channel site="directv.com.ar" site_id="4559#UPRE" lang="es" xmltv_id="directv.com.ar:4559#UPRE">Universal Premiere Este</channel>
+  <channel site="directv.com.ar" site_id="4560#UNCI" lang="es" xmltv_id="directv.com.ar:4560#UNCI">Universal Cinema</channel>
+  <channel site="directv.com.ar" site_id="4561#UNCY" lang="es" xmltv_id="directv.com.ar:4561#UNCY">Universal Comedy</channel>
+  <channel site="directv.com.ar" site_id="4562#UNCE" lang="es" xmltv_id="directv.com.ar:4562#UNCE">Universal Crime Este</channel>
+  <channel site="directv.com.ar" site_id="4576#DTSF" lang="es" xmltv_id="directv.com.ar:4576#DTSF">DSPORTS Fight</channel>
+  <channel site="directv.com.ar" site_id="4578#BRVO" lang="es" xmltv_id="directv.com.ar:4578#BRVO">Bravo TV (ARG)</channel>
+  <channel site="directv.com.ar" site_id="4587#TYC2" lang="es" xmltv_id="directv.com.ar:4587#TYC2">Sports Events</channel>
+  <channel site="directv.com.ar" site_id="4590#SOMV" lang="es" xmltv_id="directv.com.ar:4590#SOMV">Sony Movies</channel>
+  <channel site="directv.com.ar" site_id="4591#DTSR" lang="es" xmltv_id="directv.com.ar:4591#DTSR">DSPORTS Radio</channel>
+  <channel site="directv.com.ar" site_id="4592#DTSR" lang="es" xmltv_id="directv.com.ar:4592#DTSR">DSPORTS Radio</channel>
+  <channel site="directv.com.ar" site_id="4593#DTSR" lang="es" xmltv_id="directv.com.ar:4593#DTSR">DSports Radio</channel>
+  <channel site="directv.com.ar" site_id="4594#DNEW" lang="es" xmltv_id="directv.com.ar:4594#DNEW">DNews</channel>
+  <channel site="directv.com.ar" site_id="4654#DTV" lang="es" xmltv_id="directv.com.ar:4654#DTV">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="4655#DTV" lang="es" xmltv_id="directv.com.ar:4655#DTV">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="4656#DTV" lang="es" xmltv_id="directv.com.ar:4656#DTV">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="4657#DTV" lang="es" xmltv_id="directv.com.ar:4657#DTV">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="4658#DTV" lang="es" xmltv_id="directv.com.ar:4658#DTV">DIRECTV</channel>
+  <channel site="directv.com.ar" site_id="4684#C3LP" lang="es" xmltv_id="directv.com.ar:4684#C3LP">Televisión Pública Pampeana</channel>
+  <channel site="directv.com.ar" site_id="4697#DSHOW" lang="es" xmltv_id="directv.com.ar:4697#DSHOW">DShow</channel>
+  <channel site="directv.com.ar" site_id="4700#DSHW" lang="es" xmltv_id="directv.com.ar:4700#DSHW">DShow</channel>
+  <channel site="directv.com.ar" site_id="4702#DSHW" lang="es" xmltv_id="directv.com.ar:4702#DSHW">DShow</channel>
+  <channel site="directv.com.ar" site_id="4707#DSTA" lang="es" xmltv_id="directv.com.ar:4707#DSTA">Daystar</channel>
+  <channel site="directv.com.ar" site_id="4709#BBTV" lang="es" xmltv_id="directv.com.ar:4709#BBTV">Baby TV</channel>
+  <channel site="directv.com.ar" site_id="4710#BBTV" lang="es" xmltv_id="directv.com.ar:4710#BBTV">Baby TV</channel>
+  <channel site="directv.com.ar" site_id="4716#FXS2" lang="es" xmltv_id="directv.com.ar:4716#FXS2">FOX Sports 2 (ARG)</channel>
+  <channel site="directv.com.ar" site_id="4717#FXS3" lang="es" xmltv_id="directv.com.ar:4717#FXS3">FOX Sports 3 (ARG)</channel>
+  <channel site="directv.com.ar" site_id="4718#CHTV" lang="es" xmltv_id="directv.com.ar:4718#CHTV">Chacra TV</channel>
+  <channel site="directv.com.ar" site_id="4773#ESC+" lang="es" xmltv_id="directv.com.ar:4773#ESC+">Escuela plus</channel>
+  <channel site="directv.com.ar" site_id="4992#TRES" lang="es" xmltv_id="directv.com.ar:4992#TRES">EL TRES Rosario</channel>
+  <channel site="directv.com.ar" site_id="4997#KZO" lang="es" xmltv_id="directv.com.ar:4997#KZO">KZO</channel>
+  <channel site="reportv.com.ar" site_id="0" lang="es" xmltv_id="reportv.com.ar:0">Todos</channel>
+  <channel site="reportv.com.ar" site_id="9" lang="es" xmltv_id="reportv.com.ar:9">LAS ESTRELLAS</channel>
+  <channel site="reportv.com.ar" site_id="13" lang="es" xmltv_id="reportv.com.ar:13">CNN</channel>
+  <channel site="reportv.com.ar" site_id="16" lang="es" xmltv_id="DW.de@Espanol">DW ESPAÑOL</channel>
+  <channel site="reportv.com.ar" site_id="21" lang="es" xmltv_id="HBOLatinAmerica.us@SD">HBO</channel>
+  <channel site="reportv.com.ar" site_id="29" lang="es" xmltv_id="reportv.com.ar:29">RAI</channel>
+  <channel site="reportv.com.ar" site_id="38" lang="es" xmltv_id="reportv.com.ar:38">TV5</channel>
+  <channel site="reportv.com.ar" site_id="59" lang="es" xmltv_id="reportv.com.ar:59">TVE</channel>
+  <channel site="reportv.com.ar" site_id="61" lang="es" xmltv_id="Antena3Internacional.es@SD">ANTENA3</channel>
+  <channel site="reportv.com.ar" site_id="63" lang="es" xmltv_id="reportv.com.ar:63">FILM&amp;ARTS</channel>
+  <channel site="reportv.com.ar" site_id="64" lang="es" xmltv_id="reportv.com.ar:64">EWTN</channel>
+  <channel site="reportv.com.ar" site_id="106" lang="es" xmltv_id="MultiPremier.mx@SD">MULTIPREMIER</channel>
+  <channel site="reportv.com.ar" site_id="115" lang="es" xmltv_id="reportv.com.ar:115">HTV</channel>
+  <channel site="reportv.com.ar" site_id="135" lang="es" xmltv_id="reportv.com.ar:135">TV PUBLICA</channel>
+  <channel site="reportv.com.ar" site_id="137" lang="es" xmltv_id="reportv.com.ar:137">DE PELICULA</channel>
+  <channel site="reportv.com.ar" site_id="149" lang="es" xmltv_id="TelefeInternacional.ar@SD">TELEFE INTERNACIONAL</channel>
+  <channel site="reportv.com.ar" site_id="184" lang="es" xmltv_id="reportv.com.ar:184">EUROPA EUROPA</channel>
+  <channel site="reportv.com.ar" site_id="222" lang="es" xmltv_id="reportv.com.ar:222">ESPN 4 HD</channel>
+  <channel site="reportv.com.ar" site_id="281" lang="es" xmltv_id="reportv.com.ar:281">CANAL 24 HS</channel>
+  <channel site="reportv.com.ar" site_id="309" lang="es" xmltv_id="Globovision.ve@SD">GLOBOVISION</channel>
+  <channel site="reportv.com.ar" site_id="311" lang="es" xmltv_id="reportv.com.ar:311">TYC SPORTS HD</channel>
+  <channel site="reportv.com.ar" site_id="334" lang="es" xmltv_id="reportv.com.ar:334">HBO XTREME</channel>
+  <channel site="reportv.com.ar" site_id="335" lang="es" xmltv_id="reportv.com.ar:335">HBO FAMILY</channel>
+  <channel site="reportv.com.ar" site_id="337" lang="es" xmltv_id="Eurochannel.uk@SD">EUROCHANNEL</channel>
+  <channel site="reportv.com.ar" site_id="339" lang="es" xmltv_id="TLCLatinAmerica.us@Panregional">TLC</channel>
+  <channel site="reportv.com.ar" site_id="374" lang="es" xmltv_id="reportv.com.ar:374">CUBAVISION</channel>
+  <channel site="reportv.com.ar" site_id="386" lang="es" xmltv_id="reportv.com.ar:386">DISNEY</channel>
+  <channel site="reportv.com.ar" site_id="388" lang="es" xmltv_id="reportv.com.ar:388">TELESUR</channel>
+  <channel site="reportv.com.ar" site_id="396" lang="es" xmltv_id="reportv.com.ar:396">DISCOVERY KIDS</channel>
+  <channel site="reportv.com.ar" site_id="401" lang="es" xmltv_id="reportv.com.ar:401">GOLDEN</channel>
+  <channel site="reportv.com.ar" site_id="403" lang="es" xmltv_id="reportv.com.ar:403">CARTOON NETWORK</channel>
+  <channel site="reportv.com.ar" site_id="404" lang="es" xmltv_id="reportv.com.ar:404">NATIONAL GEOGRAPHIC</channel>
+  <channel site="reportv.com.ar" site_id="407" lang="es" xmltv_id="Vive.ve@SD">VIVE TV</channel>
+  <channel site="reportv.com.ar" site_id="408" lang="es" xmltv_id="Televen.ve@SD">TELEVEN</channel>
+  <channel site="reportv.com.ar" site_id="413" lang="es" xmltv_id="reportv.com.ar:413">ENLACE</channel>
+  <channel site="reportv.com.ar" site_id="420" lang="es" xmltv_id="VenezolanadeTelevision.ve@SD">VTV</channel>
+  <channel site="reportv.com.ar" site_id="423" lang="es" xmltv_id="reportv.com.ar:423">UNIVERSAL CHANNEL</channel>
+  <channel site="reportv.com.ar" site_id="427" lang="es" xmltv_id="reportv.com.ar:427">FX</channel>
+  <channel site="reportv.com.ar" site_id="438" lang="es" xmltv_id="reportv.com.ar:438">DISCOVERY CHANNEL</channel>
+  <channel site="reportv.com.ar" site_id="445" lang="es" xmltv_id="reportv.com.ar:445">HISTORY</channel>
+  <channel site="reportv.com.ar" site_id="446" lang="es" xmltv_id="reportv.com.ar:446">SONY</channel>
+  <channel site="reportv.com.ar" site_id="453" lang="es" xmltv_id="reportv.com.ar:453">CARTOONITO</channel>
+  <channel site="reportv.com.ar" site_id="455" lang="es" xmltv_id="reportv.com.ar:455">A&amp;E MUNDO</channel>
+  <channel site="reportv.com.ar" site_id="461" lang="es" xmltv_id="TNTLatinAmerica.us@Center">TNT</channel>
+  <channel site="reportv.com.ar" site_id="466" lang="es" xmltv_id="WarnerChannel.us@Venezuela">WARNER</channel>
+  <channel site="reportv.com.ar" site_id="473" lang="es" xmltv_id="reportv.com.ar:473">EL GOURMET</channel>
+  <channel site="reportv.com.ar" site_id="479" lang="es" xmltv_id="reportv.com.ar:479">AXN</channel>
+  <channel site="reportv.com.ar" site_id="491" lang="es" xmltv_id="reportv.com.ar:491">ENTERTAINMENT TELEVISION</channel>
+  <channel site="reportv.com.ar" site_id="492" lang="es" xmltv_id="reportv.com.ar:492">DISCOVERY TURBO</channel>
+  <channel site="reportv.com.ar" site_id="493" lang="es" xmltv_id="reportv.com.ar:493">DISCOVERY SCIENCE</channel>
+  <channel site="reportv.com.ar" site_id="500" lang="es" xmltv_id="reportv.com.ar:500">HBO SIGNATURE</channel>
+  <channel site="reportv.com.ar" site_id="532" lang="es" xmltv_id="reportv.com.ar:532">80S HITS</channel>
+  <channel site="reportv.com.ar" site_id="533" lang="es" xmltv_id="reportv.com.ar:533">90S HITS</channel>
+  <channel site="reportv.com.ar" site_id="535" lang="es" xmltv_id="reportv.com.ar:535">EXITOS EN ESPAÑOL</channel>
+  <channel site="reportv.com.ar" site_id="536" lang="es" xmltv_id="reportv.com.ar:536">EXITOS EN INGLES</channel>
+  <channel site="reportv.com.ar" site_id="545" lang="es" xmltv_id="reportv.com.ar:545">JAZZ CLASICO</channel>
+  <channel site="reportv.com.ar" site_id="546" lang="es" xmltv_id="reportv.com.ar:546">MARIACHI</channel>
+  <channel site="reportv.com.ar" site_id="571" lang="es" xmltv_id="reportv.com.ar:571">NUEVA ERA</channel>
+  <channel site="reportv.com.ar" site_id="572" lang="es" xmltv_id="reportv.com.ar:572">CONTEMPORANEA</channel>
+  <channel site="reportv.com.ar" site_id="580" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@Panregional">STUDIO UNIVERSAL</channel>
+  <channel site="reportv.com.ar" site_id="591" lang="es" xmltv_id="reportv.com.ar:591">DISCOVERY ID</channel>
+  <channel site="reportv.com.ar" site_id="695" lang="es" xmltv_id="reportv.com.ar:695">BABY TV</channel>
+  <channel site="reportv.com.ar" site_id="727" lang="es" xmltv_id="reportv.com.ar:727">MTV HITS</channel>
+  <channel site="reportv.com.ar" site_id="771" lang="es" xmltv_id="SunChannel.ve@SD">SUN CHANNEL</channel>
+  <channel site="reportv.com.ar" site_id="778" lang="es" xmltv_id="reportv.com.ar:778">STAR CHANNEL</channel>
+  <channel site="reportv.com.ar" site_id="808" lang="es" xmltv_id="BethelTV.pe@SD">BETHEL</channel>
+  <channel site="reportv.com.ar" site_id="880" lang="es" xmltv_id="reportv.com.ar:880">TOONCAST</channel>
+  <channel site="reportv.com.ar" site_id="910" lang="es" xmltv_id="TCMLatinAmerica.us@Panregional">TCM</channel>
+  <channel site="reportv.com.ar" site_id="914" lang="es" xmltv_id="VePlus.ve@Venezuela">VENEVISION PLUS</channel>
+  <channel site="reportv.com.ar" site_id="917" lang="es" xmltv_id="ISat.ar@Panregional">I-SAT</channel>
+  <channel site="reportv.com.ar" site_id="931" lang="es" xmltv_id="RTPmAmerica.pt@SD">RTP Mundo</channel>
+  <channel site="reportv.com.ar" site_id="933" lang="es" xmltv_id="MTV80s.uk@SD">VH1 CLASSIC</channel>
+  <channel site="reportv.com.ar" site_id="934" lang="es" xmltv_id="MeridianoTV.ve@SD">MERIDIANO TV</channel>
+  <channel site="reportv.com.ar" site_id="967" lang="es" xmltv_id="CanalI.ve@SD">CANAL I</channel>
+  <channel site="reportv.com.ar" site_id="1054" lang="es" xmltv_id="reportv.com.ar:1054">CLASICOS INSTRUMENTALES</channel>
+  <channel site="reportv.com.ar" site_id="1101" lang="es" xmltv_id="reportv.com.ar:1101">FOX SPORTS 3</channel>
+  <channel site="reportv.com.ar" site_id="1102" lang="es" xmltv_id="DisneyJrLatinAmerica.ar@North">DISNEY JR</channel>
+  <channel site="reportv.com.ar" site_id="1112" lang="es" xmltv_id="reportv.com.ar:1112">TRU TV</channel>
+  <channel site="reportv.com.ar" site_id="1117" lang="es" xmltv_id="SyfyLatinAmerica.us@Panregional">SY FY</channel>
+  <channel site="reportv.com.ar" site_id="1132" lang="es" xmltv_id="reportv.com.ar:1132">ESPN EXTRA HD</channel>
+  <channel site="reportv.com.ar" site_id="1153" lang="es" xmltv_id="TelemundoInternacional.us@South">TELEMUNDO</channel>
+  <channel site="reportv.com.ar" site_id="1154" lang="es" xmltv_id="reportv.com.ar:1154">CANAL 13</channel>
+  <channel site="reportv.com.ar" site_id="1181" lang="es" xmltv_id="reportv.com.ar:1181">DISCOVERY HD THEATER</channel>
+  <channel site="reportv.com.ar" site_id="1226" lang="es" xmltv_id="NickJrLatinAmerica.us@Panregional">NICK JR</channel>
+  <channel site="reportv.com.ar" site_id="1229" lang="es" xmltv_id="reportv.com.ar:1229">NICKELODEON</channel>
+  <channel site="reportv.com.ar" site_id="1258" lang="es" xmltv_id="reportv.com.ar:1258">SPACE HD</channel>
+  <channel site="reportv.com.ar" site_id="1330" lang="es" xmltv_id="reportv.com.ar:1330">CCTV 4</channel>
+  <channel site="reportv.com.ar" site_id="1332" lang="es" xmltv_id="reportv.com.ar:1332">X-TIME</channel>
+  <channel site="reportv.com.ar" site_id="1339" lang="es" xmltv_id="reportv.com.ar:1339">MTV</channel>
+  <channel site="reportv.com.ar" site_id="1348" lang="es" xmltv_id="reportv.com.ar:1348">HBO MUNDI</channel>
+  <channel site="reportv.com.ar" site_id="1362" lang="es" xmltv_id="reportv.com.ar:1362">AMC</channel>
+  <channel site="reportv.com.ar" site_id="1502" lang="es" xmltv_id="reportv.com.ar:1502">RUSSIA TODAY</channel>
+  <channel site="reportv.com.ar" site_id="1531" lang="es" xmltv_id="reportv.com.ar:1531">HGTV</channel>
+  <channel site="reportv.com.ar" site_id="1537" lang="es" xmltv_id="reportv.com.ar:1537">STAR CHANNEL HD</channel>
+  <channel site="reportv.com.ar" site_id="1720" lang="es" xmltv_id="reportv.com.ar:1720">ROCK ALTERNATIVO</channel>
+  <channel site="reportv.com.ar" site_id="1752" lang="es" xmltv_id="reportv.com.ar:1752">MAS CHIC</channel>
+  <channel site="reportv.com.ar" site_id="1835" lang="es" xmltv_id="reportv.com.ar:1835">GLITZ</channel>
+  <channel site="reportv.com.ar" site_id="1945" lang="es" xmltv_id="LaVozdeMaria.do@SD">LA VOZ DE MARIA</channel>
+  <channel site="reportv.com.ar" site_id="1966" lang="es" xmltv_id="TBSLatinAmerica.us@Panregional">TBS VERYFUNNY</channel>
+  <channel site="reportv.com.ar" site_id="2005" lang="es" xmltv_id="reportv.com.ar:2005">ESPN 3</channel>
+  <channel site="reportv.com.ar" site_id="2020" lang="es" xmltv_id="reportv.com.ar:2020">ESPN 3 HD</channel>
+  <channel site="reportv.com.ar" site_id="2037" lang="es" xmltv_id="reportv.com.ar:2037">COMEDY CENTRAL</channel>
+  <channel site="reportv.com.ar" site_id="2127" lang="es" xmltv_id="reportv.com.ar:2127">HBO 2</channel>
+  <channel site="reportv.com.ar" site_id="2138" lang="es" xmltv_id="Venevision.ve@SD">VENEVISION</channel>
+  <channel site="reportv.com.ar" site_id="2165" lang="es" xmltv_id="reportv.com.ar:2165">HBO PLUS</channel>
+  <channel site="reportv.com.ar" site_id="2186" lang="es" xmltv_id="TVes.ve@SD">TVES</channel>
+  <channel site="reportv.com.ar" site_id="2187" lang="es" xmltv_id="ANTV.ve@SD">ANTV</channel>
+  <channel site="reportv.com.ar" site_id="2202" lang="es" xmltv_id="reportv.com.ar:2202">FOX SPORTS 2</channel>
+  <channel site="reportv.com.ar" site_id="2204" lang="es" xmltv_id="reportv.com.ar:2204">SPACE</channel>
+  <channel site="reportv.com.ar" site_id="2217" lang="es" xmltv_id="reportv.com.ar:2217">PASIONES HD</channel>
+  <channel site="reportv.com.ar" site_id="2226" lang="es" xmltv_id="SerTV.pa@SD">SERTV</channel>
+  <channel site="reportv.com.ar" site_id="2235" lang="es" xmltv_id="reportv.com.ar:2235">LAS ESTRELLAS HD</channel>
+  <channel site="reportv.com.ar" site_id="2280" lang="es" xmltv_id="AgrotendenciaTV.cr@SD">AGROTENDENCIA</channel>
+  <channel site="reportv.com.ar" site_id="2293" lang="es" xmltv_id="reportv.com.ar:2293">CINEMAX</channel>
+  <channel site="reportv.com.ar" site_id="2360" lang="es" xmltv_id="reportv.com.ar:2360">NICKMUSIC</channel>
+  <channel site="reportv.com.ar" site_id="2376" lang="es" xmltv_id="GoldenPremier.mx@SD">GOLDEN PREMIER</channel>
+  <channel site="reportv.com.ar" site_id="2566" lang="es" xmltv_id="reportv.com.ar:2566">ADRENALINA SPORTS NETWORK HD</channel>
+  <channel site="reportv.com.ar" site_id="2603" lang="es" xmltv_id="reportv.com.ar:2603">ESPN</channel>
+  <channel site="reportv.com.ar" site_id="2626" lang="es" xmltv_id="Colombeia.ve@SD">COLOMBEIA</channel>
+  <channel site="reportv.com.ar" site_id="2669" lang="es" xmltv_id="reportv.com.ar:2669">HOLA TV</channel>
+  <channel site="reportv.com.ar" site_id="2670" lang="es" xmltv_id="reportv.com.ar:2670">HOLA TV HD</channel>
+  <channel site="reportv.com.ar" site_id="2790" lang="es" xmltv_id="reportv.com.ar:2790">LIFETIME</channel>
+  <channel site="reportv.com.ar" site_id="2791" lang="es" xmltv_id="reportv.com.ar:2791">UNIVISION HD</channel>
+  <channel site="reportv.com.ar" site_id="2793" lang="es" xmltv_id="AdrenalinaSportsNetwork.us@SD">ADRENALINA SPORTS NETWORK</channel>
+  <channel site="reportv.com.ar" site_id="2824" lang="es" xmltv_id="reportv.com.ar:2824">H2</channel>
+  <channel site="reportv.com.ar" site_id="2831" lang="es" xmltv_id="ConCienciaTV.ve@SD">CONCIENCIA TV</channel>
+  <channel site="reportv.com.ar" site_id="2835" lang="es" xmltv_id="reportv.com.ar:2835">TLNOVELAS</channel>
+  <channel site="reportv.com.ar" site_id="2899" lang="es" xmltv_id="reportv.com.ar:2899">ESPN 2</channel>
+  <channel site="reportv.com.ar" site_id="2910" lang="es" xmltv_id="reportv.com.ar:2910">PARAMOUNT NETWORK</channel>
+  <channel site="reportv.com.ar" site_id="2932" lang="es" xmltv_id="reportv.com.ar:2932">ANIMAL PLANET</channel>
+  <channel site="reportv.com.ar" site_id="3041" lang="es" xmltv_id="reportv.com.ar:3041">TNT SERIES</channel>
+  <channel site="reportv.com.ar" site_id="3135" lang="es" xmltv_id="DiscoveryHomeHealthLatinAmerica.mx@Chile">DISCOVERY HOME AND HEALTH</channel>
+  <channel site="reportv.com.ar" site_id="3290" lang="es" xmltv_id="BrazzersTVEurope.us@SD">BRAZZERS TV</channel>
+  <channel site="reportv.com.ar" site_id="3291" lang="es" xmltv_id="PenthouseTV.us@SD">PENTHOUSE</channel>
+  <channel site="reportv.com.ar" site_id="3292" lang="es" xmltv_id="reportv.com.ar:3292">PLAYBOY</channel>
+  <channel site="reportv.com.ar" site_id="3294" lang="es" xmltv_id="reportv.com.ar:3294">VENUS</channel>
+  <channel site="reportv.com.ar" site_id="3300" lang="es" xmltv_id="AvilaTV.ve@SD">ÁVILA TV</channel>
+  <channel site="reportv.com.ar" site_id="3313" lang="es" xmltv_id="TVFANB.ve@SD">FANB TV</channel>
+  <channel site="reportv.com.ar" site_id="3315" lang="es" xmltv_id="IVC.ve@SD">IVC</channel>
+  <channel site="reportv.com.ar" site_id="3352" lang="es" xmltv_id="VepacoTV.ve@SD">TVEPACO</channel>
+  <channel site="reportv.com.ar" site_id="3357" lang="es" xmltv_id="ValeTV.ve@SD">VALE TV</channel>
+  <channel site="reportv.com.ar" site_id="3381" lang="es" xmltv_id="reportv.com.ar:3381">CANAL GUIA INTER</channel>
+  <channel site="reportv.com.ar" site_id="3413" lang="es" xmltv_id="TVFamilia.ve@SD">TV FAMILIA</channel>
+  <channel site="reportv.com.ar" site_id="3422" lang="es" xmltv_id="reportv.com.ar:3422">HBO POP PANAMERICANO</channel>
+  <channel site="reportv.com.ar" site_id="3450" lang="es" xmltv_id="reportv.com.ar:3450">FOOD NETWORK HD</channel>
+  <channel site="reportv.com.ar" site_id="3467" lang="es" xmltv_id="reportv.com.ar:3467">CINECANAL</channel>
+  <channel site="reportv.com.ar" site_id="3530" lang="es" xmltv_id="LaTeleTuya.ve@SD">TLT</channel>
+  <channel site="reportv.com.ar" site_id="3750" lang="es" xmltv_id="reportv.com.ar:3750">TLT HD</channel>
+  <channel site="reportv.com.ar" site_id="3901" lang="es" xmltv_id="reportv.com.ar:3901">SHOWVEN TV</channel>
+  <channel site="reportv.com.ar" site_id="4055" lang="es" xmltv_id="BoliviaTV.bo@SD">BOLIVIA TV</channel>
+  <channel site="reportv.com.ar" site_id="4361" lang="es" xmltv_id="reportv.com.ar:4361">ESPN 4</channel>
+  <channel site="reportv.com.ar" site_id="4479" lang="es" xmltv_id="reportv.com.ar:4479">IVC HD</channel>
+  <channel site="reportv.com.ar" site_id="4527" lang="es" xmltv_id="reportv.com.ar:4527">GOLDEN EDGE HD</channel>
+  <channel site="reportv.com.ar" site_id="4993" lang="es" xmltv_id="GoldenPlus.mx@SD">GOLDEN PLUS HD</channel>
+  <channel site="reportv.com.ar" site_id="6223" lang="es" xmltv_id="reportv.com.ar:6223">CLAROSPORTS</channel>
+  <channel site="reportv.com.ar" site_id="6653" lang="es" xmltv_id="reportv.com.ar:6653">BYM SPORTS</channel>
+  <channel site="reportv.com.ar" site_id="6996" lang="es" xmltv_id="reportv.com.ar:6996">DIRECTV SPORTS</channel>
+  <channel site="reportv.com.ar" site_id="6997" lang="es" xmltv_id="reportv.com.ar:6997">DIRECTV SPORTS HD</channel>
+  <channel site="reportv.com.ar" site_id="6998" lang="es" xmltv_id="DirecTVSports2.us@Panregional">DIRECTV SPORTS 2</channel>
+  <channel site="reportv.com.ar" site_id="6999" lang="es" xmltv_id="reportv.com.ar:6999">DIRECTV SPORTS 2 HD</channel>
+  <channel site="reportv.com.ar" site_id="7000" lang="es" xmltv_id="DirecTVSportsPlus.us@Panregional">DIRECTV SPORTS +</channel>
+  <channel site="reportv.com.ar" site_id="7001" lang="es" xmltv_id="reportv.com.ar:7001">DIRECTV SPORTS + HD</channel>
+  <channel site="reportv.com.ar" site_id="7263" lang="es" xmltv_id="reportv.com.ar:7263">BYM SPORTS HD</channel>
 </channels>

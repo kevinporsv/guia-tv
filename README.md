@@ -1,20 +1,23 @@
-# Guía TV Latinoamérica (GatoTV + mi.tv)
+# Guía TV Latinoamérica
 
 Guía de programación XMLTV que se genera **todos los días** con GitHub Actions y se publica en GitHub Pages.
 
 Un archivo por país, para que la app descargue solo lo que el usuario elige:
 
-| Archivo | Fuente | Canales |
+| Archivo | Fuentes | Canales |
 |---|---|---|
 | `sv.xml.gz` El Salvador | mi.tv | 88 |
 | `gt.xml.gz` Guatemala | mi.tv | 98 |
 | `hn.xml.gz` Honduras | mi.tv | 131 |
 | `mx.xml.gz` México | mi.tv | 121 |
-| `ar.xml.gz` Argentina | mi.tv | 210 |
-| `co.xml.gz` Colombia | mi.tv | 218 |
+| `ar.xml.gz` Argentina | mi.tv, DirecTV Argentina, Reportv | 744 |
+| `co.xml.gz` Colombia | mi.tv, SIBA, Movistar TV Colombia | 559 |
 | `cl.xml.gz` Chile | mi.tv | 192 |
-| `pe.xml.gz` Perú | mi.tv | 115 |
+| `pe.xml.gz` Perú | mi.tv, Movistar TV Perú | 377 |
+| `py.xml.gz` Paraguay | mi.tv | 86 |
+| `uy.xml.gz` Uruguay | Antel TV, Cable Plus, Nuevo Siglo, TCC, DirecTV Uruguay | 921 |
 | `cable.xml.gz` Cable LatAm | GatoTV | 1 925 |
+| `pluto.xml.gz` Pluto TV LatAm | Pluto TV | 205 |
 
 URL: `https://kevinporsv.github.io/guia-tv/<archivo>` (por ejemplo `.../sv.xml.gz`).
 Si un país falla un día, se mantiene la guía del día anterior.
@@ -32,5 +35,10 @@ Menos canales = guía más rápida y más liviana.
 Pestaña **Actions** → *Actualizar guía* → **Run workflow**.
 
 ## Aviso
-Los datos vienen de sitios de terceros (GatoTV, mi.tv). Respeta sus términos de uso.
+Los datos vienen de sitios de terceros (mi.tv, GatoTV, DirecTV, Movistar, etc.). Respeta sus términos de uso.
 La guía se genera una sola vez al día desde aquí, no desde cada dispositivo.
+
+## Agregar otra web
+Las webs disponibles son las de `sites/` en [iptv-org/epg](https://github.com/iptv-org/epg/tree/master/sites)
+(las que están en verde en su `SITES.md` funcionan). Copia las líneas `<channel …>` de su `*.channels.xml` al
+archivo del país en `canales/`. Si el `xmltv_id` está vacío o repetido, ponle `sitio:site_id` para que no se mezcle.

@@ -1,4 +1,4 @@
-# Genera cada día la guía XMLTV (GatoTV + mi.tv), un archivo por país, y la publica en GitHub Pages.
+# Genera cada día la guía XMLTV (mi.tv, GatoTV, DirecTV, Movistar, Pluto TV…), un archivo por país, y la publica en GitHub Pages.
 # La app IPTV Box ya trae estas URLs: al elegir un país en Ajustes descarga solo el suyo.
 # Usa el extractor abierto de iptv-org/epg: si GatoTV o mi.tv cambian su página, ellos lo actualizan.
 name: Actualizar guía
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       max-parallel: 3          # pocas a la vez, para no saturar a GatoTV / mi.tv
       matrix:
-        pais: [sv, gt, hn, mx, ar, co, cl, pe, cable]
+        pais: [sv, gt, hn, mx, ar, co, cl, pe, py, uy, cable, pluto]
     steps:
       - uses: actions/checkout@v4
 
@@ -78,7 +78,7 @@ jobs:
       - name: Completar los países que fallaron con la versión de ayer
         run: |
           PAGES_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
-          for p in sv gt hn mx ar co cl pe cable; do
+          for p in sv gt hn mx ar co cl pe py uy cable pluto; do
             if [ ! -s "public/$p.xml.gz" ]; then
               echo "::warning::$p falló hoy; se mantiene la guía anterior"
               curl -fsSL "$PAGES_URL/$p.xml.gz" -o "public/$p.xml.gz" || rm -f "public/$p.xml.gz"

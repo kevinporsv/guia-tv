@@ -1,221 +1,562 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
-  <channel site="mi.tv" site_id="co#a-e-mundo" lang="es" xmltv_id="">A&amp;E</channel>
-  <channel site="mi.tv" site_id="co#a-e-mundo-hd" lang="es" xmltv_id="">A&amp;E Mundo HD</channel>
+  <channel site="mi.tv" site_id="co#a-e-mundo" lang="es" xmltv_id="mi.tv:co#a-e-mundo">A&amp;E</channel>
+  <channel site="mi.tv" site_id="co#a-e-mundo-hd" lang="es" xmltv_id="mi.tv:co#a-e-mundo-hd">A&amp;E Mundo HD</channel>
   <channel site="mi.tv" site_id="co#aliento-vision" lang="es" xmltv_id="AlientoVision.us@SD">Aliento Vision</channel>
-  <channel site="mi.tv" site_id="co#amc" lang="es" xmltv_id="">AMC</channel>
-  <channel site="mi.tv" site_id="co#amc-hd" lang="es" xmltv_id="">AMC HD</channel>
-  <channel site="mi.tv" site_id="co#animal-planet" lang="es" xmltv_id="">Animal Planet</channel>
-  <channel site="mi.tv" site_id="co#antena3" lang="es" xmltv_id="">Antena 3</channel>
+  <channel site="mi.tv" site_id="co#amc" lang="es" xmltv_id="mi.tv:co#amc">AMC</channel>
+  <channel site="mi.tv" site_id="co#amc-hd" lang="es" xmltv_id="mi.tv:co#amc-hd">AMC HD</channel>
+  <channel site="mi.tv" site_id="co#animal-planet" lang="es" xmltv_id="mi.tv:co#animal-planet">Animal Planet</channel>
+  <channel site="mi.tv" site_id="co#antena3" lang="es" xmltv_id="mi.tv:co#antena3">Antena 3</channel>
   <channel site="mi.tv" site_id="co#axn" lang="es" xmltv_id="AXNLatinAmerica.us@Andes">AXN</channel>
-  <channel site="mi.tv" site_id="co#axn-hd" lang="es" xmltv_id="">AXN HD</channel>
-  <channel site="mi.tv" site_id="co#az-corazon" lang="es" xmltv_id="">Az Corazón</channel>
+  <channel site="mi.tv" site_id="co#axn-hd" lang="es" xmltv_id="mi.tv:co#axn-hd">AXN HD</channel>
+  <channel site="mi.tv" site_id="co#az-corazon" lang="es" xmltv_id="mi.tv:co#az-corazon">Az Corazón</channel>
   <channel site="mi.tv" site_id="co#az-mundo-hd" lang="es" xmltv_id="AzMundo.mx@SD">Az Mundo HD</channel>
-  <channel site="mi.tv" site_id="co#azteca-13" lang="es" xmltv_id="">Azteca 13</channel>
-  <channel site="mi.tv" site_id="co#bbc-world" lang="es" xmltv_id="">BBC World</channel>
-  <channel site="mi.tv" site_id="co#bloomberg" lang="es" xmltv_id="">Bloomberg</channel>
-  <channel site="mi.tv" site_id="co#boomerang-cartoon" lang="es" xmltv_id="">Cartoonito</channel>
-  <channel site="mi.tv" site_id="co#cablenoticias" lang="es" xmltv_id="">Cablenoticias</channel>
+  <channel site="mi.tv" site_id="co#azteca-13" lang="es" xmltv_id="mi.tv:co#azteca-13">Azteca 13</channel>
+  <channel site="mi.tv" site_id="co#bbc-world" lang="es" xmltv_id="mi.tv:co#bbc-world">BBC World</channel>
+  <channel site="mi.tv" site_id="co#bloomberg" lang="es" xmltv_id="mi.tv:co#bloomberg">Bloomberg</channel>
+  <channel site="mi.tv" site_id="co#boomerang-cartoon" lang="es" xmltv_id="mi.tv:co#boomerang-cartoon">Cartoonito</channel>
+  <channel site="mi.tv" site_id="co#cablenoticias" lang="es" xmltv_id="mi.tv:co#cablenoticias">Cablenoticias</channel>
   <channel site="mi.tv" site_id="co#cali-tv" lang="es" xmltv_id="CaliTV.co@SD">CaliTV</channel>
-  <channel site="mi.tv" site_id="co#canal-14-cali" lang="es" xmltv_id="">Canal 14 - Cali</channel>
+  <channel site="mi.tv" site_id="co#canal-14-cali" lang="es" xmltv_id="mi.tv:co#canal-14-cali">Canal 14 - Cali</channel>
   <channel site="mi.tv" site_id="co#canal-c" lang="es" xmltv_id="CanalC.co@SD">Canal C</channel>
   <channel site="mi.tv" site_id="co#canal-capital" lang="es" xmltv_id="CanalCapital.co@SD">Canal Capital</channel>
   <channel site="mi.tv" site_id="co#canal-cartagena" lang="es" xmltv_id="CanalCartagena.co@SD">Canal Cartagena</channel>
-  <channel site="mi.tv" site_id="co#canal-de-las-estrellas" lang="es" xmltv_id="">Las Estrellas</channel>
-  <channel site="mi.tv" site_id="co#canal-de-las-estrellas-hd" lang="es" xmltv_id="">Canal de las Estrellas HD</channel>
+  <channel site="mi.tv" site_id="co#canal-de-las-estrellas" lang="es" xmltv_id="mi.tv:co#canal-de-las-estrellas">Las Estrellas</channel>
+  <channel site="mi.tv" site_id="co#canal-de-las-estrellas-hd" lang="es" xmltv_id="mi.tv:co#canal-de-las-estrellas-hd">Canal de las Estrellas HD</channel>
   <channel site="mi.tv" site_id="co#canal-rcn-hd" lang="es" xmltv_id="CanalRCN.co@SD">RCN HD</channel>
   <channel site="mi.tv" site_id="co#canal-tr3ce" lang="es" xmltv_id="Trece.co@SD">Canal TR3CE</channel>
   <channel site="mi.tv" site_id="co#canal-u" lang="es" xmltv_id="CanalU.co@SD">Canal U</channel>
   <channel site="mi.tv" site_id="co#canal-uno" lang="es" xmltv_id="Canal1.co@SD">Canal 1</channel>
   <channel site="mi.tv" site_id="co#caracol" lang="es" xmltv_id="CaracolTV.co@SD">Caracol</channel>
-  <channel site="mi.tv" site_id="co#caracol-hd" lang="es" xmltv_id="">Caracol HD</channel>
-  <channel site="mi.tv" site_id="co#caracol-novelas" lang="es" xmltv_id="">Novelas Caracol</channel>
-  <channel site="mi.tv" site_id="co#cartoon-network" lang="es" xmltv_id="">Cartoon Network</channel>
-  <channel site="mi.tv" site_id="co#cinecanal" lang="es" xmltv_id="">Cinecanal</channel>
-  <channel site="mi.tv" site_id="co#cinecanal-hd" lang="es" xmltv_id="">Cinecanal HD</channel>
-  <channel site="mi.tv" site_id="co#cinelatino" lang="es" xmltv_id="">Cinelatino</channel>
-  <channel site="mi.tv" site_id="co#cinema" lang="es" xmltv_id="">Cinema+</channel>
-  <channel site="mi.tv" site_id="co#cinemax" lang="es" xmltv_id="">Cinemax</channel>
-  <channel site="mi.tv" site_id="co#citytv" lang="es" xmltv_id="">Citytv</channel>
-  <channel site="mi.tv" site_id="co#click" lang="es" xmltv_id="">Click</channel>
-  <channel site="mi.tv" site_id="co#cnn" lang="es" xmltv_id="">CNN</channel>
-  <channel site="mi.tv" site_id="co#cnn-en-espanol" lang="es" xmltv_id="">CNN en Español</channel>
-  <channel site="mi.tv" site_id="co#comedy-central" lang="es" xmltv_id="">Comedy Central</channel>
+  <channel site="mi.tv" site_id="co#caracol-hd" lang="es" xmltv_id="mi.tv:co#caracol-hd">Caracol HD</channel>
+  <channel site="mi.tv" site_id="co#caracol-novelas" lang="es" xmltv_id="mi.tv:co#caracol-novelas">Novelas Caracol</channel>
+  <channel site="mi.tv" site_id="co#cartoon-network" lang="es" xmltv_id="mi.tv:co#cartoon-network">Cartoon Network</channel>
+  <channel site="mi.tv" site_id="co#cinecanal" lang="es" xmltv_id="mi.tv:co#cinecanal">Cinecanal</channel>
+  <channel site="mi.tv" site_id="co#cinecanal-hd" lang="es" xmltv_id="mi.tv:co#cinecanal-hd">Cinecanal HD</channel>
+  <channel site="mi.tv" site_id="co#cinelatino" lang="es" xmltv_id="mi.tv:co#cinelatino">Cinelatino</channel>
+  <channel site="mi.tv" site_id="co#cinema" lang="es" xmltv_id="mi.tv:co#cinema">Cinema+</channel>
+  <channel site="mi.tv" site_id="co#cinemax" lang="es" xmltv_id="mi.tv:co#cinemax">Cinemax</channel>
+  <channel site="mi.tv" site_id="co#citytv" lang="es" xmltv_id="mi.tv:co#citytv">Citytv</channel>
+  <channel site="mi.tv" site_id="co#click" lang="es" xmltv_id="mi.tv:co#click">Click</channel>
+  <channel site="mi.tv" site_id="co#cnn" lang="es" xmltv_id="mi.tv:co#cnn">CNN</channel>
+  <channel site="mi.tv" site_id="co#cnn-en-espanol" lang="es" xmltv_id="mi.tv:co#cnn-en-espanol">CNN en Español</channel>
+  <channel site="mi.tv" site_id="co#comedy-central" lang="es" xmltv_id="mi.tv:co#comedy-central">Comedy Central</channel>
   <channel site="mi.tv" site_id="co#comedy-central-hd" lang="es" xmltv_id="ComedyCentralLatinAmerica.us@Panregional">Comedy Central HD</channel>
-  <channel site="mi.tv" site_id="co#concert-channel" lang="es" xmltv_id="">Concert Channel</channel>
-  <channel site="mi.tv" site_id="co#concert-channel-hd" lang="es" xmltv_id="">Concert Channel HD</channel>
+  <channel site="mi.tv" site_id="co#concert-channel" lang="es" xmltv_id="mi.tv:co#concert-channel">Concert Channel</channel>
+  <channel site="mi.tv" site_id="co#concert-channel-hd" lang="es" xmltv_id="mi.tv:co#concert-channel-hd">Concert Channel HD</channel>
   <channel site="mi.tv" site_id="co#cosmovision" lang="es" xmltv_id="Cosmovision.co@SD">Cosmovisión</channel>
-  <channel site="mi.tv" site_id="co#cosmovision-hd" lang="es" xmltv_id="">Cosmovisión HD</channel>
+  <channel site="mi.tv" site_id="co#cosmovision-hd" lang="es" xmltv_id="mi.tv:co#cosmovision-hd">Cosmovisión HD</channel>
   <channel site="mi.tv" site_id="co#cristo-vision" lang="es" xmltv_id="Cristovision.co@SD">Cristovisión</channel>
-  <channel site="mi.tv" site_id="co#deutsche-welle-amerika" lang="es" xmltv_id="">DW (Español)</channel>
-  <channel site="mi.tv" site_id="co#dhe" lang="es" xmltv_id="">DHE</channel>
-  <channel site="mi.tv" site_id="co#dia-tv" lang="es" xmltv_id="">Día TV</channel>
-  <channel site="mi.tv" site_id="co#discovery-channel" lang="es" xmltv_id="">Discovery Channel</channel>
-  <channel site="mi.tv" site_id="co#discovery-civilization" lang="es" xmltv_id="">Discovery Civilization</channel>
-  <channel site="mi.tv" site_id="co#discovery-hd-lat" lang="es" xmltv_id="">Discovery HD</channel>
-  <channel site="mi.tv" site_id="co#discovery-home-and-health" lang="es" xmltv_id="">Discovery Home &amp; Health</channel>
-  <channel site="mi.tv" site_id="co#discovery-id" lang="es" xmltv_id="">Investigation Discovery</channel>
+  <channel site="mi.tv" site_id="co#deutsche-welle-amerika" lang="es" xmltv_id="mi.tv:co#deutsche-welle-amerika">DW (Español)</channel>
+  <channel site="mi.tv" site_id="co#dhe" lang="es" xmltv_id="mi.tv:co#dhe">DHE</channel>
+  <channel site="mi.tv" site_id="co#dia-tv" lang="es" xmltv_id="mi.tv:co#dia-tv">Día TV</channel>
+  <channel site="mi.tv" site_id="co#discovery-channel" lang="es" xmltv_id="mi.tv:co#discovery-channel">Discovery Channel</channel>
+  <channel site="mi.tv" site_id="co#discovery-civilization" lang="es" xmltv_id="mi.tv:co#discovery-civilization">Discovery Civilization</channel>
+  <channel site="mi.tv" site_id="co#discovery-hd-lat" lang="es" xmltv_id="mi.tv:co#discovery-hd-lat">Discovery HD</channel>
+  <channel site="mi.tv" site_id="co#discovery-home-and-health" lang="es" xmltv_id="mi.tv:co#discovery-home-and-health">Discovery Home &amp; Health</channel>
+  <channel site="mi.tv" site_id="co#discovery-id" lang="es" xmltv_id="mi.tv:co#discovery-id">Investigation Discovery</channel>
   <channel site="mi.tv" site_id="co#discovery-id-hd" lang="es" xmltv_id="InvestigationDiscoveryLatinAmerica.us@Panregional">Investigation Discovery HD</channel>
   <channel site="mi.tv" site_id="co#discovery-kids" lang="es" xmltv_id="DiscoveryKidsLatinAmerica.us@Panregional">Discovery Kids</channel>
-  <channel site="mi.tv" site_id="co#discovery-kids-hd" lang="es" xmltv_id="">Discovery Kids HD</channel>
-  <channel site="mi.tv" site_id="co#discovery-science" lang="es" xmltv_id="">Discovery Science</channel>
+  <channel site="mi.tv" site_id="co#discovery-kids-hd" lang="es" xmltv_id="mi.tv:co#discovery-kids-hd">Discovery Kids HD</channel>
+  <channel site="mi.tv" site_id="co#discovery-science" lang="es" xmltv_id="mi.tv:co#discovery-science">Discovery Science</channel>
   <channel site="mi.tv" site_id="co#discovery-tlc" lang="es" xmltv_id="TLCLatinAmerica.us@Panregional">TLC</channel>
-  <channel site="mi.tv" site_id="co#discovery-tlc-hd" lang="es" xmltv_id="">Discovery World</channel>
-  <channel site="mi.tv" site_id="co#discovery-turbo" lang="es" xmltv_id="">Discovery Turbo</channel>
-  <channel site="mi.tv" site_id="co#disney-jr-norte" lang="es" xmltv_id="">Disney Junior</channel>
-  <channel site="mi.tv" site_id="co#disney-multicountry" lang="es" xmltv_id="">Disney Channel</channel>
-  <channel site="mi.tv" site_id="co#disney-xd-multicountry" lang="es" xmltv_id="">Disney XD</channel>
-  <channel site="mi.tv" site_id="co#e" lang="es" xmltv_id="">E!</channel>
-  <channel site="mi.tv" site_id="co#el-gourmet" lang="es" xmltv_id="">El Gourmet</channel>
-  <channel site="mi.tv" site_id="co#el-tiempo" lang="es" xmltv_id="">El Tiempo Televisión</channel>
-  <channel site="mi.tv" site_id="co#enlace" lang="es" xmltv_id="">Enlace</channel>
+  <channel site="mi.tv" site_id="co#discovery-tlc-hd" lang="es" xmltv_id="mi.tv:co#discovery-tlc-hd">Discovery World</channel>
+  <channel site="mi.tv" site_id="co#discovery-turbo" lang="es" xmltv_id="mi.tv:co#discovery-turbo">Discovery Turbo</channel>
+  <channel site="mi.tv" site_id="co#disney-jr-norte" lang="es" xmltv_id="mi.tv:co#disney-jr-norte">Disney Junior</channel>
+  <channel site="mi.tv" site_id="co#disney-multicountry" lang="es" xmltv_id="mi.tv:co#disney-multicountry">Disney Channel</channel>
+  <channel site="mi.tv" site_id="co#disney-xd-multicountry" lang="es" xmltv_id="mi.tv:co#disney-xd-multicountry">Disney XD</channel>
+  <channel site="mi.tv" site_id="co#e" lang="es" xmltv_id="mi.tv:co#e">E!</channel>
+  <channel site="mi.tv" site_id="co#el-gourmet" lang="es" xmltv_id="mi.tv:co#el-gourmet">El Gourmet</channel>
+  <channel site="mi.tv" site_id="co#el-tiempo" lang="es" xmltv_id="mi.tv:co#el-tiempo">El Tiempo Televisión</channel>
+  <channel site="mi.tv" site_id="co#enlace" lang="es" xmltv_id="mi.tv:co#enlace">Enlace</channel>
   <channel site="mi.tv" site_id="co#enlace-juvenil" lang="es" xmltv_id="EnlaceJuvenil.cr@SD">Enlace Juvenil</channel>
-  <channel site="mi.tv" site_id="co#espn" lang="es" xmltv_id="">ESPN</channel>
-  <channel site="mi.tv" site_id="co#espn-2" lang="es" xmltv_id="">ESPN 2</channel>
-  <channel site="mi.tv" site_id="co#espn-3" lang="es" xmltv_id="">ESPN 3</channel>
-  <channel site="mi.tv" site_id="co#espn-3-hd" lang="es" xmltv_id="">ESPN 3 HD</channel>
-  <channel site="mi.tv" site_id="co#espn-plus" lang="es" xmltv_id="">ESPN Extra</channel>
-  <channel site="mi.tv" site_id="co#eurochannel" lang="es" xmltv_id="">Eurochannel</channel>
-  <channel site="mi.tv" site_id="co#ewtn" lang="es" xmltv_id="">EWTN</channel>
-  <channel site="mi.tv" site_id="co#f1-latin-america" lang="es" xmltv_id="">F1 Latin America</channel>
+  <channel site="mi.tv" site_id="co#espn" lang="es" xmltv_id="mi.tv:co#espn">ESPN</channel>
+  <channel site="mi.tv" site_id="co#espn-2" lang="es" xmltv_id="mi.tv:co#espn-2">ESPN 2</channel>
+  <channel site="mi.tv" site_id="co#espn-3" lang="es" xmltv_id="mi.tv:co#espn-3">ESPN 3</channel>
+  <channel site="mi.tv" site_id="co#espn-3-hd" lang="es" xmltv_id="mi.tv:co#espn-3-hd">ESPN 3 HD</channel>
+  <channel site="mi.tv" site_id="co#espn-plus" lang="es" xmltv_id="mi.tv:co#espn-plus">ESPN Extra</channel>
+  <channel site="mi.tv" site_id="co#eurochannel" lang="es" xmltv_id="mi.tv:co#eurochannel">Eurochannel</channel>
+  <channel site="mi.tv" site_id="co#ewtn" lang="es" xmltv_id="mi.tv:co#ewtn">EWTN</channel>
+  <channel site="mi.tv" site_id="co#f1-latin-america" lang="es" xmltv_id="mi.tv:co#f1-latin-america">F1 Latin America</channel>
   <channel site="mi.tv" site_id="co#fashion-one-hd" lang="es" xmltv_id="FashionOne.uk@SD">Fashion One HD</channel>
-  <channel site="mi.tv" site_id="co#film-arts" lang="es" xmltv_id="">film&amp;arts</channel>
+  <channel site="mi.tv" site_id="co#film-arts" lang="es" xmltv_id="mi.tv:co#film-arts">film&amp;arts</channel>
   <channel site="mi.tv" site_id="co#fox" lang="es" xmltv_id="StarChannel.co@SD">Star Channel</channel>
-  <channel site="mi.tv" site_id="co#fox-1-este" lang="es" xmltv_id="">Star Series</channel>
+  <channel site="mi.tv" site_id="co#fox-1-este" lang="es" xmltv_id="mi.tv:co#fox-1-este">Star Series</channel>
   <channel site="mi.tv" site_id="co#fox-1-hd" lang="es" xmltv_id="StarSeries.us@SD">Star Series HD</channel>
-  <channel site="mi.tv" site_id="co#fox-1-oeste" lang="es" xmltv_id="">Star Series (Oeste)</channel>
+  <channel site="mi.tv" site_id="co#fox-1-oeste" lang="es" xmltv_id="mi.tv:co#fox-1-oeste">Star Series (Oeste)</channel>
   <channel site="mi.tv" site_id="co#fox-action" lang="es" xmltv_id="StarAction.us@SD">Star Action</channel>
-  <channel site="mi.tv" site_id="co#fox-action-hd" lang="es" xmltv_id="">Star Action HD</channel>
-  <channel site="mi.tv" site_id="co#fox-action-oeste" lang="es" xmltv_id="">Star Action (Oeste)</channel>
-  <channel site="mi.tv" site_id="co#fox-cinema" lang="es" xmltv_id="">Star Cinema</channel>
-  <channel site="mi.tv" site_id="co#fox-classics" lang="es" xmltv_id="">Star Classics</channel>
-  <channel site="mi.tv" site_id="co#fox-comedy" lang="es" xmltv_id="">Star Comedy</channel>
-  <channel site="mi.tv" site_id="co#fox-comedy-hd" lang="es" xmltv_id="">Star Comedy HD</channel>
+  <channel site="mi.tv" site_id="co#fox-action-hd" lang="es" xmltv_id="mi.tv:co#fox-action-hd">Star Action HD</channel>
+  <channel site="mi.tv" site_id="co#fox-action-oeste" lang="es" xmltv_id="mi.tv:co#fox-action-oeste">Star Action (Oeste)</channel>
+  <channel site="mi.tv" site_id="co#fox-cinema" lang="es" xmltv_id="mi.tv:co#fox-cinema">Star Cinema</channel>
+  <channel site="mi.tv" site_id="co#fox-classics" lang="es" xmltv_id="mi.tv:co#fox-classics">Star Classics</channel>
+  <channel site="mi.tv" site_id="co#fox-comedy" lang="es" xmltv_id="mi.tv:co#fox-comedy">Star Comedy</channel>
+  <channel site="mi.tv" site_id="co#fox-comedy-hd" lang="es" xmltv_id="mi.tv:co#fox-comedy-hd">Star Comedy HD</channel>
   <channel site="mi.tv" site_id="co#fox-family" lang="es" xmltv_id="StarFun.us@SD">Star Fun</channel>
-  <channel site="mi.tv" site_id="co#fox-family-hd" lang="es" xmltv_id="">Star Fun HD</channel>
+  <channel site="mi.tv" site_id="co#fox-family-hd" lang="es" xmltv_id="mi.tv:co#fox-family-hd">Star Fun HD</channel>
   <channel site="mi.tv" site_id="co#fox-life" lang="es" xmltv_id="StarLifeLatinAmerica.us@Panregional">Star Life</channel>
-  <channel site="mi.tv" site_id="co#fox-movies" lang="es" xmltv_id="">Star Hits</channel>
-  <channel site="mi.tv" site_id="co#fox-movies-hd" lang="es" xmltv_id="">Star Hits HD</channel>
-  <channel site="mi.tv" site_id="co#fox-news-internacional" lang="es" xmltv_id="">FOX News Internacional</channel>
-  <channel site="mi.tv" site_id="co#fox-ngc-hd" lang="es" xmltv_id="">Star Channel HD</channel>
-  <channel site="mi.tv" site_id="co#fox-sports" lang="es" xmltv_id="">FOX Sports</channel>
-  <channel site="mi.tv" site_id="co#fox-sports-2" lang="es" xmltv_id="">FOX Sports 2</channel>
+  <channel site="mi.tv" site_id="co#fox-movies" lang="es" xmltv_id="mi.tv:co#fox-movies">Star Hits</channel>
+  <channel site="mi.tv" site_id="co#fox-movies-hd" lang="es" xmltv_id="mi.tv:co#fox-movies-hd">Star Hits HD</channel>
+  <channel site="mi.tv" site_id="co#fox-news-internacional" lang="es" xmltv_id="mi.tv:co#fox-news-internacional">FOX News Internacional</channel>
+  <channel site="mi.tv" site_id="co#fox-ngc-hd" lang="es" xmltv_id="mi.tv:co#fox-ngc-hd">Star Channel HD</channel>
+  <channel site="mi.tv" site_id="co#fox-sports" lang="es" xmltv_id="mi.tv:co#fox-sports">FOX Sports</channel>
+  <channel site="mi.tv" site_id="co#fox-sports-2" lang="es" xmltv_id="mi.tv:co#fox-sports-2">FOX Sports 2</channel>
   <channel site="mi.tv" site_id="co#fox-sports-2-hd" lang="es" xmltv_id="FoxSports2LatinAmerica.us@South">FOX Sports 2 HD</channel>
-  <channel site="mi.tv" site_id="co#fox-sports-3" lang="es" xmltv_id="">FOX Sports 3</channel>
-  <channel site="mi.tv" site_id="co#fox-sports-3-hd" lang="es" xmltv_id="">FOX Sports 3 HD</channel>
-  <channel site="mi.tv" site_id="co#fox-sports-hd" lang="es" xmltv_id="">FOX Sports HD</channel>
-  <channel site="mi.tv" site_id="co#fox-sy-fy" lang="es" xmltv_id="">Syfy</channel>
-  <channel site="mi.tv" site_id="co#fx" lang="es" xmltv_id="">FX</channel>
+  <channel site="mi.tv" site_id="co#fox-sports-3" lang="es" xmltv_id="mi.tv:co#fox-sports-3">FOX Sports 3</channel>
+  <channel site="mi.tv" site_id="co#fox-sports-3-hd" lang="es" xmltv_id="mi.tv:co#fox-sports-3-hd">FOX Sports 3 HD</channel>
+  <channel site="mi.tv" site_id="co#fox-sports-hd" lang="es" xmltv_id="mi.tv:co#fox-sports-hd">FOX Sports HD</channel>
+  <channel site="mi.tv" site_id="co#fox-sy-fy" lang="es" xmltv_id="mi.tv:co#fox-sy-fy">Syfy</channel>
+  <channel site="mi.tv" site_id="co#fx" lang="es" xmltv_id="mi.tv:co#fx">FX</channel>
   <channel site="mi.tv" site_id="co#fx-hd" lang="es" xmltv_id="FXLatinAmerica.us@Panregional">FX HD</channel>
-  <channel site="mi.tv" site_id="co#fx-movies" lang="es" xmltv_id="">FX Movies</channel>
-  <channel site="mi.tv" site_id="co#fx-movies-hd" lang="es" xmltv_id="">FX Movies HD</channel>
-  <channel site="mi.tv" site_id="co#glitz" lang="es" xmltv_id="">Glitz</channel>
-  <channel site="mi.tv" site_id="co#globovision" lang="es" xmltv_id="">Globovisión</channel>
-  <channel site="mi.tv" site_id="co#gol-tv" lang="es" xmltv_id="">Gol TV</channel>
-  <channel site="mi.tv" site_id="co#golden" lang="es" xmltv_id="">Golden</channel>
+  <channel site="mi.tv" site_id="co#fx-movies" lang="es" xmltv_id="mi.tv:co#fx-movies">FX Movies</channel>
+  <channel site="mi.tv" site_id="co#fx-movies-hd" lang="es" xmltv_id="mi.tv:co#fx-movies-hd">FX Movies HD</channel>
+  <channel site="mi.tv" site_id="co#glitz" lang="es" xmltv_id="mi.tv:co#glitz">Glitz</channel>
+  <channel site="mi.tv" site_id="co#globovision" lang="es" xmltv_id="mi.tv:co#globovision">Globovisión</channel>
+  <channel site="mi.tv" site_id="co#gol-tv" lang="es" xmltv_id="mi.tv:co#gol-tv">Gol TV</channel>
+  <channel site="mi.tv" site_id="co#golden" lang="es" xmltv_id="mi.tv:co#golden">Golden</channel>
   <channel site="mi.tv" site_id="co#golden-premier-hd" lang="es" xmltv_id="GoldenPremier.mx@SD">Golden Premier HD</channel>
-  <channel site="mi.tv" site_id="co#golf-channel" lang="es" xmltv_id="">Golf Channel</channel>
-  <channel site="mi.tv" site_id="co#golf-channel-hd" lang="es" xmltv_id="">Golf Channel HD</channel>
-  <channel site="mi.tv" site_id="co#h2" lang="es" xmltv_id="">History 2</channel>
-  <channel site="mi.tv" site_id="co#hbo" lang="es" xmltv_id="">HBO</channel>
-  <channel site="mi.tv" site_id="co#hbo-2" lang="es" xmltv_id="">HBO 2</channel>
-  <channel site="mi.tv" site_id="co#hbo-2-hd" lang="es" xmltv_id="">HBO 2 HD</channel>
-  <channel site="mi.tv" site_id="co#hbo-family" lang="es" xmltv_id="">HBO Family</channel>
-  <channel site="mi.tv" site_id="co#hbo-family-hd" lang="es" xmltv_id="">HBO Family HD</channel>
+  <channel site="mi.tv" site_id="co#golf-channel" lang="es" xmltv_id="mi.tv:co#golf-channel">Golf Channel</channel>
+  <channel site="mi.tv" site_id="co#golf-channel-hd" lang="es" xmltv_id="mi.tv:co#golf-channel-hd">Golf Channel HD</channel>
+  <channel site="mi.tv" site_id="co#h2" lang="es" xmltv_id="mi.tv:co#h2">History 2</channel>
+  <channel site="mi.tv" site_id="co#hbo" lang="es" xmltv_id="mi.tv:co#hbo">HBO</channel>
+  <channel site="mi.tv" site_id="co#hbo-2" lang="es" xmltv_id="mi.tv:co#hbo-2">HBO 2</channel>
+  <channel site="mi.tv" site_id="co#hbo-2-hd" lang="es" xmltv_id="mi.tv:co#hbo-2-hd">HBO 2 HD</channel>
+  <channel site="mi.tv" site_id="co#hbo-family" lang="es" xmltv_id="mi.tv:co#hbo-family">HBO Family</channel>
+  <channel site="mi.tv" site_id="co#hbo-family-hd" lang="es" xmltv_id="mi.tv:co#hbo-family-hd">HBO Family HD</channel>
   <channel site="mi.tv" site_id="co#hbo-hd-este" lang="es" xmltv_id="HBOLatinAmerica.us@SD">HBO HD</channel>
-  <channel site="mi.tv" site_id="co#hbo-plus-este" lang="es" xmltv_id="">HBO Plus Este</channel>
-  <channel site="mi.tv" site_id="co#hbo-plus-pan-regional-hd" lang="es" xmltv_id="">HBO Plus Panregional HD</channel>
-  <channel site="mi.tv" site_id="co#hbo-plus-panamericano-hd" lang="es" xmltv_id="">HBO Plus (Panamericano HD)</channel>
-  <channel site="mi.tv" site_id="co#hbo-signature" lang="es" xmltv_id="">HBO Signature</channel>
-  <channel site="mi.tv" site_id="co#hbo-signature-hd" lang="es" xmltv_id="">HBO Signature HD</channel>
-  <channel site="mi.tv" site_id="co#history" lang="es" xmltv_id="">History</channel>
-  <channel site="mi.tv" site_id="co#history-hd" lang="es" xmltv_id="">History HD</channel>
-  <channel site="mi.tv" site_id="co#hola-tv-hd" lang="es" xmltv_id="">HOLA TV HD</channel>
-  <channel site="mi.tv" site_id="co#htv" lang="es" xmltv_id="">HTV</channel>
-  <channel site="mi.tv" site_id="co#kmusic" lang="es" xmltv_id="">K Music</channel>
-  <channel site="mi.tv" site_id="co#life-design-tv-hd" lang="es" xmltv_id="">Life Design TV HD</channel>
-  <channel site="mi.tv" site_id="co#lifetime" lang="es" xmltv_id="">Lifetime</channel>
-  <channel site="mi.tv" site_id="co#m-tv" lang="es" xmltv_id="">MTV</channel>
-  <channel site="mi.tv" site_id="co#mas-chic" lang="es" xmltv_id="">Más Chic</channel>
-  <channel site="mi.tv" site_id="co#max" lang="es" xmltv_id="">HBO Mundi</channel>
-  <channel site="mi.tv" site_id="co#max-prime" lang="es" xmltv_id="">HBO Xtreme</channel>
-  <channel site="mi.tv" site_id="co#max-prime-o" lang="es" xmltv_id="">HBO Xtreme (Oeste)</channel>
-  <channel site="mi.tv" site_id="co#max-prime-panamericano-hd" lang="es" xmltv_id="">HBO Xtreme (Panamericano HD)</channel>
-  <channel site="mi.tv" site_id="co#max-prime-panregional-hd" lang="es" xmltv_id="">HBO Xtreme (Panregional HD)</channel>
-  <channel site="mi.tv" site_id="co#max-up" lang="es" xmltv_id="">HBO Pop</channel>
-  <channel site="mi.tv" site_id="co#mi-gente" lang="es" xmltv_id="">Mi Gente TV</channel>
-  <channel site="mi.tv" site_id="co#mtv-dance" lang="es" xmltv_id="">MTV Dance</channel>
+  <channel site="mi.tv" site_id="co#hbo-plus-este" lang="es" xmltv_id="mi.tv:co#hbo-plus-este">HBO Plus Este</channel>
+  <channel site="mi.tv" site_id="co#hbo-plus-pan-regional-hd" lang="es" xmltv_id="mi.tv:co#hbo-plus-pan-regional-hd">HBO Plus Panregional HD</channel>
+  <channel site="mi.tv" site_id="co#hbo-plus-panamericano-hd" lang="es" xmltv_id="mi.tv:co#hbo-plus-panamericano-hd">HBO Plus (Panamericano HD)</channel>
+  <channel site="mi.tv" site_id="co#hbo-signature" lang="es" xmltv_id="mi.tv:co#hbo-signature">HBO Signature</channel>
+  <channel site="mi.tv" site_id="co#hbo-signature-hd" lang="es" xmltv_id="mi.tv:co#hbo-signature-hd">HBO Signature HD</channel>
+  <channel site="mi.tv" site_id="co#history" lang="es" xmltv_id="mi.tv:co#history">History</channel>
+  <channel site="mi.tv" site_id="co#history-hd" lang="es" xmltv_id="mi.tv:co#history-hd">History HD</channel>
+  <channel site="mi.tv" site_id="co#hola-tv-hd" lang="es" xmltv_id="mi.tv:co#hola-tv-hd">HOLA TV HD</channel>
+  <channel site="mi.tv" site_id="co#htv" lang="es" xmltv_id="mi.tv:co#htv">HTV</channel>
+  <channel site="mi.tv" site_id="co#kmusic" lang="es" xmltv_id="mi.tv:co#kmusic">K Music</channel>
+  <channel site="mi.tv" site_id="co#life-design-tv-hd" lang="es" xmltv_id="mi.tv:co#life-design-tv-hd">Life Design TV HD</channel>
+  <channel site="mi.tv" site_id="co#lifetime" lang="es" xmltv_id="mi.tv:co#lifetime">Lifetime</channel>
+  <channel site="mi.tv" site_id="co#m-tv" lang="es" xmltv_id="mi.tv:co#m-tv">MTV</channel>
+  <channel site="mi.tv" site_id="co#mas-chic" lang="es" xmltv_id="mi.tv:co#mas-chic">Más Chic</channel>
+  <channel site="mi.tv" site_id="co#max" lang="es" xmltv_id="mi.tv:co#max">HBO Mundi</channel>
+  <channel site="mi.tv" site_id="co#max-prime" lang="es" xmltv_id="mi.tv:co#max-prime">HBO Xtreme</channel>
+  <channel site="mi.tv" site_id="co#max-prime-o" lang="es" xmltv_id="mi.tv:co#max-prime-o">HBO Xtreme (Oeste)</channel>
+  <channel site="mi.tv" site_id="co#max-prime-panamericano-hd" lang="es" xmltv_id="mi.tv:co#max-prime-panamericano-hd">HBO Xtreme (Panamericano HD)</channel>
+  <channel site="mi.tv" site_id="co#max-prime-panregional-hd" lang="es" xmltv_id="mi.tv:co#max-prime-panregional-hd">HBO Xtreme (Panregional HD)</channel>
+  <channel site="mi.tv" site_id="co#max-up" lang="es" xmltv_id="mi.tv:co#max-up">HBO Pop</channel>
+  <channel site="mi.tv" site_id="co#mi-gente" lang="es" xmltv_id="mi.tv:co#mi-gente">Mi Gente TV</channel>
+  <channel site="mi.tv" site_id="co#mtv-dance" lang="es" xmltv_id="mi.tv:co#mtv-dance">MTV Dance</channel>
   <channel site="mi.tv" site_id="co#mtv-live-hd" lang="es" xmltv_id="MTVLive.uk@SD">MTV Live HD</channel>
-  <channel site="mi.tv" site_id="co#multipremier" lang="es" xmltv_id="">Multipremier</channel>
-  <channel site="mi.tv" site_id="co#nat-geo-wild" lang="es" xmltv_id="">National Geographic Wild</channel>
-  <channel site="mi.tv" site_id="co#nat-geo-wild-hd" lang="es" xmltv_id="">Nat Geo Wild HD</channel>
-  <channel site="mi.tv" site_id="co#national-geographic" lang="es" xmltv_id="">National Geographic</channel>
-  <channel site="mi.tv" site_id="co#national-geographic-hd" lang="es" xmltv_id="">National Geographic HD</channel>
-  <channel site="mi.tv" site_id="co#nba-tv-hd" lang="es" xmltv_id="">NBA TV HD</channel>
-  <channel site="mi.tv" site_id="co#nick-jr" lang="es" xmltv_id="">Nick Jr.</channel>
-  <channel site="mi.tv" site_id="co#nickelodeon" lang="es" xmltv_id="">Nick</channel>
-  <channel site="mi.tv" site_id="co#nuestra-tele-noticias-24hs" lang="es" xmltv_id="">NTN24</channel>
-  <channel site="mi.tv" site_id="co#paramount-channel" lang="es" xmltv_id="">Paramount Network</channel>
-  <channel site="mi.tv" site_id="co#pasiones" lang="es" xmltv_id="">Pasiones</channel>
-  <channel site="mi.tv" site_id="co#playboy" lang="es" xmltv_id="">Playboy</channel>
-  <channel site="mi.tv" site_id="co#rcn" lang="es" xmltv_id="">RCN</channel>
-  <channel site="mi.tv" site_id="co#rcn-novelas" lang="es" xmltv_id="">RCN Novelas</channel>
-  <channel site="mi.tv" site_id="co#rcn-nuestra-tele" lang="es" xmltv_id="">RCN Nuestra Tele</channel>
-  <channel site="mi.tv" site_id="co#rumba-tv" lang="es" xmltv_id="">Rumba TV</channel>
-  <channel site="mi.tv" site_id="co#russia-today-hd" lang="es" xmltv_id="">Russia Today HD</channel>
-  <channel site="mi.tv" site_id="co#senal-colombia" lang="es" xmltv_id="">Señal Colombia</channel>
-  <channel site="mi.tv" site_id="co#senal-institucional-rtvc" lang="es" xmltv_id="">Canal Institucional</channel>
-  <channel site="mi.tv" site_id="co#sony" lang="es" xmltv_id="">Sony</channel>
-  <channel site="mi.tv" site_id="co#sony-hd" lang="es" xmltv_id="">Sony HD</channel>
-  <channel site="mi.tv" site_id="co#space" lang="es" xmltv_id="">Space</channel>
-  <channel site="mi.tv" site_id="co#space-hd" lang="es" xmltv_id="">Space HD</channel>
-  <channel site="mi.tv" site_id="co#studio-universal" lang="es" xmltv_id="">Studio Universal</channel>
+  <channel site="mi.tv" site_id="co#multipremier" lang="es" xmltv_id="mi.tv:co#multipremier">Multipremier</channel>
+  <channel site="mi.tv" site_id="co#nat-geo-wild" lang="es" xmltv_id="mi.tv:co#nat-geo-wild">National Geographic Wild</channel>
+  <channel site="mi.tv" site_id="co#nat-geo-wild-hd" lang="es" xmltv_id="mi.tv:co#nat-geo-wild-hd">Nat Geo Wild HD</channel>
+  <channel site="mi.tv" site_id="co#national-geographic" lang="es" xmltv_id="mi.tv:co#national-geographic">National Geographic</channel>
+  <channel site="mi.tv" site_id="co#national-geographic-hd" lang="es" xmltv_id="mi.tv:co#national-geographic-hd">National Geographic HD</channel>
+  <channel site="mi.tv" site_id="co#nba-tv-hd" lang="es" xmltv_id="mi.tv:co#nba-tv-hd">NBA TV HD</channel>
+  <channel site="mi.tv" site_id="co#nick-jr" lang="es" xmltv_id="mi.tv:co#nick-jr">Nick Jr.</channel>
+  <channel site="mi.tv" site_id="co#nickelodeon" lang="es" xmltv_id="mi.tv:co#nickelodeon">Nick</channel>
+  <channel site="mi.tv" site_id="co#nuestra-tele-noticias-24hs" lang="es" xmltv_id="mi.tv:co#nuestra-tele-noticias-24hs">NTN24</channel>
+  <channel site="mi.tv" site_id="co#paramount-channel" lang="es" xmltv_id="mi.tv:co#paramount-channel">Paramount Network</channel>
+  <channel site="mi.tv" site_id="co#pasiones" lang="es" xmltv_id="mi.tv:co#pasiones">Pasiones</channel>
+  <channel site="mi.tv" site_id="co#playboy" lang="es" xmltv_id="mi.tv:co#playboy">Playboy</channel>
+  <channel site="mi.tv" site_id="co#rcn" lang="es" xmltv_id="mi.tv:co#rcn">RCN</channel>
+  <channel site="mi.tv" site_id="co#rcn-novelas" lang="es" xmltv_id="mi.tv:co#rcn-novelas">RCN Novelas</channel>
+  <channel site="mi.tv" site_id="co#rcn-nuestra-tele" lang="es" xmltv_id="mi.tv:co#rcn-nuestra-tele">RCN Nuestra Tele</channel>
+  <channel site="mi.tv" site_id="co#rumba-tv" lang="es" xmltv_id="mi.tv:co#rumba-tv">Rumba TV</channel>
+  <channel site="mi.tv" site_id="co#russia-today-hd" lang="es" xmltv_id="mi.tv:co#russia-today-hd">Russia Today HD</channel>
+  <channel site="mi.tv" site_id="co#senal-colombia" lang="es" xmltv_id="mi.tv:co#senal-colombia">Señal Colombia</channel>
+  <channel site="mi.tv" site_id="co#senal-institucional-rtvc" lang="es" xmltv_id="mi.tv:co#senal-institucional-rtvc">Canal Institucional</channel>
+  <channel site="mi.tv" site_id="co#sony" lang="es" xmltv_id="mi.tv:co#sony">Sony</channel>
+  <channel site="mi.tv" site_id="co#sony-hd" lang="es" xmltv_id="mi.tv:co#sony-hd">Sony HD</channel>
+  <channel site="mi.tv" site_id="co#space" lang="es" xmltv_id="mi.tv:co#space">Space</channel>
+  <channel site="mi.tv" site_id="co#space-hd" lang="es" xmltv_id="mi.tv:co#space-hd">Space HD</channel>
+  <channel site="mi.tv" site_id="co#studio-universal" lang="es" xmltv_id="mi.tv:co#studio-universal">Studio Universal</channel>
   <channel site="mi.tv" site_id="co#sun-channel" lang="es" xmltv_id="SunChannel.ve@SD">Sun Channel</channel>
-  <channel site="mi.tv" site_id="co#sun-channel-hd" lang="es" xmltv_id="">Sun Channel HD</channel>
-  <channel site="mi.tv" site_id="co#tbs-veryfunny-pan" lang="es" xmltv_id="">TBS</channel>
-  <channel site="mi.tv" site_id="co#tcm" lang="es" xmltv_id="">TCM</channel>
+  <channel site="mi.tv" site_id="co#sun-channel-hd" lang="es" xmltv_id="mi.tv:co#sun-channel-hd">Sun Channel HD</channel>
+  <channel site="mi.tv" site_id="co#tbs-veryfunny-pan" lang="es" xmltv_id="mi.tv:co#tbs-veryfunny-pan">TBS</channel>
+  <channel site="mi.tv" site_id="co#tcm" lang="es" xmltv_id="mi.tv:co#tcm">TCM</channel>
   <channel site="mi.tv" site_id="co#tele-nostalgia" lang="es" xmltv_id="TeleNostalgia.co@SD">Telenostalgia</channel>
-  <channel site="mi.tv" site_id="co#teleamiga" lang="es" xmltv_id="">TeleAmiga</channel>
-  <channel site="mi.tv" site_id="co#teleantioquia" lang="es" xmltv_id="">Teleantioquia</channel>
+  <channel site="mi.tv" site_id="co#teleamiga" lang="es" xmltv_id="mi.tv:co#teleamiga">TeleAmiga</channel>
+  <channel site="mi.tv" site_id="co#teleantioquia" lang="es" xmltv_id="mi.tv:co#teleantioquia">Teleantioquia</channel>
   <channel site="mi.tv" site_id="co#teleantioquia-hd" lang="es" xmltv_id="Teleantioquia.co@SD">Teleantioquia HD</channel>
-  <channel site="mi.tv" site_id="co#telecafe" lang="es" xmltv_id="">Telecafé</channel>
-  <channel site="mi.tv" site_id="co#telecaribe" lang="es" xmltv_id="">Telecaribe</channel>
-  <channel site="mi.tv" site_id="co#telehit-hd" lang="es" xmltv_id="">Telehit HD</channel>
-  <channel site="mi.tv" site_id="co#telemedellin" lang="es" xmltv_id="">Telemedellín</channel>
+  <channel site="mi.tv" site_id="co#telecafe" lang="es" xmltv_id="mi.tv:co#telecafe">Telecafé</channel>
+  <channel site="mi.tv" site_id="co#telecaribe" lang="es" xmltv_id="mi.tv:co#telecaribe">Telecaribe</channel>
+  <channel site="mi.tv" site_id="co#telehit-hd" lang="es" xmltv_id="mi.tv:co#telehit-hd">Telehit HD</channel>
+  <channel site="mi.tv" site_id="co#telemedellin" lang="es" xmltv_id="mi.tv:co#telemedellin">Telemedellín</channel>
   <channel site="mi.tv" site_id="co#telemedellin-hd" lang="es" xmltv_id="Telemedellin.co@SD">Telemedellín HD</channel>
-  <channel site="mi.tv" site_id="co#telemundo" lang="es" xmltv_id="">Telemundo</channel>
-  <channel site="mi.tv" site_id="co#telepacifico" lang="es" xmltv_id="">Telepacifico</channel>
+  <channel site="mi.tv" site_id="co#telemundo" lang="es" xmltv_id="mi.tv:co#telemundo">Telemundo</channel>
+  <channel site="mi.tv" site_id="co#telepacifico" lang="es" xmltv_id="mi.tv:co#telepacifico">Telepacifico</channel>
   <channel site="mi.tv" site_id="co#televid-hd" lang="es" xmltv_id="TeleVid.co@SD">Tele Vid HD</channel>
-  <channel site="mi.tv" site_id="co#televida" lang="es" xmltv_id="">Tele Vid</channel>
-  <channel site="mi.tv" site_id="co#tigo-music" lang="es" xmltv_id="">Tigo Music</channel>
-  <channel site="mi.tv" site_id="co#tigo-music-hd" lang="es" xmltv_id="">Tigo Music HD</channel>
-  <channel site="mi.tv" site_id="co#tlnovelas" lang="es" xmltv_id="">TLNovelas</channel>
-  <channel site="mi.tv" site_id="co#tn" lang="es" xmltv_id="">TN</channel>
-  <channel site="mi.tv" site_id="co#tnt" lang="es" xmltv_id="">TNT</channel>
+  <channel site="mi.tv" site_id="co#televida" lang="es" xmltv_id="mi.tv:co#televida">Tele Vid</channel>
+  <channel site="mi.tv" site_id="co#tigo-music" lang="es" xmltv_id="mi.tv:co#tigo-music">Tigo Music</channel>
+  <channel site="mi.tv" site_id="co#tigo-music-hd" lang="es" xmltv_id="mi.tv:co#tigo-music-hd">Tigo Music HD</channel>
+  <channel site="mi.tv" site_id="co#tlnovelas" lang="es" xmltv_id="mi.tv:co#tlnovelas">TLNovelas</channel>
+  <channel site="mi.tv" site_id="co#tn" lang="es" xmltv_id="mi.tv:co#tn">TN</channel>
+  <channel site="mi.tv" site_id="co#tnt" lang="es" xmltv_id="mi.tv:co#tnt">TNT</channel>
   <channel site="mi.tv" site_id="co#tnt-series" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@Panregional">TNT Series</channel>
-  <channel site="mi.tv" site_id="co#tooncast" lang="es" xmltv_id="">Tooncast</channel>
+  <channel site="mi.tv" site_id="co#tooncast" lang="es" xmltv_id="mi.tv:co#tooncast">Tooncast</channel>
   <channel site="mi.tv" site_id="co#trace-sports-stars" lang="es" xmltv_id="TraceSportStars.fr@HD">TRACE Sports Stars</channel>
-  <channel site="mi.tv" site_id="co#trace-sports-stars-hd" lang="es" xmltv_id="">TRACE Sports Stars HD</channel>
-  <channel site="mi.tv" site_id="co#trendy-channel" lang="es" xmltv_id="">Trendy Channel</channel>
+  <channel site="mi.tv" site_id="co#trace-sports-stars-hd" lang="es" xmltv_id="mi.tv:co#trace-sports-stars-hd">TRACE Sports Stars HD</channel>
+  <channel site="mi.tv" site_id="co#trendy-channel" lang="es" xmltv_id="mi.tv:co#trendy-channel">Trendy Channel</channel>
   <channel site="mi.tv" site_id="co#tro" lang="es" xmltv_id="CanalTRO.co@SD">Canal TRO</channel>
-  <channel site="mi.tv" site_id="co#tru-tv" lang="es" xmltv_id="">TruTV</channel>
-  <channel site="mi.tv" site_id="co#tv-agro" lang="es" xmltv_id="">Tv Agro</channel>
-  <channel site="mi.tv" site_id="co#tvc" lang="es" xmltv_id="">TVC</channel>
-  <channel site="mi.tv" site_id="co#tve" lang="es" xmltv_id="">TVE</channel>
-  <channel site="mi.tv" site_id="co#tvn-24-h" lang="es" xmltv_id="">24 Horas</channel>
-  <channel site="mi.tv" site_id="co#tyc-sports-hd" lang="es" xmltv_id="">TyC Sports HD</channel>
-  <channel site="mi.tv" site_id="co#ufc-network-hd" lang="es" xmltv_id="">UFC Network HD</channel>
-  <channel site="mi.tv" site_id="co#universal-channel" lang="es" xmltv_id="">Universal TV</channel>
-  <channel site="mi.tv" site_id="co#univision" lang="es" xmltv_id="">Univision</channel>
+  <channel site="mi.tv" site_id="co#tru-tv" lang="es" xmltv_id="mi.tv:co#tru-tv">TruTV</channel>
+  <channel site="mi.tv" site_id="co#tv-agro" lang="es" xmltv_id="mi.tv:co#tv-agro">Tv Agro</channel>
+  <channel site="mi.tv" site_id="co#tvc" lang="es" xmltv_id="mi.tv:co#tvc">TVC</channel>
+  <channel site="mi.tv" site_id="co#tve" lang="es" xmltv_id="mi.tv:co#tve">TVE</channel>
+  <channel site="mi.tv" site_id="co#tvn-24-h" lang="es" xmltv_id="mi.tv:co#tvn-24-h">24 Horas</channel>
+  <channel site="mi.tv" site_id="co#tyc-sports-hd" lang="es" xmltv_id="mi.tv:co#tyc-sports-hd">TyC Sports HD</channel>
+  <channel site="mi.tv" site_id="co#ufc-network-hd" lang="es" xmltv_id="mi.tv:co#ufc-network-hd">UFC Network HD</channel>
+  <channel site="mi.tv" site_id="co#universal-channel" lang="es" xmltv_id="mi.tv:co#universal-channel">Universal TV</channel>
+  <channel site="mi.tv" site_id="co#univision" lang="es" xmltv_id="mi.tv:co#univision">Univision</channel>
   <channel site="mi.tv" site_id="co#ve-plus-tv" lang="es" xmltv_id="VePlus.ve@Panregional">Ve Plus TV</channel>
-  <channel site="mi.tv" site_id="co#venus" lang="es" xmltv_id="">Venus</channel>
-  <channel site="mi.tv" site_id="co#vh1" lang="es" xmltv_id="">VH1</channel>
-  <channel site="mi.tv" site_id="co#vh1-classic-usa" lang="es" xmltv_id="">VH1 Classic USA</channel>
-  <channel site="mi.tv" site_id="co#vh1-hd" lang="es" xmltv_id="">VH1 HD</channel>
-  <channel site="mi.tv" site_id="co#vh1-mega-hits" lang="es" xmltv_id="">VH1 Mega Hits</channel>
-  <channel site="mi.tv" site_id="co#vmas-tv" lang="es" xmltv_id="">VMASTV</channel>
-  <channel site="mi.tv" site_id="co#warner" lang="es" xmltv_id="">Warner Channel</channel>
-  <channel site="mi.tv" site_id="co#win-sports" lang="es" xmltv_id="">Win Sports</channel>
+  <channel site="mi.tv" site_id="co#venus" lang="es" xmltv_id="mi.tv:co#venus">Venus</channel>
+  <channel site="mi.tv" site_id="co#vh1" lang="es" xmltv_id="mi.tv:co#vh1">VH1</channel>
+  <channel site="mi.tv" site_id="co#vh1-classic-usa" lang="es" xmltv_id="mi.tv:co#vh1-classic-usa">VH1 Classic USA</channel>
+  <channel site="mi.tv" site_id="co#vh1-hd" lang="es" xmltv_id="mi.tv:co#vh1-hd">VH1 HD</channel>
+  <channel site="mi.tv" site_id="co#vh1-mega-hits" lang="es" xmltv_id="mi.tv:co#vh1-mega-hits">VH1 Mega Hits</channel>
+  <channel site="mi.tv" site_id="co#vmas-tv" lang="es" xmltv_id="mi.tv:co#vmas-tv">VMASTV</channel>
+  <channel site="mi.tv" site_id="co#warner" lang="es" xmltv_id="mi.tv:co#warner">Warner Channel</channel>
+  <channel site="mi.tv" site_id="co#win-sports" lang="es" xmltv_id="mi.tv:co#win-sports">Win Sports</channel>
   <channel site="mi.tv" site_id="co#win-sports-hd" lang="es" xmltv_id="WinSports.co@SD">Win Sports HD</channel>
-  <channel site="mi.tv" site_id="co#zoom" lang="es" xmltv_id="">Zoom</channel>
+  <channel site="mi.tv" site_id="co#zoom" lang="es" xmltv_id="mi.tv:co#zoom">Zoom</channel>
+  <channel site="siba.com.co" site_id="381" lang="es" xmltv_id="siba.com.co:381">A&amp;E HD</channel>
+  <channel site="siba.com.co" site_id="385" lang="es" xmltv_id="siba.com.co:385">AXN HD</channel>
+  <channel site="siba.com.co" site_id="387" lang="es" xmltv_id="siba.com.co:387">BABY TV</channel>
+  <channel site="siba.com.co" site_id="388" lang="es" xmltv_id="siba.com.co:388">BBC WORLD NEWS</channel>
+  <channel site="siba.com.co" site_id="390" lang="es" xmltv_id="siba.com.co:390">CARTOONITO</channel>
+  <channel site="siba.com.co" site_id="400" lang="es" xmltv_id="siba.com.co:400">RCN HD</channel>
+  <channel site="siba.com.co" site_id="402" lang="es" xmltv_id="siba.com.co:402">CARACOL HD</channel>
+  <channel site="siba.com.co" site_id="406" lang="es" xmltv_id="siba.com.co:406">CINECANAL HD</channel>
+  <channel site="siba.com.co" site_id="414" lang="es" xmltv_id="siba.com.co:414">CNN INTERNACIONAL</channel>
+  <channel site="siba.com.co" site_id="415" lang="es" xmltv_id="siba.com.co:415">CONCERT CHANNEL HD</channel>
+  <channel site="siba.com.co" site_id="420" lang="es" xmltv_id="siba.com.co:420">DE PELICULA</channel>
+  <channel site="siba.com.co" site_id="422" lang="es" xmltv_id="siba.com.co:422">RED+ HD</channel>
+  <channel site="siba.com.co" site_id="426" lang="es" xmltv_id="siba.com.co:426">DISCOVERY THEATER HD</channel>
+  <channel site="siba.com.co" site_id="431" lang="es" xmltv_id="siba.com.co:431">DISNEY JUNIOR</channel>
+  <channel site="siba.com.co" site_id="433" lang="es" xmltv_id="siba.com.co:433">SILK (CANCIONES DE AMOR)</channel>
+  <channel site="siba.com.co" site_id="434" lang="es" xmltv_id="siba.com.co:434">LATINO TROPICAL</channel>
+  <channel site="siba.com.co" site_id="435" lang="es" xmltv_id="siba.com.co:435">SOLO PARA PEQUES</channel>
+  <channel site="siba.com.co" site_id="436" lang="es" xmltv_id="siba.com.co:436">EXITOS DE BRASIL</channel>
+  <channel site="siba.com.co" site_id="437" lang="es" xmltv_id="siba.com.co:437">HIMNOS DEL ROCK</channel>
+  <channel site="siba.com.co" site_id="438" lang="es" xmltv_id="siba.com.co:438">JAMMIN` REGGAE</channel>
+  <channel site="siba.com.co" site_id="439" lang="es" xmltv_id="siba.com.co:439">EXITOS RECIENTES</channel>
+  <channel site="siba.com.co" site_id="440" lang="es" xmltv_id="siba.com.co:440">EVENTOS</channel>
+  <channel site="siba.com.co" site_id="441" lang="es" xmltv_id="siba.com.co:441">CLASICOS DEL SOUL Y EL RHYTHM &amp; BLUES</channel>
+  <channel site="siba.com.co" site_id="442" lang="es" xmltv_id="siba.com.co:442">POPCORN</channel>
+  <channel site="siba.com.co" site_id="443" lang="es" xmltv_id="siba.com.co:443">MUSICA LIGERA</channel>
+  <channel site="siba.com.co" site_id="444" lang="es" xmltv_id="siba.com.co:444">JAZZ LATINO</channel>
+  <channel site="siba.com.co" site_id="445" lang="es" xmltv_id="siba.com.co:445">ROMPEPISTAS</channel>
+  <channel site="siba.com.co" site_id="446" lang="es" xmltv_id="siba.com.co:446">MPB (MUSICA POPULAR BRASILEIRA)</channel>
+  <channel site="siba.com.co" site_id="447" lang="es" xmltv_id="siba.com.co:447">SAMBA Y PAGODE</channel>
+  <channel site="siba.com.co" site_id="448" lang="es" xmltv_id="siba.com.co:448">ROCK DE BRASIL</channel>
+  <channel site="siba.com.co" site_id="449" lang="es" xmltv_id="siba.com.co:449">NEW AGE</channel>
+  <channel site="siba.com.co" site_id="450" lang="es" xmltv_id="siba.com.co:450">ROCK EN ESPANOL</channel>
+  <channel site="siba.com.co" site_id="451" lang="es" xmltv_id="siba.com.co:451">VIVA MEXICO</channel>
+  <channel site="siba.com.co" site_id="452" lang="es" xmltv_id="siba.com.co:452">CLUB DE BAILE</channel>
+  <channel site="siba.com.co" site_id="453" lang="es" xmltv_id="siba.com.co:453">MARIACHI PARA SIEMPRE</channel>
+  <channel site="siba.com.co" site_id="454" lang="es" xmltv_id="siba.com.co:454">OPERA PLUS</channel>
+  <channel site="siba.com.co" site_id="455" lang="es" xmltv_id="siba.com.co:455">BIG BAND</channel>
+  <channel site="siba.com.co" site_id="456" lang="es" xmltv_id="siba.com.co:456">VIEJITAS PERO BUENISIMAS</channel>
+  <channel site="siba.com.co" site_id="457" lang="es" xmltv_id="siba.com.co:457">TANGO</channel>
+  <channel site="siba.com.co" site_id="458" lang="es" xmltv_id="siba.com.co:458">MUSICA DEL MUNDO</channel>
+  <channel site="siba.com.co" site_id="459" lang="es" xmltv_id="siba.com.co:459">MAESTROS DEL CLASICO</channel>
+  <channel site="siba.com.co" site_id="460" lang="es" xmltv_id="siba.com.co:460">EXITOS DE ITALIA</channel>
+  <channel site="siba.com.co" site_id="461" lang="es" xmltv_id="siba.com.co:461">ROCK ALTERNATIVO</channel>
+  <channel site="siba.com.co" site_id="462" lang="es" xmltv_id="siba.com.co:462">SESIONES DANCEHALL</channel>
+  <channel site="siba.com.co" site_id="463" lang="es" xmltv_id="siba.com.co:463">EXITOS DE LAS AMERICAS</channel>
+  <channel site="siba.com.co" site_id="464" lang="es" xmltv_id="siba.com.co:464">LATIN LOUNGE</channel>
+  <channel site="siba.com.co" site_id="465" lang="es" xmltv_id="siba.com.co:465">COCKTAIL LOUNGE</channel>
+  <channel site="siba.com.co" site_id="466" lang="es" xmltv_id="siba.com.co:466">BLUES</channel>
+  <channel site="siba.com.co" site_id="467" lang="es" xmltv_id="siba.com.co:467">CLASICOS PARA TODOS</channel>
+  <channel site="siba.com.co" site_id="468" lang="es" xmltv_id="siba.com.co:468">POP ADULTO</channel>
+  <channel site="siba.com.co" site_id="469" lang="es" xmltv_id="siba.com.co:469">REGGAETON</channel>
+  <channel site="siba.com.co" site_id="470" lang="es" xmltv_id="siba.com.co:470">EL SALON CHILL</channel>
+  <channel site="siba.com.co" site_id="471" lang="es" xmltv_id="siba.com.co:471">SALSA Y MERENGUE</channel>
+  <channel site="siba.com.co" site_id="472" lang="es" xmltv_id="siba.com.co:472">CLASICOS DEL &amp;QUOT;DANCE&amp;QUOT;</channel>
+  <channel site="siba.com.co" site_id="473" lang="es" xmltv_id="siba.com.co:473">POP LATINO ACTUAL</channel>
+  <channel site="siba.com.co" site_id="474" lang="es" xmltv_id="siba.com.co:474">EUROHITS</channel>
+  <channel site="siba.com.co" site_id="475" lang="es" xmltv_id="siba.com.co:475">ESTANDARES</channel>
+  <channel site="siba.com.co" site_id="476" lang="es" xmltv_id="siba.com.co:476">MAESTROS DEL JAZZ</channel>
+  <channel site="siba.com.co" site_id="477" lang="es" xmltv_id="siba.com.co:477">ROMANCE LATINO</channel>
+  <channel site="siba.com.co" site_id="478" lang="es" xmltv_id="siba.com.co:478">CLASICOS INDIE</channel>
+  <channel site="siba.com.co" site_id="479" lang="es" xmltv_id="siba.com.co:479">AñOS 90</channel>
+  <channel site="siba.com.co" site_id="480" lang="es" xmltv_id="siba.com.co:480">HARD ROCK</channel>
+  <channel site="siba.com.co" site_id="481" lang="es" xmltv_id="siba.com.co:481">AñOS 70</channel>
+  <channel site="siba.com.co" site_id="482" lang="es" xmltv_id="siba.com.co:482">AñOS 80</channel>
+  <channel site="siba.com.co" site_id="487" lang="es" xmltv_id="siba.com.co:487">CANDELA STEREO (EMISORA)</channel>
+  <channel site="siba.com.co" site_id="488" lang="es" xmltv_id="siba.com.co:488">LA BASICA CARACOL (EMISORA)</channel>
+  <channel site="siba.com.co" site_id="489" lang="es" xmltv_id="siba.com.co:489">LA BASICA RCN (EMISORA)</channel>
+  <channel site="siba.com.co" site_id="490" lang="es" xmltv_id="siba.com.co:490">LA FM (EMISORA)</channel>
+  <channel site="siba.com.co" site_id="491" lang="es" xmltv_id="siba.com.co:491">LA W (EMISORA)</channel>
+  <channel site="siba.com.co" site_id="492" lang="es" xmltv_id="siba.com.co:492">VIBRA BOGOTA (EMISORA)</channel>
+  <channel site="siba.com.co" site_id="494" lang="es" xmltv_id="siba.com.co:494">ESPN 2</channel>
+  <channel site="siba.com.co" site_id="495" lang="es" xmltv_id="siba.com.co:495">ESPN</channel>
+  <channel site="siba.com.co" site_id="496" lang="es" xmltv_id="siba.com.co:496">ESPN 4 HD</channel>
+  <channel site="siba.com.co" site_id="500" lang="es" xmltv_id="siba.com.co:500">EWTN</channel>
+  <channel site="siba.com.co" site_id="503" lang="es" xmltv_id="siba.com.co:503">STAR CHANNEL HD</channel>
+  <channel site="siba.com.co" site_id="504" lang="es" xmltv_id="siba.com.co:504">FOX NEWS</channel>
+  <channel site="siba.com.co" site_id="508" lang="es" xmltv_id="siba.com.co:508">ESPN 5 HD</channel>
+  <channel site="siba.com.co" site_id="522" lang="es" xmltv_id="siba.com.co:522">HISTORY HD</channel>
+  <channel site="siba.com.co" site_id="533" lang="es" xmltv_id="siba.com.co:533">AMC HD</channel>
+  <channel site="siba.com.co" site_id="572" lang="es" xmltv_id="siba.com.co:572">SONY HD</channel>
+  <channel site="siba.com.co" site_id="575" lang="es" xmltv_id="siba.com.co:575">SPACE HD</channel>
+  <channel site="siba.com.co" site_id="583" lang="es" xmltv_id="siba.com.co:583">TELEHIT</channel>
+  <channel site="siba.com.co" site_id="588" lang="es" xmltv_id="siba.com.co:588">DISCOVERY WORLD HD</channel>
+  <channel site="siba.com.co" site_id="590" lang="es" xmltv_id="siba.com.co:590">TNT HD</channel>
+  <channel site="siba.com.co" site_id="596" lang="es" xmltv_id="siba.com.co:596">TVE</channel>
+  <channel site="siba.com.co" site_id="599" lang="es" xmltv_id="siba.com.co:599">UNIVERSAL HD</channel>
+  <channel site="siba.com.co" site_id="603" lang="es" xmltv_id="siba.com.co:603">CLARO SPORTS HD</channel>
+  <channel site="siba.com.co" site_id="604" lang="es" xmltv_id="siba.com.co:604">MTV 00&apos;S</channel>
+  <channel site="siba.com.co" site_id="609" lang="es" xmltv_id="siba.com.co:609">WARNER CHANNEL HD</channel>
+  <channel site="siba.com.co" site_id="637" lang="es" xmltv_id="siba.com.co:637">TCM</channel>
+  <channel site="siba.com.co" site_id="646" lang="es" xmltv_id="siba.com.co:646">COMEDY CENTRAL HD</channel>
+  <channel site="siba.com.co" site_id="670" lang="es" xmltv_id="siba.com.co:670">DISCOVERY HOME &amp; HEALTH HD</channel>
+  <channel site="siba.com.co" site_id="672" lang="es" xmltv_id="siba.com.co:672">INVESTIGATION DISCOVERY HD</channel>
+  <channel site="siba.com.co" site_id="681" lang="es" xmltv_id="siba.com.co:681">ADULT SWIM</channel>
+  <channel site="siba.com.co" site_id="682" lang="es" xmltv_id="siba.com.co:682">TOONCAST</channel>
+  <channel site="siba.com.co" site_id="688" lang="es" xmltv_id="siba.com.co:688">DE PELICULA HD</channel>
+  <channel site="siba.com.co" site_id="813" lang="es" xmltv_id="siba.com.co:813">DISCOVERY KIDS HD</channel>
+  <channel site="siba.com.co" site_id="823" lang="es" xmltv_id="siba.com.co:823">MI GENTE TV</channel>
+  <channel site="siba.com.co" site_id="855" lang="es" xmltv_id="siba.com.co:855">DISNEY HD</channel>
+  <channel site="siba.com.co" site_id="856" lang="es" xmltv_id="siba.com.co:856">FX HD</channel>
+  <channel site="siba.com.co" site_id="858" lang="es" xmltv_id="siba.com.co:858">ESPN 6 HD</channel>
+  <channel site="siba.com.co" site_id="888" lang="es" xmltv_id="siba.com.co:888">ESPN 7 HD</channel>
+  <channel site="siba.com.co" site_id="899" lang="es" xmltv_id="siba.com.co:899">PLAYBOY HD</channel>
+  <channel site="siba.com.co" site_id="900" lang="es" xmltv_id="siba.com.co:900">NATGEO HD</channel>
+  <channel site="siba.com.co" site_id="946" lang="es" xmltv_id="siba.com.co:946">HEADLINE NEWS</channel>
+  <channel site="siba.com.co" site_id="949" lang="es" xmltv_id="siba.com.co:949">INTI HD</channel>
+  <channel site="siba.com.co" site_id="953" lang="es" xmltv_id="siba.com.co:953">WIN SPORTS HD</channel>
+  <channel site="siba.com.co" site_id="954" lang="es" xmltv_id="siba.com.co:954">PASIONES HD</channel>
+  <channel site="siba.com.co" site_id="955" lang="es" xmltv_id="siba.com.co:955">PARAMOUNT HD</channel>
+  <channel site="siba.com.co" site_id="957" lang="es" xmltv_id="siba.com.co:957">DISCOVERY CHANNEL HD</channel>
+  <channel site="siba.com.co" site_id="958" lang="es" xmltv_id="siba.com.co:958">SENAL COLOMBIA HD</channel>
+  <channel site="siba.com.co" site_id="959" lang="es" xmltv_id="siba.com.co:959">SEñAL INSTITUCIONAL HD</channel>
+  <channel site="siba.com.co" site_id="960" lang="es" xmltv_id="siba.com.co:960">CANAL 1 HD</channel>
+  <channel site="siba.com.co" site_id="966" lang="es" xmltv_id="siba.com.co:966">STUDIO UNIVERAL HD</channel>
+  <channel site="siba.com.co" site_id="977" lang="es" xmltv_id="siba.com.co:977">ANIMAL PLANET HD</channel>
+  <channel site="siba.com.co" site_id="980" lang="es" xmltv_id="siba.com.co:980">DISCOVERY TURBO HD</channel>
+  <channel site="siba.com.co" site_id="984" lang="es" xmltv_id="siba.com.co:984">CANAL CLARO HD</channel>
+  <channel site="siba.com.co" site_id="987" lang="es" xmltv_id="siba.com.co:987">TV AGRO HD</channel>
+  <channel site="siba.com.co" site_id="988" lang="es" xmltv_id="siba.com.co:988">ESPN HD</channel>
+  <channel site="siba.com.co" site_id="993" lang="es" xmltv_id="siba.com.co:993">MTV HD</channel>
+  <channel site="siba.com.co" site_id="994" lang="es" xmltv_id="siba.com.co:994">TNT SERIES HD</channel>
+  <channel site="siba.com.co" site_id="995" lang="es" xmltv_id="siba.com.co:995">CARTOON NETWORK HD</channel>
+  <channel site="siba.com.co" site_id="996" lang="es" xmltv_id="siba.com.co:996">NICKELODEON HD</channel>
+  <channel site="siba.com.co" site_id="997" lang="es" xmltv_id="siba.com.co:997">EL GOURMET HD</channel>
+  <channel site="siba.com.co" site_id="998" lang="es" xmltv_id="siba.com.co:998">ESPN 2 HD</channel>
+  <channel site="siba.com.co" site_id="999" lang="es" xmltv_id="siba.com.co:999">CABLENOTICIAS HD</channel>
+  <channel site="siba.com.co" site_id="1015" lang="es" xmltv_id="siba.com.co:1015">CLARO SPORTS 2</channel>
+  <channel site="siba.com.co" site_id="1016" lang="es" xmltv_id="siba.com.co:1016">CLARO SPORTS 2 HD</channel>
+  <channel site="siba.com.co" site_id="1040" lang="es" xmltv_id="siba.com.co:1040">CARTOONITO HD</channel>
+  <channel site="siba.com.co" site_id="1046" lang="es" xmltv_id="siba.com.co:1046">TNT NOVELAS HD</channel>
+  <channel site="siba.com.co" site_id="1050" lang="es" xmltv_id="siba.com.co:1050">CANAL DE LAS ESTRELLAS HD</channel>
+  <channel site="siba.com.co" site_id="1051" lang="es" xmltv_id="siba.com.co:1051">TLC HD</channel>
+  <channel site="siba.com.co" site_id="1052" lang="es" xmltv_id="siba.com.co:1052">NICK JUNIOR HD</channel>
+  <channel site="siba.com.co" site_id="1068" lang="es" xmltv_id="siba.com.co:1068">TELEANTIOQUIA HD</channel>
+  <channel site="siba.com.co" site_id="1070" lang="es" xmltv_id="siba.com.co:1070">TRECE HD</channel>
+  <channel site="siba.com.co" site_id="1079" lang="es" xmltv_id="siba.com.co:1079">TELECARIBE HD</channel>
+  <channel site="siba.com.co" site_id="1080" lang="es" xmltv_id="siba.com.co:1080">TELEPACIFICO HD</channel>
+  <channel site="siba.com.co" site_id="1081" lang="es" xmltv_id="siba.com.co:1081">TRO HD</channel>
+  <channel site="siba.com.co" site_id="1104" lang="es" xmltv_id="siba.com.co:1104">FOOD NETWORK HD</channel>
+  <channel site="siba.com.co" site_id="1127" lang="es" xmltv_id="siba.com.co:1127">TELEMUNDO HD</channel>
+  <channel site="siba.com.co" site_id="1128" lang="es" xmltv_id="siba.com.co:1128">LIFETIME HD</channel>
+  <channel site="siba.com.co" site_id="1134" lang="es" xmltv_id="siba.com.co:1134">H2 HD</channel>
+  <channel site="siba.com.co" site_id="1135" lang="es" xmltv_id="siba.com.co:1135">E! ENTERTAINMENT HD</channel>
+  <channel site="siba.com.co" site_id="1136" lang="es" xmltv_id="siba.com.co:1136">VE PLUS HD</channel>
+  <channel site="siba.com.co" site_id="1142" lang="es" xmltv_id="siba.com.co:1142">DISNEY JUNIOR HD</channel>
+  <channel site="siba.com.co" site_id="1166" lang="es" xmltv_id="siba.com.co:1166">TELECAFE HD</channel>
+  <channel site="siba.com.co" site_id="1167" lang="es" xmltv_id="siba.com.co:1167">CANAL CAPITAL HD</channel>
+  <channel site="siba.com.co" site_id="1168" lang="es" xmltv_id="siba.com.co:1168">TELEISLAS HD</channel>
+  <channel site="siba.com.co" site_id="1169" lang="es" xmltv_id="siba.com.co:1169">CLARO MúSICA TV HD</channel>
+  <channel site="siba.com.co" site_id="1178" lang="es" xmltv_id="siba.com.co:1178">BBC WORLD HD</channel>
+  <channel site="siba.com.co" site_id="1185" lang="es" xmltv_id="siba.com.co:1185">CINEMAX HD</channel>
+  <channel site="siba.com.co" site_id="1217" lang="es" xmltv_id="siba.com.co:1217">UNIVISIóN</channel>
+  <channel site="siba.com.co" site_id="1218" lang="es" xmltv_id="siba.com.co:1218">UNIVISIóN HD</channel>
+  <channel site="siba.com.co" site_id="1551" lang="es" xmltv_id="siba.com.co:1551">ESPN 3</channel>
+  <channel site="siba.com.co" site_id="1552" lang="es" xmltv_id="siba.com.co:1552">ESPN 3 HD</channel>
+  <channel site="siba.com.co" site_id="1843" lang="es" xmltv_id="siba.com.co:1843">PLIM PLIM</channel>
+  <channel site="siba.com.co" site_id="380" lang="es" xmltv_id="AELatinAmerica.us@Chile">A&amp;E</channel>
+  <channel site="siba.com.co" site_id="532" lang="es" xmltv_id="AMCLatinAmerica.us@SD">AMC</channel>
+  <channel site="siba.com.co" site_id="382" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">ANIMAL PLANET</channel>
+  <channel site="siba.com.co" site_id="384" lang="es" xmltv_id="siba.com.co:384">AXN</channel>
+  <channel site="siba.com.co" site_id="391" lang="es" xmltv_id="Cablenoticias.co@SD">CABLE NOTICIAS</channel>
+  <channel site="siba.com.co" site_id="401" lang="es" xmltv_id="siba.com.co:401">CANAL 1</channel>
+  <channel site="siba.com.co" site_id="393" lang="es" xmltv_id="siba.com.co:393">CANAL CAPITAL</channel>
+  <channel site="siba.com.co" site_id="395" lang="es" xmltv_id="CanalClaro.cl@SD">CANAL CLARO</channel>
+  <channel site="siba.com.co" site_id="397" lang="es" xmltv_id="CanalCongreso.co@SD">CANAL DEL CONGRESO</channel>
+  <channel site="siba.com.co" site_id="398" lang="es" xmltv_id="CanalInstitucional.co@SD">CANAL INSTITUCIONAL</channel>
+  <channel site="siba.com.co" site_id="399" lang="es" xmltv_id="siba.com.co:399">CANAL RCN</channel>
+  <channel site="siba.com.co" site_id="591" lang="es" xmltv_id="siba.com.co:591">TRO</channel>
+  <channel site="siba.com.co" site_id="394" lang="es" xmltv_id="siba.com.co:394">CANAL CARACOL</channel>
+  <channel site="siba.com.co" site_id="404" lang="es" xmltv_id="CartoonNetworkLatinAmerica.us@NorthAtlantic">CARTOON NETWORK</channel>
+  <channel site="siba.com.co" site_id="407" lang="es" xmltv_id="Cinecanal.us@Pacific">CINECANAL</channel>
+  <channel site="siba.com.co" site_id="408" lang="es" xmltv_id="CineLatino.mx@SD">CINE LATINO</channel>
+  <channel site="siba.com.co" site_id="839" lang="es" xmltv_id="CinemaxLatinAmerica.us@SD">CINEMAX</channel>
+  <channel site="siba.com.co" site_id="985" lang="es" xmltv_id="ClaroCinema.mx@SD">CLARO CINEMA</channel>
+  <channel site="siba.com.co" site_id="566" lang="es" xmltv_id="ClaroMusicaTV.co@SD">CLARO MúSICA TV</channel>
+  <channel site="siba.com.co" site_id="602" lang="es" xmltv_id="ClaroSportsChile.cl@SD">CLARO SPORTS</channel>
+  <channel site="siba.com.co" site_id="413" lang="es" xmltv_id="CNNenEspanol.us@SD">CNN EN ESPANOL</channel>
+  <channel site="siba.com.co" site_id="702" lang="es" xmltv_id="siba.com.co:702">COMEDY CENTRAL</channel>
+  <channel site="siba.com.co" site_id="417" lang="es" xmltv_id="siba.com.co:417">COSMOVISION</channel>
+  <channel site="siba.com.co" site_id="418" lang="es" xmltv_id="siba.com.co:418">CRISTOVISION</channel>
+  <channel site="siba.com.co" site_id="423" lang="es" xmltv_id="DiscoveryChannelLatinAmerica.us@Panregional">DISCOVERY CHANNEL</channel>
+  <channel site="siba.com.co" site_id="425" lang="es" xmltv_id="DiscoveryHomeHealthLatinAmerica.mx@Panregional">DISCOVERY HOME &amp; HEALTH</channel>
+  <channel site="siba.com.co" site_id="427" lang="es" xmltv_id="siba.com.co:427">DISCOVERY KIDS</channel>
+  <channel site="siba.com.co" site_id="429" lang="es" xmltv_id="DiscoveryTurboLatinAmerica.us@Panregional">DISCOVERY TURBO</channel>
+  <channel site="siba.com.co" site_id="430" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar@Center">DISNEY CHANNEL</channel>
+  <channel site="siba.com.co" site_id="484" lang="es" xmltv_id="ELatinAmerica.us@Andes">E! ENTERTAINMENT</channel>
+  <channel site="siba.com.co" site_id="485" lang="es" xmltv_id="ElGourmet.ar@Panregional">EL GOURMET</channel>
+  <channel site="siba.com.co" site_id="497" lang="es" xmltv_id="ElTiempoTV.co@SD">EL TIEMPO TELEVISION</channel>
+  <channel site="siba.com.co" site_id="493" lang="es" xmltv_id="Enlace.cr@SD">ENLACE</channel>
+  <channel site="siba.com.co" site_id="486" lang="es" xmltv_id="ESNETV.us@SD">EL SEMBRADOR</channel>
+  <channel site="siba.com.co" site_id="991" lang="es" xmltv_id="FoodNetworkLatinAmerica.us@Panregional">FOOD NETWORK</channel>
+  <channel site="siba.com.co" site_id="701" lang="es" xmltv_id="siba.com.co:701">ESPN 7</channel>
+  <channel site="siba.com.co" site_id="651" lang="es" xmltv_id="FoxSports3LatinAmerica.us@Panregional">ESPN 6</channel>
+  <channel site="siba.com.co" site_id="506" lang="es" xmltv_id="FoxSportsLatinAmerica.us@South">ESPN 5</channel>
+  <channel site="siba.com.co" site_id="509" lang="es" xmltv_id="FX.cl@SD">FX</channel>
+  <channel site="siba.com.co" site_id="513" lang="es" xmltv_id="Golden.mx@Panregional">GOLDEN</channel>
+  <channel site="siba.com.co" site_id="894" lang="es" xmltv_id="History2LatinAmerica.us@Panregional">H2</channel>
+  <channel site="siba.com.co" site_id="521" lang="es" xmltv_id="HistoryLatinAmerica.us@Panregional">HISTORY CHANNEL</channel>
+  <channel site="siba.com.co" site_id="523" lang="es" xmltv_id="HTV.us@SD">HTV</channel>
+  <channel site="siba.com.co" site_id="528" lang="es" xmltv_id="siba.com.co:528">INVESTIGATION DISCOVERY</channel>
+  <channel site="siba.com.co" site_id="396" lang="es" xmltv_id="LasEstrellasLatinAmerica.mx@SD">CANAL DE LAS ESTRELLAS</channel>
+  <channel site="siba.com.co" site_id="893" lang="es" xmltv_id="LifetimeLatinAmerica.us@Panregional">LIFETIME</channel>
+  <channel site="siba.com.co" site_id="544" lang="es" xmltv_id="MTVLatinAmerica.us@Panregional">MTV</channel>
+  <channel site="siba.com.co" site_id="547" lang="es" xmltv_id="MultiPremier.mx@SD">MULTIPREMIER</channel>
+  <channel site="siba.com.co" site_id="550" lang="es" xmltv_id="NationalGeographicLatinAmerica.us@Panregional">NATIONAL GEOGRAPHIC</channel>
+  <channel site="siba.com.co" site_id="552" lang="es" xmltv_id="NickelodeonLatinAmerica.us@Panregional">NICKELODEON</channel>
+  <channel site="siba.com.co" site_id="551" lang="es" xmltv_id="NickJrLatinAmerica.us@Panregional">NICK JR</channel>
+  <channel site="siba.com.co" site_id="745" lang="es" xmltv_id="NickMusic.us@SD">NICKMUSIC</channel>
+  <channel site="siba.com.co" site_id="554" lang="es" xmltv_id="NTN24.co@SD">NTN 24</channel>
+  <channel site="siba.com.co" site_id="937" lang="es" xmltv_id="ParamountNetworkLatinAmerica.us@Panregional">PARAMOUNT</channel>
+  <channel site="siba.com.co" site_id="555" lang="es" xmltv_id="PasionesLatinAmerica.us@SD">PASIONES</channel>
+  <channel site="siba.com.co" site_id="626" lang="es" xmltv_id="PenthouseTV.us@SD">PENTHOUSE</channel>
+  <channel site="siba.com.co" site_id="556" lang="es" xmltv_id="PlayboyTVLatinAmerica.us@SD">PLAYBOY</channel>
+  <channel site="siba.com.co" site_id="859" lang="es" xmltv_id="RCNNovelas.co@SD">RCN TELENOVELAS</channel>
+  <channel site="siba.com.co" site_id="421" lang="es" xmltv_id="RedPlus.co@SD">RED+</channel>
+  <channel site="siba.com.co" site_id="570" lang="es" xmltv_id="SenalColombia.co@SD">SENAL COLOMBIA</channel>
+  <channel site="siba.com.co" site_id="565" lang="es" xmltv_id="Sextreme.br@SD">SEXTREME</channel>
+  <channel site="siba.com.co" site_id="526" lang="es" xmltv_id="SinLimites.co@SD">SIN LíMITES</channel>
+  <channel site="siba.com.co" site_id="571" lang="es" xmltv_id="SonyChannelAndes.us@SD">SONY</channel>
+  <channel site="siba.com.co" site_id="574" lang="es" xmltv_id="Space.ar@Alternate">SPACE</channel>
+  <channel site="siba.com.co" site_id="505" lang="es" xmltv_id="siba.com.co:505">STAR CHANNEL</channel>
+  <channel site="siba.com.co" site_id="577" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@Chile">STUDIO UNIVERSAL</channel>
+  <channel site="siba.com.co" site_id="578" lang="es" xmltv_id="TBSLatinAmerica.us@Panregional">TNT NOVELAS</channel>
+  <channel site="siba.com.co" site_id="579" lang="es" xmltv_id="TeleAmiga.co@SD">TELEAMIGA</channel>
+  <channel site="siba.com.co" site_id="580" lang="es" xmltv_id="siba.com.co:580">TELEANTIOQUIA</channel>
+  <channel site="siba.com.co" site_id="581" lang="es" xmltv_id="Telecafe.co@SD">TELECAFE</channel>
+  <channel site="siba.com.co" site_id="582" lang="es" xmltv_id="Telecaribe.co@SD">TELECARIBE</channel>
+  <channel site="siba.com.co" site_id="922" lang="es" xmltv_id="Teleislas.co@SD">TELEISLAS CHANNEL</channel>
+  <channel site="siba.com.co" site_id="697" lang="es" xmltv_id="TelemundoInternacional.us@CentralAmerica">TELEMUNDO</channel>
+  <channel site="siba.com.co" site_id="585" lang="es" xmltv_id="Telepacifico.co@SD">TELEPACIFICO</channel>
+  <channel site="siba.com.co" site_id="587" lang="es" xmltv_id="siba.com.co:587">TLC</channel>
+  <channel site="siba.com.co" site_id="584" lang="es" xmltv_id="TlnovelasLatinAmerica.mx@SD">TL NOVELAS</channel>
+  <channel site="siba.com.co" site_id="589" lang="es" xmltv_id="TNTLatinAmerica.us@Chile">TNT</channel>
+  <channel site="siba.com.co" site_id="524" lang="es" xmltv_id="siba.com.co:524">TNT SERIES</channel>
+  <channel site="siba.com.co" site_id="392" lang="es" xmltv_id="siba.com.co:392">TRECE</channel>
+  <channel site="siba.com.co" site_id="592" lang="es" xmltv_id="truTVLatinAmerica.us@SD">ADULT SWIM</channel>
+  <channel site="siba.com.co" site_id="593" lang="es" xmltv_id="TVAgro.co@SD">TV AGRO</channel>
+  <channel site="siba.com.co" site_id="1055" lang="es" xmltv_id="TVFamilia.ve@SD">TV FAMILIA</channel>
+  <channel site="siba.com.co" site_id="598" lang="es" xmltv_id="UniversalTVLatinAmerica.us@Colombia">UNIVERSAL CHANNEL</channel>
+  <channel site="siba.com.co" site_id="601" lang="es" xmltv_id="Venus.ar@SD">VENUS</channel>
+  <channel site="siba.com.co" site_id="652" lang="es" xmltv_id="siba.com.co:652">VE PLUS TV</channel>
+  <channel site="siba.com.co" site_id="608" lang="es" xmltv_id="WarnerChannel.us@Panregional">WARNER CHANNEL</channel>
+  <channel site="siba.com.co" site_id="828" lang="es" xmltv_id="siba.com.co:828">WIN SPORTS</channel>
+  <channel site="siba.com.co" site_id="611" lang="es" xmltv_id="Zoom.co@SD">ZOOM TV</channel>
+  <channel site="tv.movistar.co" site_id="lch1251" lang="es" xmltv_id="tv.movistar.co:lch1251">BBC World News</channel>
+  <channel site="tv.movistar.co" site_id="lch2568" lang="es" xmltv_id="tv.movistar.co:lch2568">ATRES SERIES HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2570" lang="es" xmltv_id="tv.movistar.co:lch2570">AXN</channel>
+  <channel site="tv.movistar.co" site_id="lch2571" lang="es" xmltv_id="tv.movistar.co:lch2571">AMC HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2576" lang="es" xmltv_id="tv.movistar.co:lch2576">Animal Planet</channel>
+  <channel site="tv.movistar.co" site_id="lch2581" lang="es" xmltv_id="tv.movistar.co:lch2581">CARTOONITO</channel>
+  <channel site="tv.movistar.co" site_id="lch2583" lang="es" xmltv_id="tv.movistar.co:lch2583">BabyTV</channel>
+  <channel site="tv.movistar.co" site_id="lch2586" lang="es" xmltv_id="tv.movistar.co:lch2586">DISCOVERY HD THEATER</channel>
+  <channel site="tv.movistar.co" site_id="lch2593" lang="es" xmltv_id="tv.movistar.co:lch2593">El Gourmet</channel>
+  <channel site="tv.movistar.co" site_id="lch2603" lang="es" xmltv_id="tv.movistar.co:lch2603">Discovery Kids</channel>
+  <channel site="tv.movistar.co" site_id="lch2611" lang="es" xmltv_id="tv.movistar.co:lch2611">Food Network</channel>
+  <channel site="tv.movistar.co" site_id="lch2615" lang="es" xmltv_id="tv.movistar.co:lch2615">HBO XTREME</channel>
+  <channel site="tv.movistar.co" site_id="lch2617" lang="es" xmltv_id="tv.movistar.co:lch2617">HBO PLUS ESTE</channel>
+  <channel site="tv.movistar.co" site_id="lch2625" lang="es" xmltv_id="tv.movistar.co:lch2625">Sony</channel>
+  <channel site="tv.movistar.co" site_id="lch2627" lang="es" xmltv_id="tv.movistar.co:lch2627">HBO</channel>
+  <channel site="tv.movistar.co" site_id="lch2628" lang="es" xmltv_id="tv.movistar.co:lch2628">FX</channel>
+  <channel site="tv.movistar.co" site_id="lch2629" lang="es" xmltv_id="tv.movistar.co:lch2629">Universal TV</channel>
+  <channel site="tv.movistar.co" site_id="lch2630" lang="es" xmltv_id="tv.movistar.co:lch2630">HBO 2</channel>
+  <channel site="tv.movistar.co" site_id="lch2632" lang="es" xmltv_id="tv.movistar.co:lch2632">Studio Universal</channel>
+  <channel site="tv.movistar.co" site_id="lch2637" lang="es" xmltv_id="tv.movistar.co:lch2637">NAT GEO</channel>
+  <channel site="tv.movistar.co" site_id="lch2639" lang="es" xmltv_id="tv.movistar.co:lch2639">AdultSwim</channel>
+  <channel site="tv.movistar.co" site_id="lch2648" lang="es" xmltv_id="tv.movistar.co:lch2648">TNT Series</channel>
+  <channel site="tv.movistar.co" site_id="lch2651" lang="es" xmltv_id="tv.movistar.co:lch2651">GOLDEN HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2653" lang="es" xmltv_id="tv.movistar.co:lch2653">¡Hola! TV</channel>
+  <channel site="tv.movistar.co" site_id="lch2655" lang="es" xmltv_id="tv.movistar.co:lch2655">History 2</channel>
+  <channel site="tv.movistar.co" site_id="lch2658" lang="es" xmltv_id="tv.movistar.co:lch2658">TLC</channel>
+  <channel site="tv.movistar.co" site_id="lch2661" lang="es" xmltv_id="tv.movistar.co:lch2661">HBO Family</channel>
+  <channel site="tv.movistar.co" site_id="lch2663" lang="es" xmltv_id="tv.movistar.co:lch2663">HBO FAMILY ESTE</channel>
+  <channel site="tv.movistar.co" site_id="lch2668" lang="es" xmltv_id="tv.movistar.co:lch2668">LIFETIME</channel>
+  <channel site="tv.movistar.co" site_id="lch2669" lang="es" xmltv_id="tv.movistar.co:lch2669">ID - Investigation Discovery</channel>
+  <channel site="tv.movistar.co" site_id="lch2671" lang="es" xmltv_id="tv.movistar.co:lch2671">TNT Novelas</channel>
+  <channel site="tv.movistar.co" site_id="lch2675" lang="es" xmltv_id="tv.movistar.co:lch2675">HBO 2</channel>
+  <channel site="tv.movistar.co" site_id="lch2678" lang="es" xmltv_id="tv.movistar.co:lch2678">HTV</channel>
+  <channel site="tv.movistar.co" site_id="lch2679" lang="es" xmltv_id="tv.movistar.co:lch2679">NTN24</channel>
+  <channel site="tv.movistar.co" site_id="lch2680" lang="es" xmltv_id="tv.movistar.co:lch2680">Discovery Channel</channel>
+  <channel site="tv.movistar.co" site_id="lch2683" lang="es" xmltv_id="tv.movistar.co:lch2683">HISTORY CHANNEL</channel>
+  <channel site="tv.movistar.co" site_id="lch2685" lang="es" xmltv_id="tv.movistar.co:lch2685">HBO</channel>
+  <channel site="tv.movistar.co" site_id="lch2692" lang="es" xmltv_id="tv.movistar.co:lch2692">STAR CHANNEL</channel>
+  <channel site="tv.movistar.co" site_id="lch2695" lang="es" xmltv_id="tv.movistar.co:lch2695">HBO POP</channel>
+  <channel site="tv.movistar.co" site_id="lch2696" lang="es" xmltv_id="tv.movistar.co:lch2696">Space</channel>
+  <channel site="tv.movistar.co" site_id="lch2698" lang="es" xmltv_id="tv.movistar.co:lch2698">HBO XTREME</channel>
+  <channel site="tv.movistar.co" site_id="lch2703" lang="es" xmltv_id="tv.movistar.co:lch2703">CANAL CONGRESO</channel>
+  <channel site="tv.movistar.co" site_id="lch2706" lang="es" xmltv_id="tv.movistar.co:lch2706">DHE HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2708" lang="es" xmltv_id="tv.movistar.co:lch2708">Discovery Turbo</channel>
+  <channel site="tv.movistar.co" site_id="lch2713" lang="es" xmltv_id="tv.movistar.co:lch2713">Caracol</channel>
+  <channel site="tv.movistar.co" site_id="lch2720" lang="es" xmltv_id="tv.movistar.co:lch2720">ESPN 2</channel>
+  <channel site="tv.movistar.co" site_id="lch2722" lang="es" xmltv_id="tv.movistar.co:lch2722">ESPN</channel>
+  <channel site="tv.movistar.co" site_id="lch2726" lang="es" xmltv_id="tv.movistar.co:lch2726">ESPN 6 HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2729" lang="es" xmltv_id="tv.movistar.co:lch2729">ESPN 7 HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2734" lang="es" xmltv_id="tv.movistar.co:lch2734">Nick Jr</channel>
+  <channel site="tv.movistar.co" site_id="lch2735" lang="es" xmltv_id="tv.movistar.co:lch2735">Nick</channel>
+  <channel site="tv.movistar.co" site_id="lch2738" lang="es" xmltv_id="tv.movistar.co:lch2738">RCN</channel>
+  <channel site="tv.movistar.co" site_id="lch2743" lang="es" xmltv_id="tv.movistar.co:lch2743">ESPN 5</channel>
+  <channel site="tv.movistar.co" site_id="lch2746" lang="es" xmltv_id="tv.movistar.co:lch2746">NUESTRA TELE</channel>
+  <channel site="tv.movistar.co" site_id="lch2750" lang="es" xmltv_id="tv.movistar.co:lch2750">Teleantioquia</channel>
+  <channel site="tv.movistar.co" site_id="lch2752" lang="es" xmltv_id="tv.movistar.co:lch2752">Telecafé</channel>
+  <channel site="tv.movistar.co" site_id="lch2754" lang="es" xmltv_id="tv.movistar.co:lch2754">Telepacifico</channel>
+  <channel site="tv.movistar.co" site_id="lch2761" lang="es" xmltv_id="tv.movistar.co:lch2761">Win Sports</channel>
+  <channel site="tv.movistar.co" site_id="lch2819" lang="es" xmltv_id="tv.movistar.co:lch2819">CableNoticias</channel>
+  <channel site="tv.movistar.co" site_id="lch2822" lang="es" xmltv_id="tv.movistar.co:lch2822">Cartoon Network</channel>
+  <channel site="tv.movistar.co" site_id="lch2824" lang="es" xmltv_id="tv.movistar.co:lch2824">El Tiempo Televisión</channel>
+  <channel site="tv.movistar.co" site_id="lch2826" lang="es" xmltv_id="tv.movistar.co:lch2826">MTV</channel>
+  <channel site="tv.movistar.co" site_id="lch2828" lang="es" xmltv_id="tv.movistar.co:lch2828">ESPN 3</channel>
+  <channel site="tv.movistar.co" site_id="lch3345" lang="es" xmltv_id="tv.movistar.co:lch3345">Canal 1</channel>
+  <channel site="tv.movistar.co" site_id="lch3725" lang="es" xmltv_id="tv.movistar.co:lch3725">National Geographic</channel>
+  <channel site="tv.movistar.co" site_id="lch3769" lang="es" xmltv_id="tv.movistar.co:lch3769">Warner Channel</channel>
+  <channel site="tv.movistar.co" site_id="lch3770" lang="es" xmltv_id="tv.movistar.co:lch3770">Telemundo</channel>
+  <channel site="tv.movistar.co" site_id="lch3772" lang="es" xmltv_id="tv.movistar.co:lch3772">TNT</channel>
+  <channel site="tv.movistar.co" site_id="lch3773" lang="es" xmltv_id="tv.movistar.co:lch3773">History Col IPTV</channel>
+  <channel site="tv.movistar.co" site_id="lch3774" lang="es" xmltv_id="tv.movistar.co:lch3774">Cinemax</channel>
+  <channel site="tv.movistar.co" site_id="lch3776" lang="es" xmltv_id="tv.movistar.co:lch3776">Cinecanal</channel>
+  <channel site="tv.movistar.co" site_id="lch3777" lang="es" xmltv_id="tv.movistar.co:lch3777">FX</channel>
+  <channel site="tv.movistar.co" site_id="lch3780" lang="es" xmltv_id="tv.movistar.co:lch3780">AMC</channel>
+  <channel site="tv.movistar.co" site_id="lch3839" lang="es" xmltv_id="tv.movistar.co:lch3839">Disney Channel</channel>
+  <channel site="tv.movistar.co" site_id="lch3866" lang="es" xmltv_id="tv.movistar.co:lch3866">CNN Español</channel>
+  <channel site="tv.movistar.co" site_id="lch3867" lang="es" xmltv_id="tv.movistar.co:lch3867">ESPN 4</channel>
+  <channel site="tv.movistar.co" site_id="lch3910" lang="es" xmltv_id="tv.movistar.co:lch3910">Comedy Central</channel>
+  <channel site="tv.movistar.co" site_id="lch3911" lang="es" xmltv_id="tv.movistar.co:lch3911">Discovery H&amp;H</channel>
+  <channel site="tv.movistar.co" site_id="lch3912" lang="es" xmltv_id="tv.movistar.co:lch3912">E! Entertainment TV</channel>
+  <channel site="tv.movistar.co" site_id="lch3913" lang="es" xmltv_id="tv.movistar.co:lch3913">A&amp;E</channel>
+  <channel site="tv.movistar.co" site_id="lch3927" lang="es" xmltv_id="tv.movistar.co:lch3927">DISNEY JUNIOR</channel>
+  <channel site="tv.movistar.co" site_id="lch3971" lang="es" xmltv_id="tv.movistar.co:lch3971">Discovery Theater</channel>
+  <channel site="tv.movistar.co" site_id="lch3972" lang="es" xmltv_id="tv.movistar.co:lch3972">Win+Futbol</channel>
+  <channel site="tv.movistar.co" site_id="lch3973" lang="es" xmltv_id="tv.movistar.co:lch3973">HGTV</channel>
+  <channel site="tv.movistar.co" site_id="lch4115" lang="es" xmltv_id="tv.movistar.co:lch4115">PASIONES</channel>
+  <channel site="tv.movistar.co" site_id="lch5579" lang="es" xmltv_id="tv.movistar.co:lch5579">TELEVID</channel>
+  <channel site="tv.movistar.co" site_id="lch5674" lang="es" xmltv_id="tv.movistar.co:lch5674">Love Nature</channel>
+  <channel site="tv.movistar.co" site_id="lch5676" lang="es" xmltv_id="tv.movistar.co:lch5676">AMC SERIES</channel>
+  <channel site="tv.movistar.co" site_id="lch5689" lang="es" xmltv_id="tv.movistar.co:lch5689">RCN Novelas</channel>
+  <channel site="tv.movistar.co" site_id="lch5690" lang="es" xmltv_id="tv.movistar.co:lch5690">Star TVE HD</channel>
+  <channel site="tv.movistar.co" site_id="lch5692" lang="es" xmltv_id="tv.movistar.co:lch5692">Milenio Tv</channel>
+  <channel site="tv.movistar.co" site_id="lch5698" lang="es" xmltv_id="tv.movistar.co:lch5698">Canal Zoom</channel>
+  <channel site="tv.movistar.co" site_id="lch6994" lang="es" xmltv_id="tv.movistar.co:lch6994">&quot;TEST&quot;</channel>
+  <channel site="tv.movistar.co" site_id="lch7100" lang="es" xmltv_id="tv.movistar.co:lch7100">BaseBall Network 1</channel>
+  <channel site="tv.movistar.co" site_id="lch7101" lang="es" xmltv_id="tv.movistar.co:lch7101">Deportivo 1</channel>
+  <channel site="tv.movistar.co" site_id="lch7102" lang="es" xmltv_id="tv.movistar.co:lch7102">Deportivo 2</channel>
+  <channel site="tv.movistar.co" site_id="lch7124" lang="es" xmltv_id="tv.movistar.co:lch7124">Sony Movies</channel>
 </channels>
