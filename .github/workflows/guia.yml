@@ -40,7 +40,7 @@ jobs:
         working-directory: epg
         run: npm ci --no-audit --no-fund
 
-      - name: Extraer programación de ${{ matrix.pais }} (2 días)
+      - name: Extraer programación de ${{ matrix.pais }} (3 días)
         working-directory: epg
         run: |
           mkdir -p ../out
@@ -48,7 +48,7 @@ jobs:
             --channels=../canales/${{ matrix.pais }}.xml \
             --output=../tmp/${{ matrix.pais }}.xml \
             --gzip=../out/${{ matrix.pais }}.xml.gz \
-            --days=2 \
+            --days=3 \
             --maxConnections=3 \
             --timeout=20000
           ls -lh ../out
@@ -115,3 +115,26 @@ jobs:
 
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # GitHub apaga las tareas programadas de un repositorio sin cambios en 60 días (pasó el 24 de
+  # diciembre y la guía dejó de actualizarse). Si el último cambio tiene más de 40 días, se hace un
+  # commit vacío para que la actualización diaria siga funcionando sola.
+  mantener-activa:
+    needs: publicar
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Commit vacío si hace falta
+        run: |
+          last=$(git log -1 --format=%ct)
+          days=$(( ( $(date +%s) - last ) / 86400 ))
+          echo "Último cambio hace $days días"
+          if [ "$days" -ge 40 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "Mantener activa la actualización diaria de la guía"
+            git push
+          fi
